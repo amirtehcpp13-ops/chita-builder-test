@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "brand": {
+    "name": "اخبار عمومی",
+    "channel": "@chita_test_1405",
+    "signature": ""
+  },
+  "language": "fa",
+  "timezone": "Asia/Tehran",
+  "audience": "general",
+  "tone": "casual",
+  "categories": [
+    {
+      "id": "iran",
+      "label": "اخبار ایران",
+      "weekly_quota": 10
+    },
+    {
+      "id": "world",
+      "label": "اخبار جهان",
+      "weekly_quota": 10
+    },
+    {
+      "id": "economy",
+      "label": "اقتصاد",
+      "weekly_quota": 5
+    },
+    {
+      "id": "tech",
+      "label": "فناوری",
+      "weekly_quota": 3
+    }
+  ],
+  "schedule": {
+    "mode": "slots",
+    "posts_per_day": 4,
+    "window": {
+      "start": "08:00",
+      "end": "23:00"
+    },
+    "slots": [
+      "08:30",
+      "12:30",
+      "16:30",
+      "20:30"
+    ],
+    "quiet_hours": [
+      "23:30",
+      "07:30"
+    ],
+    "max_posts_per_day": 4,
+    "max_posts_per_slot": 1,
+    "min_gap_minutes": 12
+  },
+  "content": {
+    "post_types": {
+      "breaking": [
+        150,
+        400
+      ],
+      "standard": [
+        350,
+        800
+      ],
+      "deep": [
+        800,
+        1500
+      ]
+    },
+    "title_max_words": 12,
+    "caption_safe_limit": 900,
+    "bullet": true,
+    "emoji": "low",
+    "why_matters": true,
+    "quote_for_long": true,
+    "image": "lead",
+    "source_line": "منبع:"
+  },
+  "relevance": {
+    "mode": "off",
+    "include": [],
+    "exclude": [
+      "شرط‌بندی",
+      "قمار",
+      "تبلیغات"
+    ]
+  },
+  "source_mix": {
+    "mode": "balanced",
+    "domestic_ratio": 0.5,
+    "enforce": "soft"
+  },
+  "model": {
+    "provider": "openai-compatible",
+    "base_url": "https://inference.dahl.global/v1",
+    "model": "MiniMaxAI/MiniMax-M2.7",
+    "fallbacks": [
+      {
+        "base_url": "https://api.groq.com/openai/v1",
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "base_url": "https://api.z.ai/api/paas/v4",
+        "model": "glm-4.7-flash"
+      },
+      {
+        "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+        "model": "gemini-3.1-flash-lite"
+      }
+    ],
+    "max_tokens": 2200,
+    "temperature": 0.6
+  },
+  "features": {
+    "auto_discover": true,
+    "source_health": true,
+    "review_channel": false,
+    "bypass": false
+  },
+  "owner": {
+    "token_expires_at": "2027-03-24"
+  }
+}

@@ -1,0 +1,78 @@
+import { POST_TYPES, VERIFICATIONS } from './profile.mjs';
+
+export function categoryList(profile) {
+  return (profile.categories ?? []).map((category) => `${category.id} (${category.label})`).join('، ');
+}
+
+export function outputContract(profile, rules = {}) {
+  const content = profile.content;
+  const ranges = POST_TYPES.map((type) => `${type}: ${content.post_types[type][0]} تا ${content.post_types[type][1]} کاراکتر`).join('، ');
+  const label = rules.source_line?.label || content.source_line || 'منبع:';
+  return `## قرارداد خروجی (ثابت — همیشه رعایت شود)
+
+فقط یک آبجکت JSON معتبر بده؛ بدون هیچ متن، توضیح یا بلوک کد پیش و پس از آن.
+
+{
+  "decision": "publish" یا "skip",
+  "reason_code": "ok" یا "thin" یا "no_source" یا "stale" یا "promo" یا "off_topic" یا "unverified" یا "duplicate",
+  "reason": "اگر skip بود، یک جمله کوتاه",
+  "category": ${(profile.categories ?? []).map((category) => `"${category.id}"`).join(' یا ')},
+  "post_type": "breaking" یا "standard" یا "deep",
+  "importance": ۳ تا ۵,
+  "title": "",
+  "body": "",
+  "quote": "",
+  "key_facts": ["", ""],
+  "numbers": [{"label": "", "value": "", "unit": ""}],
+  "entities": {"companies": [], "models": [], "people": []},
+  "verification": ${VERIFICATIONS.map((value) => `"${value}"`).join(' یا ')},
+  "source_url": "دقیقاً همان لینک ورودی",
+  "image_url": "دقیقاً همان تصویر ورودی یا رشته خالی",
+  "dedupe_key": "شرکت-محصول-رویداد با حروف کوچک لاتین و خط تیره"
+}
+
+قواعد ثابت:
+- فقط وقتی publish کن که اهمیت خبر ۳ یا بیشتر باشد.
+- دسته باید یکی از این شناسه‌ها باشد: ${categoryList(profile)}.
+- نوع پست و طول بدنه: ${ranges}.
+- تیتر حداکثر ${content.title_max_words} کلمه، یک جمله کامل خبری، بدون علامت سؤال و بدون Markdown.
+- بدنه دو تا سه پاراگراف؛ پاراگراف آخر جمله «چرا مهم است» به زبان طبیعی. برچسب «چرا مهم است:» نگذار.
+- خط پایانی بدنه دقیقاً با «${label}» شروع شود و لینک منبع همان لینک ورودی باشد.
+- image_url یا رشته خالی است یا دقیقاً همان تصویر مجاز ورودی؛ آدرس تازه نساز.
+- هیچ عدد، نام، تاریخ یا لینکی از خودت اضافه نکن؛ همه باید در متن خبر باشند.
+- هشتگ نگذار.`;
+}
+
+export function buildSystemPrompt({ profile, rules = {}, prompt }) {
+  const base = String(prompt ?? '').trim();
+  return `${base}\n\n---\n\n${outputContract(profile, rules)}`;
+}
+
+export function buildUserMessage({ profile, source, item, article, url, now, imageUrl = '', maxAgeHours = 72 }) {
+  let host = '';
+  try {
+    host = new URL(url).hostname;
+  } catch {
+    host = '';
+  }
+  const categoryLabel = item?.plannedCategory
+    ? (profile.categories ?? []).find((category) => category.id === item.plannedCategory)?.label || item.plannedCategory
+    : '';
+  const imageBlock = imageUrl
+    ? `تصویر شاخص (image_url): ${imageUrl}\nتوضیح تصویر (image_alt): ${article?.imageAlt || ''}`
+    : 'تصویر شاخص (image_url): ندارد';
+  const lines = [
+    `عنوان: ${article?.title || item?.title || ''}`,
+    `تاریخ انتشار: ${article?.published || item?.published || ''}`,
+    `لینک: ${url}`,
+    `نام منبع: ${host || source?.name || ''}`,
+    categoryLabel ? `دسته پیشنهادی: ${categoryLabel}` : '',
+    `تاریخ جاری: ${now}`,
+    `حداکثر سن مجاز: ${maxAgeHours} ساعت`,
+    imageBlock,
+    '',
+    'متن خبر:',
+    String(article?.content || item?.summary || '').slice(0, 20000),
+  ];
+  return lines.filter((line, index) => line !== '' || (index > 0 && lines[index - 1] !== '')).join('\n');
+}

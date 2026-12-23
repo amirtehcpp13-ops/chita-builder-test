@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "sources": [
+    { "id": "bbc-world", "name": "BBC World", "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml", "origin": "foreign", "lang": "en", "categories": ["world"], "type": "news", "enabled": true },
+    { "id": "guardian-world", "name": "Guardian World", "feed_url": "https://www.theguardian.com/world/rss", "origin": "foreign", "lang": "en", "categories": ["world"], "type": "news", "enabled": true },
+    { "id": "aljazeera", "name": "Al Jazeera", "feed_url": "https://www.aljazeera.com/xml/rss/all.xml", "origin": "foreign", "lang": "en", "categories": ["world"], "type": "news", "enabled": true },
+    { "id": "nytimes-world", "name": "New York Times World", "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml", "origin": "foreign", "lang": "en", "categories": ["world"], "type": "news", "enabled": true },
+    { "id": "dw-world", "name": "DW World", "feed_url": "https://rss.dw.com/rdf/rss-en-world", "origin": "foreign", "lang": "en", "categories": ["world"], "type": "news", "enabled": true },
+    { "id": "france24", "name": "France 24", "feed_url": "https://www.france24.com/en/rss", "origin": "foreign", "lang": "en", "categories": ["world"], "type": "news", "enabled": true },
+    { "id": "bbc-persian", "name": "بی‌بی‌سی فارسی", "feed_url": "https://feeds.bbci.co.uk/persian/rss.xml", "origin": "foreign", "lang": "fa", "categories": ["world", "iran"], "type": "news", "enabled": true },
+    { "id": "mehrnews", "name": "خبرگزاری مهر", "feed_url": "https://www.mehrnews.com/rss", "origin": "domestic", "lang": "fa", "categories": ["iran", "economy"], "type": "news", "enabled": true },
+    { "id": "irna", "name": "ایرنا", "feed_url": "https://www.irna.ir/rss", "origin": "domestic", "lang": "fa", "categories": ["iran", "economy"], "type": "news", "enabled": true },
+    { "id": "khabaronline", "name": "خبرآنلاین", "feed_url": "https://www.khabaronline.ir/rss", "origin": "domestic", "lang": "fa", "categories": ["iran"], "type": "news", "enabled": true },
+    { "id": "hamshahri", "name": "همشهری آنلاین", "feed_url": "https://www.hamshahrionline.ir/rss", "origin": "domestic", "lang": "fa", "categories": ["iran"], "type": "news", "enabled": true },
+    { "id": "isna", "name": "ایسنا", "feed_url": "https://www.isna.ir/rss", "origin": "domestic", "lang": "fa", "categories": ["iran", "economy"], "type": "news", "enabled": true },
+    { "id": "ilna", "name": "ایلنا", "feed_url": "https://www.ilna.ir/rss", "origin": "domestic", "lang": "fa", "categories": ["iran", "economy"], "type": "news", "enabled": true }
+  ]
+}

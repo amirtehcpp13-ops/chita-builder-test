@@ -1,0 +1,115 @@
+name: انتشار پست
+
+on:
+  schedule:
+    # CRON_LINES_START (ویزارد این خط‌ها را از روی اسلات‌های تو می‌سازد)
+    - cron: '0 5 * * *'
+    - cron: '0 9 * * *'
+    - cron: '0 13 * * *'
+    - cron: '0 17 * * *'
+
+    # CRON_LINES_END
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'اجرای اجباری همین حالا'
+        type: boolean
+        default: false
+      slot:
+        description: 'اسلات دلخواه مثل 12:30 (خالی یعنی خودکار)'
+        type: string
+        default: ''
+      date:
+        description: 'تاریخ دلخواه مثل 2026-12-21 (خالی یعنی امروز)'
+        type: string
+        default: ''
+  repository_dispatch:
+    types: [tick]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: chita-slot-runner
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: ساخت فایل محیط از رازها
+        shell: bash
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_FALLBACK_API_KEY: ${{ secrets.LLM_FALLBACK_API_KEY }}
+          LLM_FALLBACK_2_API_KEY: ${{ secrets.LLM_FALLBACK_2_API_KEY }}
+          LLM_FALLBACK_3_API_KEY: ${{ secrets.LLM_FALLBACK_3_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          umask 077
+          {
+            printf 'LLM_API_KEY=%s\n' "$LLM_API_KEY"
+            printf 'LLM_FALLBACK_API_KEY=%s\n' "$LLM_FALLBACK_API_KEY"
+            printf 'LLM_FALLBACK_2_API_KEY=%s\n' "$LLM_FALLBACK_2_API_KEY"
+            printf 'LLM_FALLBACK_3_API_KEY=%s\n' "$LLM_FALLBACK_3_API_KEY"
+            printf 'TELEGRAM_BOT_TOKEN=%s\n' "$TELEGRAM_BOT_TOKEN"
+          } > .env
+
+      - name: خواندن منابع و انتشار پست
+        id: slot
+        shell: bash
+        env:
+          FORCE: ${{ inputs.force }}
+          SLOT: ${{ inputs.slot }}
+          DATE: ${{ inputs.date }}
+          EXTERNAL_TICK: ${{ github.event_name == 'repository_dispatch' && 'true' || 'false' }}
+        run: |
+          args=(--send --profile profile --env .env --owner data/owner.json)
+          if [ "$FORCE" = "true" ]; then args+=(--force); fi
+          if [ -n "$SLOT" ]; then args+=(--slot "$SLOT"); fi
+          if [ -n "$DATE" ]; then args+=(--date "$DATE"); fi
+          node pipeline/run-slot.mjs "${args[@]}" 2>&1 | node pipeline/mask-log.mjs | tee run.log
+
+      - name: ذخیره وضعیت
+        if: always() && steps.slot.outcome != 'skipped'
+        shell: bash
+        run: |
+          git config user.name "chita-builder"
+          git config user.email "chita-builder@users.noreply.github.com"
+          for file in data/state.json data/owner.json; do
+            if [ -f "$file" ]; then git add "$file"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "STATE_UNCHANGED"
+            exit 0
+          fi
+          git commit -m "chore: update state"
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push; then
+              echo "STATE_SAVED"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "STATE_COMMIT_FAILED"
+          exit 1
+
+      - name: هشدار خطا به مالک
+        if: failure() && steps.slot.outcome == 'failure'
+        shell: bash
+        run: |
+          detail="$(tail -n 3 run.log 2>/dev/null | tr '\n' ' ' | cut -c1-300)"
+          node pipeline/notify.mjs --env .env --owner data/owner.json --code run_failed --detail "$detail" 2>&1 \
+            | node pipeline/mask-log.mjs || true
+
+      - name: پاک کردن فایل محیط
+        if: always()
+        shell: bash
+        run: rm -f .env run.log

@@ -1,0 +1,396 @@
+import { canonicalEqual, canonicalOrEmpty, contentHash, freshness } from './normalize.mjs';
+import { POST_TYPES, VERIFICATIONS } from './profile.mjs';
+
+const TITLE_STOPWORDS = new Set(['و', 'یا', 'با', 'از', 'به', 'در', 'برای', 'که', 'تا', 'بر', 'این', 'آن', 'اما', 'ولی', 'هم', 'را', 'رو']);
+const TITLE_QUESTION_OPEN = /^(?:آیا|چرا|چطور|چگونه)(?:\s|$)/u;
+const WHY_LABEL = /چرا[\s\u200c]+مهم(?:[\s\u200c]+است|[\s\u200c]*ه)?[ \t]*[:：]/u;
+const DEFAULT_WHY_CUES = /(مهمه|مهم است|مهم اینه|اهمیت|اهمیتش|نکته مهم|نکته اینجاست|از این جهت|به همین دلیل|به همین خاطر|به این ترتیب|از این رو|با این کار|این یعنی|در نتیجه|اثرش|اثر این|تأثیر|تاثیر|پیامد|نتیجه‌اش|نتیجه اینه|برای مخاطب|در عمل|در واقع|یعنی|کاربرد|کاربردی|مناسب|کمک می‌کند|کمک می‌کنه|اجازه می‌دهد|اجازه می‌ده|می‌توانید|می‌تونید|می‌توانند|می‌تونن)/u;
+const PLACEHOLDER = /\[(نام|تاریخ|لینک|عدد|شرکت|منبع)\]/u;
+const EMOJI = /\p{Extended_Pictographic}/gu;
+
+export const QA_HINTS = {
+  json: 'فقط یک آبجکت JSON معتبر بده.',
+  decision: 'decision فقط publish یا skip باشد.',
+  schema: 'همه فیلدهای قرارداد خروجی را کامل و با نوع درست بده؛ key_facts حداقل دو مورد و entities شامل آرایه‌های companies و models باشد.',
+  category_known: 'دسته باید یکی از شناسه‌های فهرست پروفایل باشد.',
+  post_type: 'post_type باید breaking یا standard یا deep باشد.',
+  importance: 'importance بین ۳ تا ۵ باشد.',
+  verification_enum: 'verification باید یکی از official، reported، rumor یا unverified باشد.',
+  title_words: 'تیتر را کوتاه‌تر کن تا از سقف کلمات پروفایل بیشتر نشود و فعل و بخش اصلی خبر بماند.',
+  title_clean: 'تیتر بدون Markdown، بدون علامت سؤال یا نقطه انتهایی و بدون عبارت ممنوع باشد.',
+  title_complete: 'تیتر باید یک جمله کامل خبری باشد، نه سؤال و نه نیمه‌کاره.',
+  body_paragraphs: 'بدنه را به دو تا سه پاراگراف با یک خط خالی بین آن‌ها تقسیم کن.',
+  why_label: 'برچسب «چرا مهم است:» را حذف کن و اهمیت را در یک جمله طبیعی بنویس.',
+  source: 'خط پایانی بدنه باید با برچسب منبع و لینک دقیق ورودی باشد.',
+  source_url: 'source_url باید دقیقاً همان لینک ورودی باشد.',
+  links_grounded: 'هر لینکی در متن باید از لینک‌های ورودی باشد؛ لینک تازه نساز.',
+  no_placeholder: 'هیچ جای‌نگهدار مثل [نام] باقی نگذار.',
+  banned_phrases: 'عبارت ممنوع را از متن حذف کن.',
+  hashtags: 'هشتگ نگذار.',
+  length: 'طول بدنه باید با نوع پست بخواند.',
+  caption: 'مجموع تیتر و بدنه و نقل‌قول از سقف کپشن بیشتر شده؛ اول نقل‌قول و بعد جزئیات کم‌اهمیت را کوتاه کن.',
+  image_exact: 'image_url یا خالی باشد یا دقیقاً همان تصویر مجاز ورودی.',
+  image_used: 'تصویر مجاز را حذف نکن؛ image_url را دقیقاً همان تصویر ورودی بگذار.',
+  deep_with_image: 'وقتی تصویر مجاز هست نوع پست باید standard باشد.',
+  dedupe_key: 'dedupe_key فقط حروف کوچک لاتین و خط تیره باشد.',
+  footer: 'جمله ثابت خواسته‌شده در قواعد پروفایل باید در متن باشد.',
+  category_fresh: 'این خبر برای پنجره تازگی پروفایل قدیمی است؛ skip بده.',
+};
+
+export function normalizeDigits(value) {
+  return String(value ?? '')
+    .replace(/[۰-۹]/g, (digit) => String(digit.charCodeAt(0) - 0x06f0))
+    .replace(/[٠-٩]/g, (digit) => String(digit.charCodeAt(0) - 0x0660));
+}
+
+export function numbersIn(value) {
+  return [...normalizeDigits(value).matchAll(/\d+(?:[.,]\d+)?/g)].map((match) => match[0].replace(/,/g, ''));
+}
+
+const NUMBER_WORDS = {
+  one: '1', two: '2', three: '3', four: '4', five: '5', six: '6', seven: '7', eight: '8', nine: '9',
+  ten: '10', eleven: '11', twelve: '12', twenty: '20', thirty: '30', fifty: '50', hundred: '100',
+  thousand: '1000', million: '1000000', billion: '1000000000',
+};
+
+export function spelledNumbersIn(value) {
+  const text = String(value ?? '').toLowerCase();
+  return Object.entries(NUMBER_WORDS)
+    .filter(([word]) => new RegExp(`\\b${word}\\b`).test(text))
+    .map(([, digit]) => digit);
+}
+
+export function visibleLength(value) {
+  return String(value ?? '')
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/\*\*/g, '')
+    .replace(/<[^>]*>/g, '')
+    .replace(/[\u200E\u200F\u2066-\u2069]/g, '')
+    .length;
+}
+
+export function countTitleWords(value) {
+  const title = String(value ?? '').trim();
+  if (!title) return 0;
+  return title.replace(/\u200c/g, ' ').split(/\s+/).filter(Boolean).length;
+}
+
+function escapeRegExp(value) {
+  return String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function labelRegex(label) {
+  const text = String(label || 'منبع:').trim();
+  if (/[:：]$/.test(text)) return new RegExp(`^${escapeRegExp(text)}\\s*`, 'u');
+  return new RegExp(`^${escapeRegExp(text)}\\s*[:：]\\s*`, 'u');
+}
+
+function hasLabel(line, label) {
+  return labelRegex(label).test(String(line ?? '').trim());
+}
+
+export function splitSourceLine(body, label = 'منبع:') {
+  const text = String(body ?? '').trimEnd();
+  if (!text) return { content: '', source: '' };
+  const lines = text.split('\n');
+  for (let index = lines.length - 1; index >= 0; index -= 1) {
+    const trimmed = lines[index].trim();
+    if (!trimmed) continue;
+    if (hasLabel(trimmed, label)) {
+      return { content: lines.slice(0, index).join('\n').trim(), source: lines.slice(index).join('\n').trim() };
+    }
+    break;
+  }
+  return { content: text.trim(), source: '' };
+}
+
+function shortenText(value, max) {
+  const text = String(value ?? '');
+  const limit = Math.max(0, Math.floor(Number(max) || 0));
+  if (text.length <= limit) return text;
+  const slice = text.slice(0, limit);
+  let sentence = -1;
+  for (const mark of ['.', '!', '?', '؟', '…', '\n']) {
+    let at = slice.lastIndexOf(mark);
+    while (mark === '.' && at > 0 && /[0-9۰-۹٠-٩]/.test(slice[at - 1]) && /[0-9۰-۹٠-٩]/.test(text[at + 1] ?? '')) {
+      at = slice.lastIndexOf(mark, at - 1);
+    }
+    if (at > sentence) sentence = at;
+  }
+  if (sentence >= Math.min(60, Math.floor(limit * 0.5))) return slice.slice(0, sentence + 1).trim();
+  const space = slice.lastIndexOf(' ');
+  return (space > 0 ? slice.slice(0, space) : slice).trim();
+}
+
+export function trimTitle(value, max = 12) {
+  const title = String(value ?? '').replace(/\*\*/g, ' ').replace(/\s+/g, ' ').trim();
+  if (!title) return title;
+  const words = title.split(/\s+/).filter(Boolean);
+  const kept = [];
+  let count = 0;
+  for (const word of words) {
+    const weight = word.replace(/\u200c/g, ' ').split(/\s+/).filter(Boolean).length;
+    if (count + weight > max) break;
+    kept.push(word);
+    count += weight;
+  }
+  if (!kept.length) kept.push(words[0]);
+  while (kept.length > 1 && TITLE_STOPWORDS.has(kept[kept.length - 1].replace(/[.,،؛:!؟?]+$/u, ''))) kept.pop();
+  return kept.join(' ').replace(/[.,،؛:!؟?]+$/u, '').trim();
+}
+
+export function trimBody(body, max = 900, label = 'منبع:') {
+  const { content, source } = splitSourceLine(body, label);
+  if (!content) return String(body ?? '');
+  const budget = max - (source ? source.length + 2 : 0);
+  if (content.length <= budget) return String(body ?? '');
+  const paragraphs = content.split(/\n{2,}/).map((part) => part.trim()).filter(Boolean);
+  while (paragraphs.join('\n\n').length > budget && paragraphs.length > 2) {
+    let index = 1;
+    for (let current = 1; current < paragraphs.length - 1; current += 1) {
+      if (paragraphs[current].length < paragraphs[index].length) index = current;
+    }
+    paragraphs.splice(index, 1);
+  }
+  let joined = paragraphs.join('\n\n');
+  let guard = 0;
+  while (joined.length > budget && paragraphs.length >= 1 && guard < 12) {
+    let index = 0;
+    for (let current = 1; current < paragraphs.length; current += 1) {
+      if (paragraphs[current].length > paragraphs[index].length) index = current;
+    }
+    const target = Math.max(60, paragraphs[index].length - (joined.length - budget) - 4);
+    const shorter = shortenText(paragraphs[index], target);
+    if (!shorter || shorter === paragraphs[index]) break;
+    paragraphs[index] = shorter;
+    joined = paragraphs.join('\n\n');
+    guard += 1;
+  }
+  if (joined.length > budget) joined = shortenText(joined, Math.max(0, budget));
+  return `${joined}${source ? `\n\n${source}` : ''}`.trim();
+}
+
+function fitCaption(parsed, limit, label) {
+  let body = String(parsed.body ?? '');
+  let quote = String(parsed.quote ?? '');
+  const measure = () => visibleLength([parsed.title, body, quote].filter(Boolean).join('\n\n'));
+  if (measure() <= limit) return { body, quote };
+  const first = measure() - limit;
+  if (quote) quote = shortenText(quote, Math.max(0, quote.length - first - 4));
+  if (measure() > limit) body = trimBody(body, Math.max(120, body.length - (measure() - limit) - 4), label);
+  if (measure() > limit && quote) quote = shortenText(quote, Math.max(0, quote.length - (measure() - limit) - 4));
+  return { body, quote };
+}
+
+export function applyMechanicalFixes(parsed, ctx = {}) {
+  if (!parsed || typeof parsed !== 'object') return parsed;
+  const { profile = {}, rules = {}, url = '', sourceName = '', imageUrl = '' } = ctx;
+  const content = profile.content ?? {};
+  const next = { ...parsed };
+  for (const key of ['title', 'body', 'quote', 'reason']) {
+    if (typeof next[key] === 'string') next[key] = next[key].trim();
+  }
+  if (next.decision !== 'publish') return next;
+
+  const maxTitle = Number(rules.title?.max_words || content.title_max_words || 12);
+  next.title = trimTitle(String(next.title ?? '').replace(/\*\*/g, ' '), maxTitle);
+  next.body = String(next.body ?? '')
+    .replace(/\r\n?/g, '\n')
+    .replace(/^[ \t]*(?:\*\*)?[ \t]*چرا[\s\u200c]+مهم(?:[\s\u200c]+است|[\s\u200c]*ه)?[ \t]*[:：][ \t]*(?:\*\*)?[ \t]*/gmu, '')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+  next.quote = String(next.quote ?? '').replace(/\r\n?/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+
+  const label = rules.source_line?.label || content.source_line || 'منبع:';
+  if (url) {
+    const { source } = splitSourceLine(next.body, label);
+    if (!source) {
+      const safeName = String(sourceName || 'منبع').replace(/[\[\]\n]/g, ' ').replace(/\s+/g, ' ').trim() || 'منبع';
+      const line = `${label} [${safeName}](${url})`;
+      next.body = next.body ? `${next.body}\n\n${line}` : line;
+    }
+  }
+
+  if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(String(next.dedupe_key ?? ''))) {
+    next.dedupe_key = `post-${contentHash(`${url}\n${next.title || ''}`)}`;
+  }
+
+  next.image_url = imageUrl && next.image_url === imageUrl ? imageUrl : '';
+
+  const range = (content.post_types ?? {})[next.post_type] ?? content.post_types?.standard ?? [350, 800];
+  next.body = trimBody(next.body, Math.floor(range[1] * 1.1), label);
+  if (next.quote) next.quote = shortenText(next.quote, 1200);
+
+  const limit = Number(content.caption_safe_limit ?? 900);
+  const fitted = fitCaption(next, limit, label);
+  next.body = fitted.body;
+  next.quote = fitted.quote;
+  return next;
+}
+
+export function qaPost(parsed, context = {}) {
+  const { profile = {}, rules = {}, url = '', imageUrl = '', article = {} } = context;
+  const content = profile.content ?? {};
+  const checks = [];
+  const add = (name, ok, detail = '', hard = true) => checks.push({ name, ok: Boolean(ok), detail, hard });
+
+  const finish = () => {
+    const problems = checks.filter((check) => check.hard && !check.ok).map((check) => check.name);
+    const warnings = checks.filter((check) => !check.hard && !check.ok).map((check) => check.name);
+    return {
+      pass: problems.length === 0,
+      checks,
+      problems,
+      warnings,
+      score: checks.filter((check) => check.ok).length,
+      possible: checks.length,
+    };
+  };
+
+  if (!parsed || typeof parsed !== 'object') {
+    add('json', false);
+    return finish();
+  }
+  add('json', true);
+  add('decision', parsed.decision === 'publish' || parsed.decision === 'skip');
+  if (parsed.decision === 'skip') {
+    add('skip_reason', typeof parsed.reason === 'string' && parsed.reason.trim().length > 0);
+    add('skip_code', typeof parsed.reason_code === 'string' && parsed.reason_code.trim().length > 0);
+    return finish();
+  }
+
+  const categoryIds = new Set((profile.categories ?? []).map((category) => category.id));
+  const maxWords = Number(rules.title?.max_words || content.title_max_words || 12);
+  const label = rules.source_line?.label || content.source_line || 'منبع:';
+  const title = String(parsed.title ?? '').trim();
+  const body = String(parsed.body ?? '').trim();
+  const quote = String(parsed.quote ?? '').trim();
+  const type = parsed.post_type;
+  const bounds = content.post_types?.[type];
+
+  add(
+    'schema',
+    POST_TYPES.includes(type) &&
+      Number.isInteger(parsed.importance) &&
+      parsed.importance >= 1 &&
+      parsed.importance <= 5 &&
+      VERIFICATIONS.includes(parsed.verification) &&
+      typeof parsed.category === 'string' &&
+      typeof title === 'string' &&
+      typeof body === 'string' &&
+      (typeof parsed.quote === 'undefined' || typeof parsed.quote === 'string') &&
+      Array.isArray(parsed.key_facts) &&
+      parsed.key_facts.filter((fact) => typeof fact === 'string' && fact.trim()).length >= 2 &&
+      parsed.entities &&
+      Array.isArray(parsed.entities.companies) &&
+      Array.isArray(parsed.entities.models) &&
+      typeof parsed.source_url === 'string' &&
+      typeof parsed.image_url === 'string' &&
+      typeof parsed.dedupe_key === 'string'
+  );
+  add('category_known', categoryIds.has(parsed.category));
+  add('post_type', POST_TYPES.includes(type));
+  add('importance', Number.isInteger(parsed.importance) && parsed.importance >= 3 && parsed.importance <= 5);
+  add('verification_enum', VERIFICATIONS.includes(parsed.verification));
+
+  const words = countTitleWords(title);
+  const banned = Array.isArray(rules.banned_phrases) ? rules.banned_phrases.filter(Boolean) : [];
+  const bannedHit = (text) => banned.find((phrase) => String(text).includes(phrase)) || '';
+  add('title_words', words > 0 && words <= maxWords, `${words}/${maxWords}`);
+  add('title_clean', title.length > 0 && !/\*\*/.test(title) && !/[.?!؟]\s*$/.test(title) && !bannedHit(title));
+  const lastWord = title.split(/\s+/).filter(Boolean).at(-1)?.replace(/[.,،؛:!؟?"'»«]/gu, '') ?? '';
+  add(
+    'title_complete',
+    title.length > 0 && !(rules.title?.forbid_question !== false && TITLE_QUESTION_OPEN.test(title)) && !TITLE_STOPWORDS.has(lastWord)
+  );
+
+  const { content: bodyContent, source } = splitSourceLine(body, label);
+  const paragraphs = bodyContent.split(/\n{2,}/).map((part) => part.trim()).filter(Boolean);
+  const minParagraphs = Number(rules.body?.min_paragraphs ?? 2);
+  const maxParagraphs = Number(rules.body?.max_paragraphs ?? 3);
+  add('body_paragraphs', type === 'breaking' ? true : paragraphs.length >= minParagraphs, `${paragraphs.length}`);
+  add('body_paragraphs_max', paragraphs.length <= maxParagraphs + 1, `${paragraphs.length}`, false);
+
+  const lastParagraph = paragraphs.at(-1) || '';
+  const cues = Array.isArray(rules.body?.why_cues) && rules.body.why_cues.length
+    ? new RegExp(rules.body.why_cues.map(escapeRegExp).join('|'), 'u')
+    : DEFAULT_WHY_CUES;
+  const whyOk = type === 'breaking' || cues.test(lastParagraph);
+  add('why', whyOk, '', false);
+  add('why_label', !WHY_LABEL.test(body));
+
+  const sourceUrl = source.match(/https?:\/\/[^\s)]+/)?.[0] ?? '';
+  const labelOk = source ? hasLabel(source.split('\n').at(-1), label) : false;
+  add('source', Boolean(source) && labelOk && canonicalEqual(sourceUrl, url), source ? 'ok' : 'missing');
+  add('source_url', canonicalEqual(parsed.source_url, url));
+
+  const sourceText = `${article.title ?? ''} ${article.description ?? ''} ${article.content ?? ''}`;
+  const allowed = new Set(
+    [url, ...(sourceText.match(/https?:\/\/[^\s)\]>]+/g) || [])]
+      .map((link) => link.replace(/[.,،؛!؟]+$/u, ''))
+      .map(canonicalOrEmpty)
+      .filter(Boolean)
+  );
+  const bodyLinks = [...`${body}\n${quote}`.matchAll(/https?:\/\/[^\s)\]>]+/g)]
+    .map((match) => match[0].replace(/[.,،؛!؟]+$/u, ''))
+    .map(canonicalOrEmpty)
+    .filter(Boolean);
+  const invented = bodyLinks.filter((link) => !allowed.has(link));
+  add('links_grounded', invented.length === 0, invented.slice(0, 3).join(','));
+
+  add('no_placeholder', !PLACEHOLDER.test(`${body}\n${quote}`));
+  add('banned_phrases', !bannedHit(body) && !bannedHit(quote));
+  const tags = (`${body}\n${quote}`.match(/#[\p{L}\p{N}_]+/gu) || []).length;
+  add('hashtags', rules.style?.hashtags === false ? tags === 0 : true);
+  const emojiCount = (`${title}\n${body}\n${quote}`.match(EMOJI) || []).length;
+  const emojiMax = Number(rules.style?.emoji_max);
+  add('emoji_limit', !Number.isFinite(emojiMax) || emojiCount <= emojiMax, `${emojiCount}/${emojiMax}`, false);
+
+  const caption = [title, body, quote].filter(Boolean).join('\n\n');
+  const limit = Number(content.caption_safe_limit ?? 900);
+  add('caption', visibleLength(caption) <= limit, `${visibleLength(caption)}/${limit}`);
+  add('length', Boolean(bounds) && body.length >= Math.ceil(bounds[0] * 0.9) && body.length <= Math.floor(bounds[1] * 1.1), `${body.length}`);
+
+  add('image_exact', parsed.image_url === '' || parsed.image_url === imageUrl);
+  if (imageUrl && content.image === 'lead' && type !== 'deep' && !parsed.image_url) {
+    add('image_used', false, 'allowed image missing');
+  } else {
+    add('image_used', true);
+  }
+  add('deep_with_image', !(parsed.image_url && type === 'deep'));
+  add('dedupe_key', /^[a-z0-9]+(-[a-z0-9]+)*$/.test(String(parsed.dedupe_key ?? '')));
+  const footer = String(rules.required_footer ?? '').trim();
+  add('footer', !footer || body.includes(footer));
+
+  const sourceNumbers = new Set([
+    ...numbersIn([article.title, article.description, article.content].join(' ')),
+    ...spelledNumbersIn([article.title, article.description, article.content].join(' ')),
+  ]);
+  const bodyForNumbers = `${body}\n${quote}`
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/https?:\/\/\S+/g, ' ');
+  const bodyNumbers = [...new Set(numbersIn(bodyForNumbers))].filter((number) => number.length > 1);
+  const unmatched = bodyNumbers.filter((number) => !sourceNumbers.has(number));
+  add('numbers_grounded', unmatched.length === 0, unmatched.slice(0, 6).join(','), false);
+
+  const publishedAt = article.published || context.publishedAt || '';
+  const fresh = freshness(publishedAt, context.now, { maxAgeHours: content.freshness_hours });
+  add('category_fresh', fresh.ok, `${fresh.ageHours}h/${fresh.maxAgeHours}h`);
+
+  return finish();
+}
+
+export function buildRepairMessage({ user, parsed, qa }) {
+  const problems = [...(qa?.problems ?? []), ...((qa?.warnings ?? []).filter((name) => ['why', 'numbers_grounded'].includes(name)))];
+  const notes = problems.map((name) => `- ${name}: ${QA_HINTS[name] || 'این مورد را اصلاح کن.'}`);
+  return `${user}
+
+## بازبینی کیفیت رد شد
+مشکلات خروجی قبلی:
+${notes.join('\n')}
+
+خروجی قبلی:
+${JSON.stringify(parsed)}
+
+همان خبر را با همان فکت‌های منبع بازنویسی کن، فقط مشکلات بالا را برطرف کن و دقیقاً یک آبجکت JSON معتبر با همان قرارداد بده. هیچ فیلد جدید یا متن اضافه‌ای بیرون JSON نگذار.`;
+}

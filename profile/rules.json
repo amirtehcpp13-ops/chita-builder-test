@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "banned_phrases": ["کلیک کنید", "باورتان می‌شود", "فوری فوری", "با ما همراه باشید"],
+  "banned_topics": ["تبلیغات", "شرط‌بندی"],
+  "required_footer": "",
+  "title": {
+    "max_words": 12,
+    "forbid_question": true,
+    "forbid_clickbait": true
+  },
+  "body": {
+    "min_paragraphs": 2,
+    "max_paragraphs": 3,
+    "require_why_paragraph": true
+  },
+  "style": {
+    "emoji_max": 2,
+    "hashtags": false,
+    "bullets_allowed": true
+  },
+  "grounding": {
+    "numbers_from_source": true,
+    "links_from_source": true,
+    "no_placeholders": true
+  },
+  "source_line": {
+    "required": true,
+    "label": "منبع:"
+  }
+}

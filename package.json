@@ -1,0 +1,8 @@
+{
+  "name": "chita-channel",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  }
+}
