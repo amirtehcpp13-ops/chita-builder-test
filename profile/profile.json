@@ -92,12 +92,12 @@
   },
   "model": {
     "provider": "openai-compatible",
-    "base_url": "https://inference.dahl.global/v1",
-    "model": "MiniMaxAI/MiniMax-M2.7",
+    "base_url": "https://api.groq.com/openai/v1",
+    "model": "openai/gpt-oss-120b",
     "fallbacks": [
       {
-        "base_url": "https://api.groq.com/openai/v1",
-        "model": "openai/gpt-oss-120b"
+        "base_url": "https://inference.dahl.global/v1",
+        "model": "MiniMaxAI/MiniMax-M2.7"
       },
       {
         "base_url": "https://api.z.ai/api/paas/v4",
