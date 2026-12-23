@@ -43,7 +43,7 @@ export function appendAlertLinks(text, code, env = process.env, { detail = '' } 
   const base = String(text ?? '').trim();
   const ctx = githubContext(env);
   if (!base || !ctx) return base;
-  const lines = [base];
+  const lines = [base, ''];
   const target =
     ALERT_LINK_TARGETS[code] || (/PROFILE_INVALID/.test(String(detail)) ? { label: 'تنظیمات', key: 'profileUrl' } : null);
   if (target) lines.push(`${target.label}: ${ctx[target.key]}`);
