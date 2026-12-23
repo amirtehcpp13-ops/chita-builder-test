@@ -3,6 +3,12 @@ import { zonedParts } from './store.mjs';
 
 export const ALERT_COOLDOWN_HOURS = 24;
 
+export function formatAlert(text) {
+  const value = String(text ?? '').trim();
+  if (!value) return value;
+  return value.startsWith('🚨') ? value : `🚨 ${value}`;
+}
+
 export const ALERT_TEXTS = {
   model_auth: 'کلید مدل رد شد یا دسترسی ندارد. از صفحهٔ رازهای مخزن، LLM_API_KEY را با یک کلید تازه عوض کن.',
   model_model: 'نام مدل پیدا نشد یا بازنشسته شده. از فهرست به‌روز ارائه‌دهنده یک مدل تازه انتخاب کن.',
