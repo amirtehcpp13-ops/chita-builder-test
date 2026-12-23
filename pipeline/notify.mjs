@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { loadEnv, makeRedactor } from './html.mjs';
-import { ALERT_TEXTS, notifyOwner } from './alerts.mjs';
+import { ALERT_TEXTS, notifyOwner, formatAlert } from './alerts.mjs';
 
 const args = process.argv.slice(2);
 const option = (name, fallback) => {
@@ -24,7 +24,7 @@ try {
 }
 const token = env.TELEGRAM_BOT_TOKEN || '';
 const chatId = env.TELEGRAM_OWNER_CHAT_ID || owner.ownerChatId || env.TELEGRAM_REVIEW_CHAT_ID || '';
-const text = `${ALERT_TEXTS[code] || 'خطایی در اجرای ربات رخ داد.'}${detail ? `\nجزئیات: ${redact(detail)}` : ''}`;
+const text = formatAlert(`${ALERT_TEXTS[code] || 'خطایی در اجرای ربات رخ داد.'}${detail ? `\nجزئیات: ${redact(detail)}` : ''}`);
 const result = await notifyOwner({
   token,
   chatId,
