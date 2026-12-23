@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-23T22:20:59.703Z",
+  "seen": {
+    "url:8ef3e235725db59e": {
+      "at": "2026-12-23T22:13:01.886Z",
+      "sourceId": "mehrnews",
+      "title": "ترامپ از تمدید ۶ ماهه توافق تجاری آمریکا و چین خبر داد"
+    },
+    "title:179de5aa9e3a816c": {
+      "at": "2026-12-23T22:13:01.886Z",
+      "sourceId": "mehrnews",
+      "title": "ترامپ از تمدید ۶ ماهه توافق تجاری آمریکا و چین خبر داد"
+    }
+  },
+  "slots": {
+    "2026-12-24T08:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-23T22:20:59.702Z"
+    }
+  },
+  "published": [
+    {
+      "title": "ترامپ اعلام کرد توافق تجاری آمریکا و چین به مدت شش ماه",
+      "category": "world",
+      "post_type": "breaking",
+      "importance": 3,
+      "image_url": "https://media.mehrnews.com/d/2026/11/15/4/6263509.jpg?ts=1794742641700",
+      "source_url": "https://www.mehrnews.com/news/7051841/%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%A7%D8%B2-%D8%AA%D9%85%D8%AF%DB%8C%D8%AF-%DB%B6-%D9%85%D8%A7%D9%87%D9%87-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%88-%DA%86%DB%8C%D9%86-%D8%AE%D8%A8%D8%B1-%D8%AF%D8%A7%D8%AF",
+      "sourceId": "mehrnews",
+      "sourceName": "خبرگزاری مهر",
+      "origin": "domestic",
+      "lang": "fa",
+      "dedupe_key": "trump-us-china-trade-extension",
+      "sourceTitle": "ترامپ از تمدید ۶ ماهه توافق تجاری آمریکا و چین خبر داد",
+      "sourcePublished": "Wed, 23 Dec 2026 22:08:05 GMT",
+      "writer": "fallback_1",
+      "qa": {
+        "score": 30,
+        "possible": 30
+      },
+      "messageId": 2,
+      "method": "sendPhoto",
+      "slot": "2026-12-24T08:30",
+      "at": "2026-12-23T22:20:59.702Z"
+    }
+  ]
+}
