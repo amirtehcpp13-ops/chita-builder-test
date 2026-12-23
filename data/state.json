@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T22:20:59.703Z",
+  "updatedAt": "2026-12-23T22:25:07.910Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -11,6 +11,36 @@
       "at": "2026-12-23T22:13:01.886Z",
       "sourceId": "mehrnews",
       "title": "ترامپ از تمدید ۶ ماهه توافق تجاری آمریکا و چین خبر داد"
+    },
+    "url:08f63a690ae518a1": {
+      "at": "2026-12-23T22:24:56.635Z",
+      "sourceId": "isna",
+      "title": "ترامپ از تمدید آتش‌بس تجاری با چین خبر داد"
+    },
+    "title:2590ac621b15c956": {
+      "at": "2026-12-23T22:24:56.635Z",
+      "sourceId": "isna",
+      "title": "ترامپ از تمدید آتش‌بس تجاری با چین خبر داد"
+    },
+    "url:a1a86b190cf71121": {
+      "at": "2026-12-23T22:24:56.635Z",
+      "sourceId": "irna",
+      "title": "گام سوم برای اتصال شبکه‌های شتاب ایران و میر روسیه؛ همتی: نرخ توافقی، معیار مبادله است"
+    },
+    "title:7c8fa795b7af6694": {
+      "at": "2026-12-23T22:24:56.635Z",
+      "sourceId": "irna",
+      "title": "گام سوم برای اتصال شبکه‌های شتاب ایران و میر روسیه؛ همتی: نرخ توافقی، معیار مبادله است"
+    },
+    "url:431bf2cb3501da38": {
+      "at": "2026-12-23T22:24:56.635Z",
+      "sourceId": "hamshahri",
+      "title": "ایران را نابود خواهیم کرد!"
+    },
+    "title:d6bc041e2c88feec": {
+      "at": "2026-12-23T22:24:56.635Z",
+      "sourceId": "hamshahri",
+      "title": "ایران را نابود خواهیم کرد!"
     }
   },
   "slots": {
@@ -18,6 +48,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-23T22:20:59.702Z"
+    },
+    "2026-12-24T12:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-23T22:25:07.909Z"
     }
   },
   "published": [
@@ -44,6 +79,30 @@
       "method": "sendPhoto",
       "slot": "2026-12-24T08:30",
       "at": "2026-12-23T22:20:59.702Z"
+    },
+    {
+      "title": "ترامپ آمریکا ایران را به نابودی تهدید کرد",
+      "category": "world",
+      "post_type": "breaking",
+      "importance": 3,
+      "image_url": "https://media.hamshahrionline.ir/d/2026/12/21/4/5455393.jpg?ts=1797864439000",
+      "source_url": "https://www.hamshahrionline.ir/news/1097287/%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B1%D8%A7-%D9%86%D8%A7%D8%A8%D9%88%D8%AF-%D8%AE%D9%88%D8%A7%D9%87%DB%8C%D9%85-%DA%A9%D8%B1%D8%AF",
+      "sourceId": "hamshahri",
+      "sourceName": "همشهری آنلاین",
+      "origin": "domestic",
+      "lang": "fa",
+      "dedupe_key": "trump-iran-threat",
+      "sourceTitle": "ایران را نابود خواهیم کرد!",
+      "sourcePublished": "Wed, 23 Dec 2026 22:14:02 GMT",
+      "writer": "primary",
+      "qa": {
+        "score": 30,
+        "possible": 30
+      },
+      "messageId": 3,
+      "method": "sendPhoto",
+      "slot": "2026-12-24T12:30",
+      "at": "2026-12-23T22:25:07.909Z"
     }
   ]
 }
