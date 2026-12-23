@@ -9,6 +9,45 @@ export function formatAlert(text) {
   return value.startsWith('🚨') ? value : `🚨 ${value}`;
 }
 
+// Where the owner should look first for each kind of alert.
+const ALERT_LINK_TARGETS = {
+  model_config: { label: 'تنظیمات', key: 'profileUrl' },
+  model_model: { label: 'تنظیمات', key: 'profileUrl' },
+  model_auth: { label: 'کلیدها', key: 'secretsUrl' },
+  telegram_auth: { label: 'کلیدها', key: 'secretsUrl' },
+  token_expiry: { label: 'تنظیمات', key: 'profileUrl' },
+  token_expiry_1: { label: 'تنظیمات', key: 'profileUrl' },
+  token_expiry_7: { label: 'تنظیمات', key: 'profileUrl' },
+  token_expiry_past: { label: 'تنظیمات', key: 'profileUrl' },
+};
+
+export function githubContext(env = process.env) {
+  const server = String(env?.GITHUB_SERVER_URL || 'https://github.com').replace(/\/+$/, '');
+  const repo = String(env?.GITHUB_REPOSITORY || '').trim();
+  if (!repo) return null;
+  const ref = String(env?.GITHUB_REF_NAME || 'main').trim() || 'main';
+  const runId = String(env?.GITHUB_RUN_ID || '').trim();
+  return {
+    repo,
+    runUrl: runId ? `${server}/${repo}/actions/runs/${runId}` : `${server}/${repo}/actions`,
+    profileUrl: `${server}/${repo}/blob/${ref}/profile/profile.json`,
+    secretsUrl: `${server}/${repo}/settings/secrets/actions`,
+  };
+}
+
+// Adds a clickable link to the failed run (and to the setting that usually fixes it).
+export function appendAlertLinks(text, code, env = process.env, { detail = '' } = {}) {
+  const base = String(text ?? '').trim();
+  const ctx = githubContext(env);
+  if (!base || !ctx) return base;
+  const lines = [base];
+  const target =
+    ALERT_LINK_TARGETS[code] || (/PROFILE_INVALID/.test(String(detail)) ? { label: 'تنظیمات', key: 'profileUrl' } : null);
+  if (target) lines.push(`${target.label}: ${ctx[target.key]}`);
+  lines.push(`جزئیات اجرا: ${ctx.runUrl}`);
+  return lines.join('\n');
+}
+
 export const ALERT_TEXTS = {
   model_auth: 'کلید مدل رد شد یا دسترسی ندارد. از صفحهٔ رازهای مخزن، LLM_API_KEY را با یک کلید تازه عوض کن.',
   model_model: 'نام مدل پیدا نشد یا بازنشسته شده. از فهرست به‌روز ارائه‌دهنده یک مدل تازه انتخاب کن.',
