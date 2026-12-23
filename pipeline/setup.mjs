@@ -55,7 +55,7 @@ export async function runSetup({
       model: profile.model.model,
       system: 'فقط یک کلمه جواب بده.',
       user: 'سلام',
-      maxTokens: 16,
+      maxTokens: 600,
       timeoutMs: 60000,
       fetchImpl,
       redact,
