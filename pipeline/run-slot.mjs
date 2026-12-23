@@ -23,7 +23,7 @@ import { buildSystemPrompt, buildUserMessage } from './prompt.mjs';
 import { callWithRetry, MODEL_ERROR_FA } from './model.mjs';
 import { applyMechanicalFixes, qaPost, buildRepairMessage } from './qa.mjs';
 import { sendTelegram } from './telegram.mjs';
-import { alertForFailure, shouldAlert, recordAlert, tokenExpiryAlert, externalClockAlert, dailyCard, notifyOwner } from './alerts.mjs';
+import { alertForFailure, shouldAlert, recordAlert, tokenExpiryAlert, externalClockAlert, dailyCard, notifyOwner, formatAlert } from './alerts.mjs';
 
 async function readOwner(path) {
   try {
@@ -99,7 +99,7 @@ export async function runSlot({
     if (!shouldAlert(state, alert.code, now)) return;
     recordAlert(state, alert.code, now);
     if (!token || !ownerChatId) return;
-    const sent = await notifyOwner({ token, chatId: ownerChatId, text: alert.text, baseUrl: env.TELEGRAM_API_BASE || 'https://api.telegram.org' });
+    const sent = await notifyOwner({ token, chatId: ownerChatId, text: formatAlert(alert.text), baseUrl: env.TELEGRAM_API_BASE || 'https://api.telegram.org' });
     log(`  ALERT ${alert.code} ${sent.ok ? 'sent' : `skipped:${sent.reason}`}`);
   };
 
