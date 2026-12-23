@@ -203,11 +203,23 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
 
   const label = rules.source_line?.label || content.source_line || 'منبع:';
   if (url) {
+    const safeName = String(sourceName || 'منبع').replace(/[\[\]\n]/g, ' ').replace(/\s+/g, ' ').trim() || 'منبع';
     const { source } = splitSourceLine(next.body, label);
     if (!source) {
-      const safeName = String(sourceName || 'منبع').replace(/[\[\]\n]/g, ' ').replace(/\s+/g, ' ').trim() || 'منبع';
       const line = `${label} [${safeName}](${url})`;
       next.body = next.body ? `${next.body}\n\n${line}` : line;
+    } else {
+      const lines = next.body.split('\n');
+      const lastIndex = lines.findLastIndex((line) => line.trim());
+      const current = lines[lastIndex].trim();
+      const link = current.match(/\[([^\]]*)\]\((https?:\/\/[^\s)]+)\)/);
+      if (!link) {
+        lines[lastIndex] = `${label} [${safeName}](${url})`;
+        next.body = lines.join('\n');
+      } else if (/^https?:\/\//i.test(link[1].trim())) {
+        lines[lastIndex] = current.replace(link[0], `[${safeName}](${link[2]})`);
+        next.body = lines.join('\n');
+      }
     }
   }
 
