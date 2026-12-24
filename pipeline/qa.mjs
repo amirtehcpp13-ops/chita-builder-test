@@ -1,5 +1,6 @@
 import { canonicalEqual, canonicalOrEmpty, contentHash, freshness } from './normalize.mjs';
 import { POST_TYPES, VERIFICATIONS } from './profile.mjs';
+import { normalizeLayout } from './layouts.mjs';
 
 const TITLE_STOPWORDS = new Set(['و', 'یا', 'با', 'از', 'به', 'در', 'برای', 'که', 'تا', 'بر', 'این', 'آن', 'اما', 'ولی', 'هم', 'را', 'رو']);
 const TITLE_QUESTION_OPEN = /^(?:آیا|چرا|چطور|چگونه)(?:\s|$)/u;
@@ -35,6 +36,8 @@ export const QA_HINTS = {
   dedupe_key: 'dedupe_key فقط حروف کوچک لاتین و خط تیره باشد.',
   footer: 'جمله ثابت خواسته‌شده در قواعد پروفایل باید در متن باشد.',
   category_fresh: 'این خبر برای پنجره تازگی پروفایل قدیمی است؛ skip بده.',
+  layout_bullets: 'بدنه باید دو یا سه خط بولت‌دار داشته باشد؛ هر خط با «- » شروع شود و یک نکتهٔ مستقل باشد.',
+  layout_no_quote: 'در چینش کارتی فیلد quote باید خالی باشد.',
 };
 
 export function normalizeDigits(value) {
@@ -194,6 +197,7 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
 
   const maxTitle = Number(rules.title?.max_words || content.title_max_words || 12);
   next.title = trimTitle(String(next.title ?? '').replace(/\*\*/g, ' '), maxTitle);
+  if (normalizeLayout(profile.layout) === 'card') next.quote = '';
   next.body = String(next.body ?? '')
     .replace(/\r\n?/g, '\n')
     .replace(/^[ \t]*(?:\*\*)?[ \t]*چرا[\s\u200c]+مهم(?:[\s\u200c]+است|[\s\u200c]*ه)?[ \t]*[:：][ \t]*(?:\*\*)?[ \t]*/gmu, '')
@@ -320,14 +324,23 @@ export function qaPost(parsed, context = {}) {
   const paragraphs = bodyContent.split(/\n{2,}/).map((part) => part.trim()).filter(Boolean);
   const minParagraphs = Number(rules.body?.min_paragraphs ?? 2);
   const maxParagraphs = Number(rules.body?.max_paragraphs ?? 3);
-  add('body_paragraphs', type === 'breaking' ? true : paragraphs.length >= minParagraphs, `${paragraphs.length}`);
+  const layout = normalizeLayout(profile.layout);
+  add('body_paragraphs', type === 'breaking' || layout === 'card' ? true : paragraphs.length >= minParagraphs, `${paragraphs.length}`);
   add('body_paragraphs_max', paragraphs.length <= maxParagraphs + 1, `${paragraphs.length}`, false);
+
+  const bulletLines = bodyContent.split('\n').filter((line) => /^\s*[-–•]\s+\S/.test(line)).length;
+  if (layout === 'card') {
+    add('layout_bullets', bulletLines >= 2, `${bulletLines}`);
+    add('layout_no_quote', quote.length === 0, '', false);
+  } else if (layout === 'deep') {
+    add('layout_bullets', bulletLines >= 2, `${bulletLines}`, false);
+  }
 
   const lastParagraph = paragraphs.at(-1) || '';
   const cues = Array.isArray(rules.body?.why_cues) && rules.body.why_cues.length
     ? new RegExp(rules.body.why_cues.map(escapeRegExp).join('|'), 'u')
     : DEFAULT_WHY_CUES;
-  const whyOk = type === 'breaking' || cues.test(lastParagraph);
+  const whyOk = type === 'breaking' || layout === 'card' || cues.test(lastParagraph);
   add('why', whyOk, '', false);
   add('why_label', !WHY_LABEL.test(body));
 
@@ -393,7 +406,7 @@ export function qaPost(parsed, context = {}) {
 }
 
 export function buildRepairMessage({ user, parsed, qa }) {
-  const problems = [...(qa?.problems ?? []), ...((qa?.warnings ?? []).filter((name) => ['why', 'numbers_grounded'].includes(name)))];
+  const problems = [...(qa?.problems ?? []), ...((qa?.warnings ?? []).filter((name) => ['why', 'numbers_grounded', 'layout_bullets'].includes(name)))];
   const notes = problems.map((name) => `- ${name}: ${QA_HINTS[name] || 'این مورد را اصلاح کن.'}`);
   return `${user}
 
