@@ -5,7 +5,7 @@ import { normalizeLayout } from './layouts.mjs';
 const TITLE_STOPWORDS = new Set(['و', 'یا', 'با', 'از', 'به', 'در', 'برای', 'که', 'تا', 'بر', 'این', 'آن', 'اما', 'ولی', 'هم', 'را', 'رو']);
 const TITLE_QUESTION_OPEN = /^(?:آیا|چرا|چطور|چگونه)(?:\s|$)/u;
 const WHY_LABEL = /چرا[\s\u200c]+مهم(?:[\s\u200c]+است|[\s\u200c]*ه)?[ \t]*[:：]/u;
-const DEFAULT_WHY_CUES = /(مهمه|مهم است|مهم اینه|اهمیت|اهمیتش|نکته مهم|نکته اینجاست|از این جهت|به همین دلیل|به همین خاطر|به این ترتیب|از این رو|با این کار|این یعنی|در نتیجه|اثرش|اثر این|تأثیر|تاثیر|پیامد|نتیجه‌اش|نتیجه اینه|برای مخاطب|در عمل|در واقع|یعنی|کاربرد|کاربردی|مناسب|کمک می‌کند|کمک می‌کنه|اجازه می‌دهد|اجازه می‌ده|می‌توانید|می‌تونید|می‌توانند|می‌تونن)/u;
+const DEFAULT_WHY_CUES = /(مهمه|مهم است|مهم اینه|اهمیت|اهمیتش|نکته مهم|نکته اینجاست|از این جهت|به همین دلیل|به همین خاطر|به این ترتیب|از این رو|با این کار|این یعنی|در نتیجه|نشان می‌دهد|نشان می‌دهد که|نشان‌دهنده|اثرش|اثر این|تأثیر|تاثیر|پیامد|نتیجه‌اش|نتیجه اینه|برای مخاطب|در عمل|در واقع|یعنی|کاربرد|کاربردی|مناسب|کمک می‌کند|کمک می‌کنه|اجازه می‌دهد|اجازه می‌ده|می‌توانید|می‌تونید|می‌توانند|می‌تونن)/u;
 const PLACEHOLDER = /\[(نام|تاریخ|لینک|عدد|شرکت|منبع)\]/u;
 const EMOJI = /\p{Extended_Pictographic}/gu;
 
@@ -38,6 +38,9 @@ export const QA_HINTS = {
   category_fresh: 'این خبر برای پنجره تازگی پروفایل قدیمی است؛ skip بده.',
   layout_bullets: 'بدنه باید دو یا سه خط بولت‌دار داشته باشد؛ هر خط با «- » شروع شود و یک نکتهٔ مستقل باشد.',
   layout_no_quote: 'در چینش کارتی فیلد quote باید خالی باشد.',
+  source_once: 'لینک منبع باید فقط یک بار و در خط پایانی بیاید؛ تکرار آن در متن را حذف کن.',
+  title_emoji: 'ایموجی را از تیتر بردار و فقط در متن بیاور.',
+  language_fa: 'متن باید فارسی باشد؛ تیتر و بدنه را به فارسی روان بازنویسی کن و فقط نام‌های خاص را لاتین نگه دار.',
 };
 
 export function normalizeDigits(value) {
@@ -47,7 +50,7 @@ export function normalizeDigits(value) {
 }
 
 export function numbersIn(value) {
-  return [...normalizeDigits(value).matchAll(/\d+(?:[.,]\d+)?/g)].map((match) => match[0].replace(/,/g, ''));
+  return [...normalizeDigits(value).matchAll(/\d+(?:[.,٬]\d+)*/g)].map((match) => match[0].replace(/[,٬]/g, ''));
 }
 
 const NUMBER_WORDS = {
@@ -197,6 +200,7 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
 
   const maxTitle = Number(rules.title?.max_words || content.title_max_words || 12);
   next.title = trimTitle(String(next.title ?? '').replace(/\*\*/g, ' '), maxTitle);
+  next.title = next.title.replace(/\p{Extended_Pictographic}/gu, '').replace(/[ \t]{2,}/g, ' ').trim();
   if (normalizeLayout(profile.layout) === 'card') next.quote = '';
   next.body = String(next.body ?? '')
     .replace(/\r\n?/g, '\n')
@@ -224,6 +228,33 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
         lines[lastIndex] = current.replace(link[0], `[${safeName}](${link[2]})`);
         next.body = lines.join('\n');
       }
+    }
+  }
+
+  // A model sometimes pastes the source link inside a paragraph before the real source line; strip it.
+  if (url) {
+    const lines = next.body.split('\n');
+    const lastIndex = lines.findLastIndex((line) => line.trim());
+    const escapedUrl = url.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const escapedLabel = label.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const emptied = new Set();
+    let changed = false;
+    for (let index = 0; index < lastIndex; index += 1) {
+      if (!lines[index].includes(url)) continue;
+      const before = lines[index].trim();
+      lines[index] = lines[index]
+        .replace(new RegExp(`(?:${escapedLabel}\\s*)?${escapedUrl}`, 'g'), '')
+        .replace(/[ \t]{2,}/g, ' ')
+        .trim();
+      changed = true;
+      if (before && !lines[index]) emptied.add(index);
+    }
+    if (changed) {
+      next.body = lines
+        .filter((_, index) => !emptied.has(index))
+        .join('\n')
+        .replace(/\n{3,}/g, '\n\n')
+        .trim();
     }
   }
 
@@ -320,6 +351,12 @@ export function qaPost(parsed, context = {}) {
     title.length > 0 && !(rules.title?.forbid_question !== false && TITLE_QUESTION_OPEN.test(title)) && !TITLE_STOPWORDS.has(lastWord)
   );
 
+  const persianLetters = (text) => (String(text).match(/[\u0600-\u06FF]/g) || []).length;
+  const latinLetters = (text) => (String(text).match(/[A-Za-z]/g) || []).length;
+  const bodyLetters = persianLetters(body) + latinLetters(body);
+  const persianShare = bodyLetters ? persianLetters(body) / bodyLetters : 0;
+  add('language_fa', persianLetters(title) > 0 && persianLetters(body) > 0 && persianShare >= 0.5, `${Math.round(persianShare * 100)}%`);
+
   const { content: bodyContent, source } = splitSourceLine(body, label);
   const paragraphs = bodyContent.split(/\n{2,}/).map((part) => part.trim()).filter(Boolean);
   const minParagraphs = Number(rules.body?.min_paragraphs ?? 2);
@@ -347,6 +384,7 @@ export function qaPost(parsed, context = {}) {
   const sourceUrl = source.match(/https?:\/\/[^\s)]+/)?.[0] ?? '';
   const labelOk = source ? hasLabel(source.split('\n').at(-1), label) : false;
   add('source', Boolean(source) && labelOk && canonicalEqual(sourceUrl, url), source ? 'ok' : 'missing');
+  add('source_once', !url || body.split(url).length - 1 <= 1, url ? String(body.split(url).length - 1) : '', false);
   add('source_url', canonicalEqual(parsed.source_url, url));
 
   const sourceText = `${article.title ?? ''} ${article.description ?? ''} ${article.content ?? ''}`;
@@ -370,6 +408,8 @@ export function qaPost(parsed, context = {}) {
   const emojiCount = (`${title}\n${body}\n${quote}`.match(EMOJI) || []).length;
   const emojiMax = Number(rules.style?.emoji_max);
   add('emoji_limit', !Number.isFinite(emojiMax) || emojiCount <= emojiMax, `${emojiCount}/${emojiMax}`, false);
+  add('title_emoji', !EMOJI.test(title), '', false);
+  EMOJI.lastIndex = 0;
 
   const caption = [title, body, quote].filter(Boolean).join('\n\n');
   const limit = Number(content.caption_safe_limit ?? 900);
@@ -406,7 +446,7 @@ export function qaPost(parsed, context = {}) {
 }
 
 export function buildRepairMessage({ user, parsed, qa }) {
-  const problems = [...(qa?.problems ?? []), ...((qa?.warnings ?? []).filter((name) => ['why', 'numbers_grounded', 'layout_bullets'].includes(name)))];
+  const problems = [...(qa?.problems ?? []), ...((qa?.warnings ?? []).filter((name) => ['why', 'numbers_grounded', 'layout_bullets', 'title_emoji'].includes(name)))];
   const notes = problems.map((name) => `- ${name}: ${QA_HINTS[name] || 'این مورد را اصلاح کن.'}`);
   return `${user}
 
