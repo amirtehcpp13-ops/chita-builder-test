@@ -9,6 +9,7 @@
   "timezone": "Asia/Tehran",
   "audience": "general",
   "tone": "casual",
+  "layout": "standard",
   "categories": [
     {
       "id": "iran",
