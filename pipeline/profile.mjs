@@ -1,5 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
+import { LAYOUTS, DEFAULT_LAYOUT, applyLayoutContent, layoutOverridesTitle } from './layouts.mjs';
 
 export const PROFILE_VERSION = 1;
 export const POST_TYPES = ['breaking', 'standard', 'deep'];
@@ -151,6 +152,9 @@ export function validateProfile({ profile, sources, rules }) {
   }
 
   const content = { ...DEFAULT_CONTENT, ...(profile.content ?? {}) };
+  if (profile.layout !== undefined && !LAYOUTS.includes(String(profile.layout))) {
+    errors.push('چینش پست نامعتبر است.');
+  }
   if (!Number.isFinite(Number(content.title_max_words)) || Number(content.title_max_words) < 3) errors.push('سقف کلمات تیتر نامعتبر است.');
   if (!Number.isFinite(Number(content.caption_safe_limit)) || Number(content.caption_safe_limit) > 1024) errors.push('سقف کپشن نامعتبر است.');
   if (!Number.isFinite(Number(content.freshness_hours)) || Number(content.freshness_hours) < 1) errors.push('پنجره تازگی نامعتبر است.');
@@ -220,16 +224,19 @@ export function validateProfile({ profile, sources, rules }) {
 }
 
 export function normalizeProfile(profile, sources, rules, prompt) {
-  const content = { ...DEFAULT_CONTENT, ...(profile.content ?? {}) };
-  content.post_types = { ...DEFAULT_CONTENT.post_types, ...(profile.content?.post_types ?? {}) };
+  const layout = LAYOUTS.includes(String(profile.layout ?? '').trim()) ? String(profile.layout).trim() : DEFAULT_LAYOUT;
+  const baseContent = { ...DEFAULT_CONTENT, ...(profile.content ?? {}) };
+  baseContent.post_types = { ...DEFAULT_CONTENT.post_types, ...(profile.content?.post_types ?? {}) };
+  const content = applyLayoutContent(baseContent, layout);
   const mergedRules = mergeRules(rules ?? {});
-  if (!mergedRules.title.max_words) mergedRules.title.max_words = content.title_max_words;
+  if (!rules?.title?.max_words || layoutOverridesTitle(layout)) mergedRules.title.max_words = content.title_max_words;
   const mergedProfile = {
     ...profile,
     version: Number(profile.version ?? PROFILE_VERSION),
     language: profile.language || 'fa',
     timezone: profile.timezone || 'Asia/Tehran',
     tone: profile.tone || 'casual',
+    layout,
     audience: profile.audience || 'general',
     content,
     relevance: { mode: 'off', include: [], exclude: [], ...(profile.relevance ?? {}) },
