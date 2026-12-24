@@ -1,13 +1,15 @@
 import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { LAYOUTS, DEFAULT_LAYOUT, applyLayoutContent, layoutOverridesTitle } from './layouts.mjs';
+import { TONES, DEFAULT_TONE, normalizeTone, applyToneContent, toneEmojiMax, toneTemperature } from './tones.mjs';
+
+export { TONES };
 
 export const PROFILE_VERSION = 1;
 export const POST_TYPES = ['breaking', 'standard', 'deep'];
 export const VERIFICATIONS = ['official', 'reported', 'rumor', 'unverified'];
 export const ORIGINS = ['domestic', 'foreign'];
 export const LANGS = ['fa', 'en'];
-export const TONES = ['casual', 'formal', 'educational'];
 export const AUDIENCES = ['general', 'beginner', 'expert'];
 
 export const DEFAULT_CONTENT = {
@@ -155,6 +157,9 @@ export function validateProfile({ profile, sources, rules }) {
   if (profile.layout !== undefined && !LAYOUTS.includes(String(profile.layout))) {
     errors.push('چینش پست نامعتبر است.');
   }
+  if (profile.tone !== undefined && !TONES.includes(String(profile.tone))) {
+    errors.push('لحن پست نامعتبر است.');
+  }
   if (!Number.isFinite(Number(content.title_max_words)) || Number(content.title_max_words) < 3) errors.push('سقف کلمات تیتر نامعتبر است.');
   if (!Number.isFinite(Number(content.caption_safe_limit)) || Number(content.caption_safe_limit) > 1024) errors.push('سقف کپشن نامعتبر است.');
   if (!Number.isFinite(Number(content.freshness_hours)) || Number(content.freshness_hours) < 1) errors.push('پنجره تازگی نامعتبر است.');
@@ -225,17 +230,19 @@ export function validateProfile({ profile, sources, rules }) {
 
 export function normalizeProfile(profile, sources, rules, prompt) {
   const layout = LAYOUTS.includes(String(profile.layout ?? '').trim()) ? String(profile.layout).trim() : DEFAULT_LAYOUT;
+  const tone = normalizeTone(profile.tone);
   const baseContent = { ...DEFAULT_CONTENT, ...(profile.content ?? {}) };
   baseContent.post_types = { ...DEFAULT_CONTENT.post_types, ...(profile.content?.post_types ?? {}) };
-  const content = applyLayoutContent(baseContent, layout);
+  const content = applyToneContent(applyLayoutContent(baseContent, layout), tone);
   const mergedRules = mergeRules(rules ?? {});
   if (!rules?.title?.max_words || layoutOverridesTitle(layout)) mergedRules.title.max_words = content.title_max_words;
+  mergedRules.style.emoji_max = toneEmojiMax(tone);
   const mergedProfile = {
     ...profile,
     version: Number(profile.version ?? PROFILE_VERSION),
     language: profile.language || 'fa',
     timezone: profile.timezone || 'Asia/Tehran',
-    tone: profile.tone || 'casual',
+    tone,
     layout,
     audience: profile.audience || 'general',
     content,
@@ -253,6 +260,7 @@ export function normalizeProfile(profile, sources, rules, prompt) {
     features: { auto_discover: true, source_health: true, bypass: false, ...(profile.features ?? {}) },
   };
   mergedProfile.model.fallback = { base_url: '', model: '', ...(profile.model?.fallback ?? {}) };
+  mergedProfile.model.temperature = toneTemperature(tone);
   const fallbackList = Array.isArray(profile.model?.fallbacks) ? profile.model.fallbacks : [];
   const normalizedFallbacks = fallbackList
     .map((item) => ({ base_url: '', model: '', ...(item ?? {}) }))
