@@ -1,5 +1,6 @@
 import { POST_TYPES, VERIFICATIONS } from './profile.mjs';
 import { layoutPrompt, layoutBodyRule, normalizeLayout } from './layouts.mjs';
+import { tonePrompt, toneHint, normalizeTone } from './tones.mjs';
 
 export function categoryList(profile) {
   return (profile.categories ?? []).map((category) => `${category.id} (${category.label})`).join('، ');
@@ -37,6 +38,7 @@ export function outputContract(profile, rules = {}) {
 - دسته باید یکی از این شناسه‌ها باشد: ${categoryList(profile)}.
 - نوع پست و طول بدنه: ${ranges}.
 - تیتر حداکثر ${content.title_max_words} کلمه، یک جمله کامل خبری، بدون علامت سؤال و بدون Markdown.
+- لحن خواسته‌شده: ${toneHint(profile.tone)}
 ${layoutBodyRule(profile.layout)}
 - خط پایانی بدنه دقیقاً با «${label}» شروع شود و لینک منبع همان لینک ورودی باشد.
 - image_url یا رشته خالی است یا دقیقاً همان تصویر مجاز ورودی؛ آدرس تازه نساز.
@@ -46,8 +48,9 @@ ${layoutBodyRule(profile.layout)}
 
 export function buildSystemPrompt({ profile, rules = {}, prompt }) {
   const base = String(prompt ?? '').trim();
+  const tone = normalizeTone(profile?.tone);
   const layout = normalizeLayout(profile?.layout);
-  return [base, layoutPrompt(layout), outputContract(profile, rules)].filter(Boolean).join('\n\n---\n\n');
+  return [base, tonePrompt(tone), layoutPrompt(layout), outputContract(profile, rules)].filter(Boolean).join('\n\n---\n\n');
 }
 
 export function buildUserMessage({ profile, source, item, article, url, now, imageUrl = '', maxAgeHours = 72 }) {
