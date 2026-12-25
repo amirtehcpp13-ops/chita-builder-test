@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T09:49:12.045Z",
+  "updatedAt": "2026-12-25T13:46:20.494Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -121,6 +121,16 @@
       "at": "2026-12-25T09:43:03.196Z",
       "sourceId": "mehrnews",
       "title": "حسینی بوشهری: مسئولان جبهه اقتصادی را همپای جبهه دفاعی تقویت کنند"
+    },
+    "url:95b5ca4aef92ddae": {
+      "at": "2026-12-25T13:45:53.810Z",
+      "sourceId": "bbc-persian",
+      "title": "آلودگی هوا؛ مدارس تهران حضوری بدون فعالیت ورزشی، مدارس آذربایجان شرقی غیرحضوری"
+    },
+    "title:b6262c13eb5bdfc9": {
+      "at": "2026-12-25T13:45:53.810Z",
+      "sourceId": "bbc-persian",
+      "title": "آلودگی هوا؛ مدارس تهران حضوری بدون فعالیت ورزشی، مدارس آذربایجان شرقی غیرحضوری"
     }
   },
   "slots": {
@@ -153,6 +163,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-25T09:49:12.044Z"
+    },
+    "2026-12-25T16:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-25T13:46:20.493Z"
     }
   },
   "published": [
@@ -299,6 +314,30 @@
       "method": "sendPhoto",
       "slot": "2026-12-25T12:30",
       "at": "2026-12-25T09:49:12.044Z"
+    },
+    {
+      "title": "استانداری تهران مدارس حضوری می‌کند؛ مدارس آذربایجان شرقی غیرحضوری",
+      "category": "iran",
+      "post_type": "breaking",
+      "importance": 4,
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_persian/cb67/live/d3d3fda0-0061-11f2-b462-6bbda1ac84cb.jpg",
+      "source_url": "https://www.bbc.com/persian/articles/c3vggrw85lz5o?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc-persian",
+      "sourceName": "بی‌بی‌سی فارسی",
+      "origin": "foreign",
+      "lang": "fa",
+      "dedupe_key": "tehran-azeri-schools",
+      "sourceTitle": "آلودگی هوا؛ مدارس تهران حضوری بدون فعالیت ورزشی، مدارس آذربایجان شرقی غیرحضوری",
+      "sourcePublished": "Fri, 25 Dec 2026 13:24:41 GMT",
+      "writer": "primary",
+      "qa": {
+        "score": 33,
+        "possible": 33
+      },
+      "messageId": 26,
+      "method": "sendPhoto",
+      "slot": "2026-12-25T16:30",
+      "at": "2026-12-25T13:46:20.493Z"
     }
   ],
   "lastCardDate": "2026-12-25"
