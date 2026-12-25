@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T13:46:20.494Z",
+  "updatedAt": "2026-12-25T17:29:15.015Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -131,6 +131,16 @@
       "at": "2026-12-25T13:45:53.810Z",
       "sourceId": "bbc-persian",
       "title": "آلودگی هوا؛ مدارس تهران حضوری بدون فعالیت ورزشی، مدارس آذربایجان شرقی غیرحضوری"
+    },
+    "url:a64ce196722a6840": {
+      "at": "2026-12-25T17:29:02.692Z",
+      "sourceId": "ilna",
+      "title": "دیدار وزیر امور خارجه و رئیس دفتر ریاست‌جمهوری ازبکستان"
+    },
+    "title:df1e5ea6e517bf24": {
+      "at": "2026-12-25T17:29:02.692Z",
+      "sourceId": "ilna",
+      "title": "دیدار وزیر امور خارجه و رئیس دفتر ریاست‌جمهوری ازبکستان"
     }
   },
   "slots": {
@@ -168,6 +178,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-25T13:46:20.493Z"
+    },
+    "2026-12-25T20:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-25T17:29:15.014Z"
     }
   },
   "published": [
@@ -338,6 +353,30 @@
       "method": "sendPhoto",
       "slot": "2026-12-25T16:30",
       "at": "2026-12-25T13:46:20.493Z"
+    },
+    {
+      "title": "وزیر امور خارجه ایران در دیدار با رئیس دفتر ریاست‌جمهوری ازبکستان",
+      "category": "iran",
+      "post_type": "breaking",
+      "importance": 3,
+      "image_url": "https://cdn.ilna.ir/thumbnail/d3hKd1Y3P5MC/OSpq35AreCK2H7faP-5WZzugClBfraHY_6BYaNtZ3wR_wnI8U16bIbhNtFmdMziNxEvSQUEjEF5bj-bUvBQ3RRiL62s6FWWm7cDxAe5zPhhnpxpSMACE85ckfrOV0nWQ/179821841671927800.jpg",
+      "source_url": "https://www.ilna.ir/fa/tiny/news-1884070",
+      "sourceId": "ilna",
+      "sourceName": "ایلنا",
+      "origin": "domestic",
+      "lang": "fa",
+      "dedupe_key": "mirzaiyaf-arghachi-meeting",
+      "sourceTitle": "دیدار وزیر امور خارجه و رئیس دفتر ریاست‌جمهوری ازبکستان",
+      "sourcePublished": "Fri, 25 Dec 2026 17:26:19 +0000",
+      "writer": "primary",
+      "qa": {
+        "score": 33,
+        "possible": 33
+      },
+      "messageId": 27,
+      "method": "sendPhoto",
+      "slot": "2026-12-25T20:30",
+      "at": "2026-12-25T17:29:15.014Z"
     }
   ],
   "lastCardDate": "2026-12-25"
