@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T17:32:31.589Z",
+  "updatedAt": "2026-12-25T05:43:20.723Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -61,6 +61,26 @@
       "at": "2026-12-24T17:32:15.314Z",
       "sourceId": "bbc-world",
       "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension"
+    },
+    "url:90be4442d94911ef": {
+      "at": "2026-12-25T05:43:06.351Z",
+      "sourceId": "irna",
+      "title": "تیم های نامحسوس پلیس راه همدان در کمین رانندگان پرسرعت"
+    },
+    "title:15792d841c49a998": {
+      "at": "2026-12-25T05:43:06.351Z",
+      "sourceId": "irna",
+      "title": "تیم های نامحسوس پلیس راه همدان در کمین رانندگان پرسرعت"
+    },
+    "url:4c9ab4bedfd46b2c": {
+      "at": "2026-12-25T05:43:06.351Z",
+      "sourceId": "khabaronline",
+      "title": "هشدار حمله هوایی در پایگاه انگلیس در قبرس"
+    },
+    "title:9acac8dfd8b23e92": {
+      "at": "2026-12-25T05:43:06.351Z",
+      "sourceId": "khabaronline",
+      "title": "هشدار حمله هوایی در پایگاه انگلیس در قبرس"
     }
   },
   "slots": {
@@ -83,6 +103,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-24T17:32:31.397Z"
+    },
+    "2026-12-25T08:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-25T05:43:20.572Z"
     }
   },
   "published": [
@@ -181,7 +206,31 @@
       "method": "sendPhoto",
       "slot": "2026-12-24T20:30",
       "at": "2026-12-24T17:32:31.397Z"
+    },
+    {
+      "title": "هشدار حمله هوایی در پایگاه انگلیس قبرس به دلیل شیء مشکوک",
+      "category": "world",
+      "post_type": "breaking",
+      "importance": 3,
+      "image_url": "https://media.khabaronline.ir/d/2026/12/25/4/6522238.jpg?ts=1798177222000",
+      "source_url": "https://www.khabaronline.ir/news/2318797/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AD%D9%85%D9%84%D9%87-%D9%87%D9%88%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%D9%82%D8%A8%D8%B1%D8%B3",
+      "sourceId": "khabaronline",
+      "sourceName": "خبرآنلاین",
+      "origin": "domestic",
+      "lang": "fa",
+      "dedupe_key": "british-base-cyprus-air-alert",
+      "sourceTitle": "هشدار حمله هوایی در پایگاه انگلیس در قبرس",
+      "sourcePublished": "Fri, 25 Dec 2026 05:40:48 GMT",
+      "writer": "primary",
+      "qa": {
+        "score": 33,
+        "possible": 33
+      },
+      "messageId": 24,
+      "method": "sendPhoto",
+      "slot": "2026-12-25T08:30",
+      "at": "2026-12-25T05:43:20.571Z"
     }
   ],
-  "lastCardDate": "2026-12-24"
+  "lastCardDate": "2026-12-25"
 }
