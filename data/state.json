@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T17:29:15.015Z",
+  "updatedAt": "2026-12-26T05:30:42.152Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -141,6 +141,16 @@
       "at": "2026-12-25T17:29:02.692Z",
       "sourceId": "ilna",
       "title": "دیدار وزیر امور خارجه و رئیس دفتر ریاست‌جمهوری ازبکستان"
+    },
+    "url:da20837c6d578689": {
+      "at": "2026-12-26T05:30:25.248Z",
+      "sourceId": "bbc-persian",
+      "title": "پس از کشته شدن خامنه‌ای، چرا هفت اقامتگاه کیم جونگ اون بازسازی شدند؟"
+    },
+    "title:e68e76fe1cb3851b": {
+      "at": "2026-12-26T05:30:25.248Z",
+      "sourceId": "bbc-persian",
+      "title": "پس از کشته شدن خامنه‌ای، چرا هفت اقامتگاه کیم جونگ اون بازسازی شدند؟"
     }
   },
   "slots": {
@@ -183,6 +193,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-25T17:29:15.014Z"
+    },
+    "2026-12-26T08:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-26T05:30:41.908Z"
     }
   },
   "published": [
@@ -377,7 +392,31 @@
       "method": "sendPhoto",
       "slot": "2026-12-25T20:30",
       "at": "2026-12-25T17:29:15.014Z"
+    },
+    {
+      "title": "هفت اقامتگاه کیم جونگ اون پس از کشته شدن خامنه‌ای بازسازی",
+      "category": "world",
+      "post_type": "standard",
+      "importance": 3,
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_persian/dc6d/live/df002c40-f926-11f1-8195-9b194497d3ab.jpg",
+      "source_url": "https://www.bbc.com/persian/articles/crwyy4l0l5llo?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc-persian",
+      "sourceName": "بی‌بی‌سی فارسی",
+      "origin": "foreign",
+      "lang": "fa",
+      "dedupe_key": "kim-jong-un-residences-rebuild",
+      "sourceTitle": "پس از کشته شدن خامنه‌ای، چرا هفت اقامتگاه کیم جونگ اون بازسازی شدند؟",
+      "sourcePublished": "Sat, 26 Dec 2026 05:26:17 GMT",
+      "writer": "primary",
+      "qa": {
+        "score": 33,
+        "possible": 33
+      },
+      "messageId": 28,
+      "method": "sendMessage",
+      "slot": "2026-12-26T08:30",
+      "at": "2026-12-26T05:30:41.908Z"
     }
   ],
-  "lastCardDate": "2026-12-25"
+  "lastCardDate": "2026-12-26"
 }
