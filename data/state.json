@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T09:30:34.912Z",
+  "updatedAt": "2026-12-26T13:37:54.297Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -181,6 +181,16 @@
       "at": "2026-12-26T09:30:16.856Z",
       "sourceId": "mehrnews",
       "title": "رانش زمین در اکوادور ۱۷ کشته بر جا گذاشت"
+    },
+    "url:99734894d62ccee9": {
+      "at": "2026-12-26T13:37:35.445Z",
+      "sourceId": "khabaronline",
+      "title": "داور بازی‌های معوقه استقلال و تراکتور مشخص شد"
+    },
+    "title:62bcacd15b2e6890": {
+      "at": "2026-12-26T13:37:35.445Z",
+      "sourceId": "khabaronline",
+      "title": "داور بازی‌های معوقه استقلال و تراکتور مشخص شد"
     }
   },
   "slots": {
@@ -233,6 +243,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-26T09:30:34.912Z"
+    },
+    "2026-12-26T16:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-26T13:37:54.297Z"
     }
   },
   "published": [
@@ -475,6 +490,30 @@
       "method": "sendPhoto",
       "slot": "2026-12-26T12:30",
       "at": "2026-12-26T09:30:34.912Z"
+    },
+    {
+      "title": "داوران بازی‌های معوقه استقلال و تراکتور مشخص شدند",
+      "category": "iran",
+      "post_type": "standard",
+      "importance": 3,
+      "image_url": "https://cdn.khabaronline.ir/thumbnail/47NmAbcdJAwN/eFjMMBEaJFeOlwaB5nP6HJNCzwN5ymD_elEVhCdYTEc-8T-PmJuYpaJGZK8iytJOGb-VwFsKfPG1cW49oscte30r01bmUUHWV-LQcLcUPuhj6SNEU5eWbmb6vlyaLL09/%D9%88%D8%AD%DB%8C%D8%AF+%DA%A9%D8%A7%D8%B8%D9%85%DB%8C.jpg",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2319161",
+      "sourceId": "khabaronline",
+      "sourceName": "خبرآنلاین",
+      "origin": "domestic",
+      "lang": "fa",
+      "dedupe_key": "daor-bazihaye-esteghlal-tractor",
+      "sourceTitle": "داور بازی‌های معوقه استقلال و تراکتور مشخص شد",
+      "sourcePublished": "Sat, 26 Dec 2026 13:36:47 +0000",
+      "writer": "primary",
+      "qa": {
+        "score": 33,
+        "possible": 33
+      },
+      "messageId": 30,
+      "method": "sendPhoto",
+      "slot": "2026-12-26T16:30",
+      "at": "2026-12-26T13:37:54.297Z"
     }
   ],
   "lastCardDate": "2026-12-26"
