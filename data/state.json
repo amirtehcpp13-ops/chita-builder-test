@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T05:30:42.152Z",
+  "updatedAt": "2026-12-26T09:30:34.912Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -151,6 +151,36 @@
       "at": "2026-12-26T05:30:25.248Z",
       "sourceId": "bbc-persian",
       "title": "پس از کشته شدن خامنه‌ای، چرا هفت اقامتگاه کیم جونگ اون بازسازی شدند؟"
+    },
+    "url:477d4454d599876c": {
+      "at": "2026-12-26T09:30:16.856Z",
+      "sourceId": "irna",
+      "title": "تنگه هرمز معادلات را تغییر داد/چرا نفت ۲۰۰ دلاری محقق نشد؟"
+    },
+    "title:f329a71df352192d": {
+      "at": "2026-12-26T09:30:16.856Z",
+      "sourceId": "irna",
+      "title": "تنگه هرمز معادلات را تغییر داد/چرا نفت ۲۰۰ دلاری محقق نشد؟"
+    },
+    "url:28a028975905f57f": {
+      "at": "2026-12-26T09:30:16.856Z",
+      "sourceId": "isna",
+      "title": "اعلامیه خبرساز پزشک تبریزی که همسر و مادربزرگش را کشت"
+    },
+    "title:aa510b840b154c0d": {
+      "at": "2026-12-26T09:30:16.856Z",
+      "sourceId": "isna",
+      "title": "اعلامیه خبرساز پزشک تبریزی که همسر و مادربزرگش را کشت"
+    },
+    "url:649a22b63bd16f15": {
+      "at": "2026-12-26T09:30:16.856Z",
+      "sourceId": "mehrnews",
+      "title": "رانش زمین در اکوادور ۱۷ کشته بر جا گذاشت"
+    },
+    "title:cee37e1540e7f6a5": {
+      "at": "2026-12-26T09:30:16.856Z",
+      "sourceId": "mehrnews",
+      "title": "رانش زمین در اکوادور ۱۷ کشته بر جا گذاشت"
     }
   },
   "slots": {
@@ -198,6 +228,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-26T05:30:41.908Z"
+    },
+    "2026-12-26T12:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-26T09:30:34.912Z"
     }
   },
   "published": [
@@ -416,6 +451,30 @@
       "method": "sendMessage",
       "slot": "2026-12-26T08:30",
       "at": "2026-12-26T05:30:41.908Z"
+    },
+    {
+      "title": "رانش زمین در شمال‌غرب اکوادور ۱۷ کشته بر جا گذاشت",
+      "category": "world",
+      "post_type": "breaking",
+      "importance": 4,
+      "image_url": "https://media.mehrnews.com/d/2026/12/26/4/6315523.jpg?ts=1798277061330",
+      "source_url": "https://www.mehrnews.com/news/7053866/%D8%B1%D8%A7%D9%86%D8%B4-%D8%B2%D9%85%DB%8C%D9%86-%D8%AF%D8%B1-%D8%A7%DA%A9%D9%88%D8%A7%D8%AF%D9%88%D8%B1-%DB%B1%DB%B7-%DA%A9%D8%B4%D8%AA%D9%87-%D8%A8%D8%B1-%D8%AC%D8%A7-%DA%AF%D8%B0%D8%A7%D8%B4%D8%AA",
+      "sourceId": "mehrnews",
+      "sourceName": "خبرگزاری مهر",
+      "origin": "domestic",
+      "lang": "fa",
+      "dedupe_key": "ecuador-landslide-17dead",
+      "sourceTitle": "رانش زمین در اکوادور ۱۷ کشته بر جا گذاشت",
+      "sourcePublished": "Sat, 26 Dec 2026 09:26:35 GMT",
+      "writer": "primary",
+      "qa": {
+        "score": 33,
+        "possible": 33
+      },
+      "messageId": 29,
+      "method": "sendPhoto",
+      "slot": "2026-12-26T12:30",
+      "at": "2026-12-26T09:30:34.912Z"
     }
   ],
   "lastCardDate": "2026-12-26"
