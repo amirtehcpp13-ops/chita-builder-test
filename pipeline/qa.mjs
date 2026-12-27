@@ -229,6 +229,17 @@ function fitCaption(parsed, limit, label) {
   return { body, quote };
 }
 
+// Split a paragraph into sentences; emoji-only fragments stay attached to the sentence before them.
+function splitSentences(paragraph) {
+  const parts = String(paragraph).split(/(?<=[.!؟…])\s+/u).map((s) => s.trim()).filter(Boolean);
+  const out = [];
+  for (const part of parts) {
+    if (!/[\u0600-\u06FF]/.test(part) && out.length) out[out.length - 1] = `${out[out.length - 1]} ${part}`;
+    else out.push(part);
+  }
+  return out;
+}
+
 // Short tones (casual, energetic) must stay short. When the model still writes too much,
 // drop whole sentences from the end of the longest paragraph (never cut mid-sentence).
 function trimShortToneBody(body, maxVisible, label, { keepEmoji = false } = {}) {
@@ -241,14 +252,14 @@ function trimShortToneBody(body, maxVisible, label, { keepEmoji = false } = {}) 
     let index = -1;
     let best = 0;
     paragraphs.forEach((paragraph, i) => {
-      const sentences = paragraph.split(/(?<=[.!؟…])\s+/u).map((s) => s.trim()).filter(Boolean);
+      const sentences = splitSentences(paragraph);
       if (sentences.length >= 2 && paragraph.length > best) {
         best = paragraph.length;
         index = i;
       }
     });
     if (index < 0) break;
-    const sentences = paragraphs[index].split(/(?<=[.!؟…])\s+/u).map((s) => s.trim()).filter(Boolean);
+    const sentences = splitSentences(paragraphs[index]);
     // First paragraph keeps the news lead; the last paragraph keeps its closing point.
     const dropped = index === paragraphs.length - 1 ? sentences.shift() : sentences.pop();
     const emoji = (String(dropped).match(/\p{Extended_Pictographic}/gu) || [])[0];
