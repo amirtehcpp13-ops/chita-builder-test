@@ -317,7 +317,7 @@ export async function runSlot({
     if (send && !noTelegram) {
       try {
         const sent = await sendTelegram(
-          { ...post, image_url: post.image_url || '' },
+          { ...post, layout: profile.layout, image_url: post.image_url || '' },
           {
             token,
             chatId,
