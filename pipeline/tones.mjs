@@ -2,11 +2,12 @@ export const TONES = ['formal', 'casual', 'energetic', 'analytical'];
 export const DEFAULT_TONE = 'casual';
 
 // Numeric settings per tone. emoji sets content.emoji, emoji_max sets rules.style.emoji_max,
-// temperature sets model.temperature.
+// temperature sets model.temperature, post_types overrides the body length ranges of the
+// standard layout (card and deep keep their own ranges).
 export const TONE_CONTENT = {
   formal: { emoji: 'none', emoji_max: 0, temperature: 0.4 },
-  casual: { emoji: 'low', emoji_max: 2, temperature: 0.6 },
-  energetic: { emoji: 'medium', emoji_max: 4, temperature: 0.8 },
+  casual: { emoji: 'low', emoji_max: 2, temperature: 0.6, post_types: { standard: [260, 430] } },
+  energetic: { emoji: 'medium', emoji_max: 4, temperature: 0.8, post_types: { standard: [190, 310] } },
   analytical: { emoji: 'low', emoji_max: 1, temperature: 0.5 },
 };
 
@@ -36,23 +37,24 @@ export const TONE_GUIDES = {
   casual: {
     id: 'casual',
     title: 'ساده و خودمانی',
-    summary: 'زبان روشن و روان، مثل خبرنگاری که برای دوستش خبر می‌گوید.',
+    summary: 'دو پاراگراف کوتاه و روان، مثل خبرنگاری که برای دوستش خبر می‌گوید؛ اختیاری یک نقل‌قول کوتاه بین دو پاراگراف.',
     sample: {
       title: 'از ماه آینده فایل بین اندروید و آیفون راحت‌تر رد و بدل می‌شود',
       body:
-        'خلاصه‌اش این است که اپل و گوگل بالاخره سر یک استاندارد مشترک انتقال فایل به توافق رسیدند و از ماه آینده روشنش می‌کنند.\n\n' +
-        'یعنی دیگر لازم نیست برای فرستادن یک عکس یا ویدیو از گوشی اندروید به آیفون دنبال برنامهٔ واسطه بگردی. این تغییر کار هر دو دسته کاربر را راحت‌تر می‌کند.\n\n' +
+        'اپل و گوگل بالاخره سر یک استاندارد مشترک انتقال فایل به توافق رسیدند و از ماه آینده روشنش می‌کنند.\n\n' +
+        'یعنی دیگر برای فرستادن عکس از اندروید به آیفون لازم نیست دنبال برنامهٔ واسطه بگردی و کار هر دو دسته کاربر راحت‌تر می‌شود.\n\n' +
         'منبع: نام رسانه',
     },
     prompt: [
       '- لحن ساده و خودمانی است، مثل خبرنگاری که برای دوستش خبر می‌گوید.',
+      '- پست کوتاه است: دقیقاً دو پاراگراف، هر پاراگراف حداکثر دو خط (حدود دو جملهٔ کوتاه).',
+      '- پست را مستقیم با خود خبر شروع کن؛ با عبارت‌هایی مثل «خلاصه‌اش این است که» شروع نکن.',
       '- تیتر را با فعل محاوره‌ای و ساده بنویس (مثلاً «می‌خواهد ...»، «قرار است ...»، «راحت شد»)؛ ساخت رسمی مثل «اعلام آمادگی کرد» را برای تیتر به کار نبر.',
-      '- بدنه دو پاراگراف است؛ پاراگراف اول را می‌توانی با «خلاصه‌اش این است که ...» شروع کنی.',
       '- جمله‌ها کوتاه و روان؛ از واژه‌های اداری و رسمی مثل «ضمن»، «لزوم»، «برخوردار است» پرهیز کن؛ «یعنی» آزاد است.',
       '- ایموجی حداکثر یکی دو تا و فقط در متن، نه در تیتر.',
       '- می‌توانی مخاطب را با «شما» خطاب کنی.',
-      '- اهمیت خبر را در دل پاراگراف آخر و به زبان ساده بگو («این یعنی ...»، «یعنی برای شما ...»)؛ از الگوی ثابت «این خبر برای شما مهم است چون ...» استفاده نکن.',
-      '- اگر منبع جملهٔ مستقیم و مهمی از یک مقام یا نهاد دارد، عین آن را کامل و فارسی در فیلد quote بیاور.',
+      '- اهمیت خبر را در دل پاراگراف آخر و به زبان ساده بگو («یعنی برای شما ...»)؛ از الگوی ثابت «این خبر برای شما مهم است چون ...» استفاده نکن.',
+      '- بین دو پاراگراف می‌توانی یک نقل‌قول کوتاه (فقط یک جملهٔ کوتاه، حداکثر حدود دوازده کلمه) از جانِ مطلب بیاوری؛ اگر لازم نیست، فیلد quote را خالی بگذار.',
     ],
   },
   energetic: {
@@ -109,7 +111,7 @@ export function normalizeTone(value) {
 
 export function applyToneContent(content = {}, tone = DEFAULT_TONE) {
   const preset = TONE_CONTENT[normalizeTone(tone)] ?? TONE_CONTENT[DEFAULT_TONE];
-  return { ...content, emoji: preset.emoji };
+  return { ...content, emoji: preset.emoji, tone_post_types: preset.post_types ? { ...preset.post_types } : {} };
 }
 
 export function toneEmojiMax(tone) {
@@ -138,7 +140,7 @@ export function toneHint(tone) {
   if (id === 'formal') return 'تیتر خبری و بی‌طرف با فعل رسمی؛ سه پاراگراف کوتاه خبری؛ بدون ایموجی و بدون خطاب به مخاطب.';
   if (id === 'energetic') return 'تیتر حداکثر هفت کلمه و ضربتی؛ دو پاراگراف کوتاه و تند؛ دو تا چهار ایموجی در متن.';
   if (id === 'analytical') return 'تیتر دو بخشی با «؛» (موضوع؛ زاویه)؛ سه پاراگراف با زمینه، علت و پیامد؛ ایموجی حداکثر یکی.';
-  return 'تیتر با فعل محاوره‌ای و ساده؛ دو پاراگراف خودمانی مثل خبرنگار برای دوستش؛ ایموجی حداکثر دو تا.';
+  return 'تیتر با فعل محاوره‌ای و ساده؛ دو پاراگراف کوتاه (هر کدام حداکثر دو خط)؛ ایموجی حداکثر دو تا؛ اختیاری یک نقل‌قول کوتاه بین دو پاراگراف.';
 }
 
 export function toneSample(tone) {
