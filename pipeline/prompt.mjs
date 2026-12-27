@@ -38,6 +38,7 @@ export function outputContract(profile, rules = {}) {
 - فقط وقتی publish کن که اهمیت خبر ۳ یا بیشتر باشد.
 - دسته باید یکی از این شناسه‌ها باشد: ${categoryList(profile)}.
 - نوع پست و طول بدنه: ${ranges}.
+- طول بدنه را دقیق رعایت کن؛ بدنهٔ کوتاه‌تر یا بلندتر از این بازه رد می‌شود.
 - تیتر حداکثر ${content.title_max_words} کلمه، یک جمله کامل خبری، بدون علامت سؤال و بدون Markdown.
 - لحن خواسته‌شده: ${toneHint(profile.tone)}
 ${layoutBodyRule(profile.layout)}
