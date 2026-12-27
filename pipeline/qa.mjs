@@ -28,6 +28,7 @@ export const QA_HINTS = {
   why: 'اهمیت یا پیامد خبر را در دل پاراگراف آخر و با جمله‌بندی طبیعی بگو؛ از الگوی ثابت «اهمیت این خبر ...» یا «این خبر به این دلیل مهم است» استفاده نکن.',
   why_style: 'اهمیت خبر را در دل پاراگراف آخر و با جمله‌بندی طبیعی و متنوع بگو؛ الگوی ثابت «اهمیت این خبر در ... است» یا «این خبر به این دلیل مهم است» را کنار بگذار.',
   colloquial: 'این لحن باید کاملاً محاوره‌ای باشد؛ فعل‌های رسمی را شکسته بنویس: «است» ← «ـه» (مثل «کارائیبه»)، «جمع شده‌اند» ← «جمع شدن»، «سعی دارند» ← «سعی دارن»، «می‌کنند» ← «می‌کنن»، «می‌شود» ← «می‌شه».',
+  joke_mark: 'علامت 😁 فقط بلافاصله بعد از جملهٔ شوخی می‌آید که با «!» تمام می‌شود؛ اگر شوخی ننوشتی، 😁 را بردار یا یک شوخی کوتاه و مودبانه بنویس.',
   why_label: 'برچسب «چرا مهم است:» را حذف کن و اهمیت را در یک جمله طبیعی بنویس.',
   source: 'خط پایانی بدنه باید با برچسب منبع و لینک دقیق ورودی باشد.',
   source_url: 'source_url باید دقیقاً همان لینک ورودی باشد.',
@@ -520,6 +521,8 @@ export function qaPost(parsed, context = {}) {
   add('why_style', type === 'breaking' || layout === 'card' || !WHY_TEMPLATE.test(lastParagraph), '', true);
   const formalHit = profile.tone === 'energetic' ? String(bodyContent).match(FORMAL_VERB) : null;
   add('colloquial', profile.tone !== 'energetic' || !formalHit, formalHit ? formalHit[1] : '', true);
+  // The grin emoji belongs to the joke, and the joke ends with an exclamation mark.
+  add('joke_mark', profile.tone !== 'energetic' || !/😁/u.test(bodyContent) || /!\s*😁/u.test(bodyContent), '', true);
   add('why_label', !WHY_LABEL.test(body));
 
   const sourceUrl = source.match(/https?:\/\/[^\s)]+/)?.[0] ?? '';
