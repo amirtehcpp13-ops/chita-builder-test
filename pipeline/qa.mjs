@@ -178,7 +178,28 @@ export function trimBody(body, max = 900, label = 'منبع:') {
   const budget = max - (source ? source.length + 2 : 0);
   if (content.length <= budget) return String(body ?? '');
   const paragraphs = content.split(/\n{2,}/).map((part) => part.trim()).filter(Boolean);
-  while (paragraphs.join('\n\n').length > budget && paragraphs.length > 2) {
+  const measure = () => paragraphs.join('\n\n').length;
+  // Drop whole trailing sentences from the longest paragraph first, so every paragraph keeps its point
+  // and structured tones (analytical always has three paragraphs) do not lose a whole section.
+  let guard = 0;
+  while (measure() > budget && guard < 24) {
+    let index = -1;
+    let best = 0;
+    paragraphs.forEach((paragraph, i) => {
+      const sentences = splitSentences(paragraph);
+      if (sentences.length >= 2 && paragraph.length > best) {
+        best = paragraph.length;
+        index = i;
+      }
+    });
+    if (index < 0) break;
+    const sentences = splitSentences(paragraphs[index]);
+    sentences.pop();
+    paragraphs[index] = sentences.join(' ');
+    guard += 1;
+  }
+  // Still too long: drop middle paragraphs, keeping the opening news and the closing point.
+  while (measure() > budget && paragraphs.length > 2) {
     let index = 1;
     for (let current = 1; current < paragraphs.length - 1; current += 1) {
       if (paragraphs[current].length < paragraphs[index].length) index = current;
@@ -186,19 +207,7 @@ export function trimBody(body, max = 900, label = 'منبع:') {
     paragraphs.splice(index, 1);
   }
   let joined = paragraphs.join('\n\n');
-  let guard = 0;
-  while (joined.length > budget && paragraphs.length >= 1 && guard < 12) {
-    let index = 0;
-    for (let current = 1; current < paragraphs.length; current += 1) {
-      if (paragraphs[current].length > paragraphs[index].length) index = current;
-    }
-    const target = Math.max(60, paragraphs[index].length - (joined.length - budget) - 4);
-    const shorter = shortenText(paragraphs[index], target);
-    if (!shorter || shorter === paragraphs[index]) break;
-    paragraphs[index] = shorter;
-    joined = paragraphs.join('\n\n');
-    guard += 1;
-  }
+  // Last resort: cut at a sentence or word boundary.
   if (joined.length > budget) joined = shortenText(joined, Math.max(0, budget));
   return `${joined}${source ? `\n\n${source}` : ''}`.trim();
 }
