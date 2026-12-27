@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T13:41:28.272Z",
+  "updatedAt": "2026-12-27T17:23:41.775Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -261,6 +261,16 @@
       "at": "2026-12-27T13:39:43.704Z",
       "sourceId": "hamshahri",
       "title": "پایان ارزیابی ایمنی ۱۶ هزار ساختمان مهم و بلندمرتبه |آموزش یک میلیون و ۳۰۰ هزار شهروند"
+    },
+    "url:34e87de42582799b": {
+      "at": "2026-12-27T17:23:22.595Z",
+      "sourceId": "mehrnews",
+      "title": "تجلیل از خیرین مدرسه‌ساز آذربایجان‌غربی؛ افتتاح و کلنگ‌زنی مدارس خیرسا"
+    },
+    "title:d896fa14007cef38": {
+      "at": "2026-12-27T17:23:22.595Z",
+      "sourceId": "mehrnews",
+      "title": "تجلیل از خیرین مدرسه‌ساز آذربایجان‌غربی؛ افتتاح و کلنگ‌زنی مدارس خیرسا"
     }
   },
   "slots": {
@@ -338,6 +348,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-27T13:41:28.272Z"
+    },
+    "2026-12-27T20:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-27T17:23:41.775Z"
     }
   },
   "published": [
@@ -700,6 +715,30 @@
       "method": "sendMessage",
       "slot": "2026-12-27T16:30",
       "at": "2026-12-27T13:41:28.271Z"
+    },
+    {
+      "title": "افتتاح مدرسه جدید در آذربایجان‌غربی و تجلیل از خیرین مدرسه‌ساز",
+      "category": "iran",
+      "post_type": "standard",
+      "importance": 3,
+      "image_url": "https://media.mehrnews.com/d/2026/12/27/4/6317247.jpg?ts=1798388844903",
+      "source_url": "https://www.mehrnews.com/photo/7055471/%D8%AA%D8%AC%D9%84%DB%8C%D9%84-%D8%A7%D8%B2-%D8%AE%DB%8C%D8%B1%DB%8C%D9%86-%D9%85%D8%AF%D8%B1%D8%B3%D9%87-%D8%B3%D8%A7%D8%B2-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D8%BA%D8%B1%D8%A8%DB%8C-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%88-%DA%A9%D9%84%D9%86%DA%AF-%D8%B2%D9%86%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3",
+      "sourceId": "mehrnews",
+      "sourceName": "خبرگزاری مهر",
+      "origin": "domestic",
+      "lang": "fa",
+      "dedupe_key": "mehrnews-azg-school-festival",
+      "sourceTitle": "تجلیل از خیرین مدرسه‌ساز آذربایجان‌غربی؛ افتتاح و کلنگ‌زنی مدارس خیرسا",
+      "sourcePublished": "Sun, 27 Dec 2026 17:22:48 GMT",
+      "writer": "primary",
+      "qa": {
+        "score": 33,
+        "possible": 33
+      },
+      "messageId": 36,
+      "method": "sendMessage",
+      "slot": "2026-12-27T20:30",
+      "at": "2026-12-27T17:23:41.774Z"
     }
   ],
   "lastCardDate": "2026-12-27"
