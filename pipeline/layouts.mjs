@@ -3,7 +3,9 @@ export const DEFAULT_LAYOUT = 'standard';
 
 // Content overrides per layout. Keys here win over profile.content.
 export const LAYOUT_CONTENT = {
-  standard: {},
+  standard: {
+    title_max_words: 14,
+  },
   card: {
     post_types: { breaking: [90, 220], standard: [120, 320], deep: [150, 420] },
     title_max_words: 8,
