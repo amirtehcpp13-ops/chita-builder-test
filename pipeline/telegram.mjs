@@ -105,7 +105,7 @@ export async function sendText({ text, token, chatId, baseUrl = 'https://api.tel
   if (!token) throw new Error('TELEGRAM_BOT_TOKEN_MISSING');
   if (!chatId) throw new Error('TELEGRAM_CHAT_ID_MISSING');
   if (!String(text ?? '').trim()) throw new Error('EMPTY_POST');
-  const payload = { chat_id: chatId, text, disable_web_page_preview: false };
+  const payload = { chat_id: chatId, text, disable_web_page_preview: true };
   if (parseMode) payload.parse_mode = parseMode;
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
@@ -145,6 +145,44 @@ export async function sendPhotoUrl({ caption, photoUrl, token, chatId, baseUrl =
   }
 }
 
+// Telegram sometimes fails to fetch a photo URL on its own (slow CDN, transient error).
+// Uploading the image bytes directly is the reliable fallback.
+export async function sendPhotoUpload({ caption, photoUrl, token, chatId, baseUrl = 'https://api.telegram.org', timeoutMs = 45000, fetchImpl = fetch }) {
+  if (!token) throw new Error('TELEGRAM_BOT_TOKEN_MISSING');
+  if (!chatId) throw new Error('TELEGRAM_CHAT_ID_MISSING');
+  if (!String(photoUrl ?? '').trim()) throw new Error('EMPTY_PHOTO');
+  if (!String(caption ?? '').trim()) throw new Error('EMPTY_POST');
+  if (String(caption).length > TELEGRAM_CAPTION_LIMIT) throw new Error('CAPTION_TOO_LONG');
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    const imageRes = await fetchImpl(photoUrl, { redirect: 'follow', signal: controller.signal });
+    if (!imageRes.ok) throw new Error(`PHOTO_FETCH_${imageRes.status}`);
+    const type = String(imageRes.headers.get('content-type') || '').split(';')[0].trim().toLowerCase();
+    if (!type.startsWith('image/')) throw new Error(`PHOTO_TYPE_${type || 'unknown'}`);
+    const bytes = await imageRes.arrayBuffer();
+    if (!bytes.byteLength || bytes.byteLength > 8 * 1024 * 1024) throw new Error('PHOTO_SIZE');
+    const ext = type.includes('png') ? 'png' : type.includes('webp') ? 'webp' : 'jpg';
+    const form = new FormData();
+    form.append('chat_id', String(chatId));
+    form.append('caption', String(caption));
+    form.append('parse_mode', 'HTML');
+    form.append('disable_web_page_preview', 'true');
+    form.append('photo', new Blob([bytes], { type }), `photo.${ext}`);
+    const response = await fetchImpl(`${String(baseUrl).replace(/\/$/, '')}/bot${token}/sendPhoto`, {
+      method: 'POST',
+      body: form,
+      signal: controller.signal,
+    });
+    const result = await readRawResult(response);
+    return { method: 'sendPhoto', messageId: result?.message_id ?? null, chatId: result?.chat?.id ?? null };
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
 export async function sendTelegram(post, { token, chatId, label = 'منبع:', baseUrl = 'https://api.telegram.org', fetchImpl = fetch } = {}) {
   if (!token) throw new Error('TELEGRAM_BOT_TOKEN_MISSING');
   if (!chatId) throw new Error('TELEGRAM_CHAT_ID_MISSING');
@@ -152,13 +190,22 @@ export async function sendTelegram(post, { token, chatId, label = 'منبع:', b
   const html = postHtml(post, options);
   if (!html.trim()) throw new Error('EMPTY_POST');
 
+  const fatal = (error) => error?.message === 'TELEGRAM_BOT_TOKEN_MISSING' || error?.message === 'TELEGRAM_CHAT_ID_MISSING';
   const withPhoto = Boolean(post?.image_url) && post?.post_type !== 'deep' && captionLength(post, options) <= TELEGRAM_CAPTION_LIMIT;
   if (withPhoto) {
+    for (let attempt = 0; attempt < 2; attempt += 1) {
+      try {
+        return await sendPhotoUrl({ caption: html, photoUrl: post.image_url, token, chatId, baseUrl, fetchImpl });
+      } catch (error) {
+        if (fatal(error)) throw error;
+        if (attempt === 0) await wait(1500);
+      }
+    }
     try {
-      return await sendPhotoUrl({ caption: html, photoUrl: post.image_url, token, chatId, baseUrl, fetchImpl });
+      return await sendPhotoUpload({ caption: html, photoUrl: post.image_url, token, chatId, baseUrl, fetchImpl });
     } catch (error) {
-      if (error?.message === 'TELEGRAM_BOT_TOKEN_MISSING' || error?.message === 'TELEGRAM_CHAT_ID_MISSING') throw error;
-      // Photo failed (bad URL, unsupported format): fall back to a text post.
+      if (fatal(error)) throw error;
+      // Photo failed by URL twice and by upload once: fall back to a plain text post.
     }
   }
   if (captionLength(post, options) > TELEGRAM_MESSAGE_LIMIT) throw new Error('MESSAGE_TOO_LONG');
