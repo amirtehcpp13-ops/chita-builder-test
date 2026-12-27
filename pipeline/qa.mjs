@@ -7,7 +7,7 @@ const TITLE_QUESTION_OPEN = /^(?:آیا|چرا|چطور|چگونه)(?:\s|$)/u;
 const WHY_LABEL = /چرا[\s\u200c]+مهم(?:[\s\u200c]+است|[\s\u200c]*ه)?[ \t]*[:：]/u;
 // Fixed "importance" templates that make every post end the same way.
 const WHY_TEMPLATE = /(?:اهمیت این (?:خبر|موضوع|تحول|ماجرا|اتفاق|رویداد|تصمیم|توافق)|این (?:خبر|موضوع|تحول|توافق|تصمیم|اتحاد|رخداد) (?:به این دلیل|از این جهت|از این رو|بدین دلیل|به همین دلیل|برای (?:شما|مخاطب|ما|همه)) مهم|این [\u0600-\u06FF\u200c]+(?: [\u0600-\u06FF\u200c]+){0,2} برای (?:شما|مخاطب|ما|همه) مهم (?:است|ه) (?:چون|که))/u;
-const DEFAULT_WHY_CUES = /(مهمه|مهم است|مهم اینه|اهمیت|اهمیتش|نکته مهم|نکته اینجاست|از این جهت|به همین دلیل|به همین خاطر|به این ترتیب|از این رو|با این کار|این یعنی|در نتیجه|نشان می‌دهد|نشان می‌دهد که|نشان‌دهنده|اثرش|اثر این|تأثیر|تاثیر|پیامد|نتیجه‌اش|نتیجه اینه|برای مخاطب|در عمل|در واقع|یعنی|کاربرد|کاربردی|مناسب|کمک می‌کند|کمک می‌کنه|اجازه می‌دهد|اجازه می‌ده|می‌تواند|می‌توانند|می‌توانید|می‌تونید|می‌تونن|می‌تونه|می‌شود)/u;
+const DEFAULT_WHY_CUES = /(مهمه|مهم است|مهم اینه|اهمیت|اهمیتش|نکته مهم|نکته اینجاست|از این جهت|به همین دلیل|به همین خاطر|به این ترتیب|از این رو|با این کار|این یعنی|در نتیجه|نشان می‌دهد|نشان می‌دهد که|نشان‌دهنده|اثرش|اثر این|تأثیر|تاثیر|پیامد|نتیجه‌اش|نتیجه اینه|برای مخاطب|در عمل|در واقع|یعنی|کاربرد|کاربردی|مناسب|کمک می‌کند|کمک می‌کنه|اجازه می‌دهد|اجازه می‌ده|می‌تواند|می‌توانند|می‌توانید|می‌تونید|می‌تونن|می‌تونه|می‌شود|برای جلوگیری|برای کاهش|به خطر|تهدید می‌کند|خطر جدی|پیامدهای)/u;
 const PLACEHOLDER = /\[(نام|تاریخ|لینک|عدد|شرکت|منبع)\]/u;
 const EMOJI = /\p{Extended_Pictographic}/gu;
 
@@ -231,9 +231,10 @@ function fitCaption(parsed, limit, label) {
 
 // Short tones (casual, energetic) must stay short. When the model still writes too much,
 // drop whole sentences from the end of the longest paragraph (never cut mid-sentence).
-function trimShortToneBody(body, maxVisible, label) {
+function trimShortToneBody(body, maxVisible, label, { keepEmoji = false } = {}) {
   const { content, source } = splitSourceLine(body, label);
   const paragraphs = content.split(/\n{2,}/).map((part) => part.trim()).filter(Boolean);
+  const carriedEmoji = paragraphs.map(() => '');
   const measure = () => visibleLength([...paragraphs, source].filter(Boolean).join('\n\n'));
   let guard = 0;
   while (measure() > maxVisible && guard < 8) {
@@ -248,9 +249,17 @@ function trimShortToneBody(body, maxVisible, label) {
     });
     if (index < 0) break;
     const sentences = paragraphs[index].split(/(?<=[.!؟…])\s+/u).map((s) => s.trim()).filter(Boolean);
-    sentences.pop();
+    // First paragraph keeps the news lead; the last paragraph keeps its closing point.
+    const dropped = index === paragraphs.length - 1 ? sentences.shift() : sentences.pop();
+    const emoji = (String(dropped).match(/\p{Extended_Pictographic}/gu) || [])[0];
+    if (emoji && !carriedEmoji[index]) carriedEmoji[index] = emoji;
     paragraphs[index] = sentences.join(' ');
     guard += 1;
+  }
+  if (keepEmoji) {
+    for (let i = 0; i < paragraphs.length; i += 1) {
+      if (carriedEmoji[i] && !/\p{Extended_Pictographic}/u.test(paragraphs[i])) paragraphs[i] = `${paragraphs[i]} ${carriedEmoji[i]}`;
+    }
   }
   return `${paragraphs.join('\n\n')}${source ? `\n\n${source}` : ''}`.trim();
 }
@@ -308,7 +317,7 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
   if (shortTone && normalizeLayout(profile.layout) === 'standard' && next.post_type !== 'breaking') {
     const ranges = effectivePostTypes(content, profile.layout);
     const maxVisible = Math.floor((ranges[next.post_type] ?? ranges.standard ?? [180, 270])[1] * 1.1);
-    next.body = trimShortToneBody(next.body, maxVisible, bodyLabel);
+    next.body = trimShortToneBody(next.body, maxVisible, bodyLabel, { keepEmoji: profile.tone === 'energetic' });
   }
 
   const label = rules.source_line?.label || content.source_line || 'منبع:';
