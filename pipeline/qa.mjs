@@ -477,8 +477,12 @@ export function qaPost(parsed, context = {}) {
 
   const persianLetters = (text) => (String(text).match(/[\u0600-\u06FF]/g) || []).length;
   const latinLetters = (text) => (String(text).match(/[A-Za-z]/g) || []).length;
-  const bodyLetters = persianLetters(body) + latinLetters(body);
-  const persianShare = bodyLetters ? persianLetters(body) / bodyLetters : 0;
+  // URLs and link targets are not prose; keep them out of the Persian ratio.
+  const bodyForLanguage = String(body ?? '')
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/https?:\/\/\S+/g, ' ');
+  const bodyLetters = persianLetters(bodyForLanguage) + latinLetters(bodyForLanguage);
+  const persianShare = bodyLetters ? persianLetters(bodyForLanguage) / bodyLetters : 0;
   add('language_fa', persianLetters(title) > 0 && persianLetters(body) > 0 && persianShare >= 0.5, `${Math.round(persianShare * 100)}%`);
   add('quote_language', !quote || persianLetters(quote) >= latinLetters(quote), quote ? `${persianLetters(quote)}/${latinLetters(quote)}` : '');
   add('quote_complete', !quote || /[.!?؟…»"”)]\s*$/u.test(quote), quote ? quote.slice(-14) : '');
