@@ -5,6 +5,8 @@ import { normalizeLayout } from './layouts.mjs';
 const TITLE_STOPWORDS = new Set(['و', 'یا', 'با', 'از', 'به', 'در', 'برای', 'که', 'تا', 'بر', 'این', 'آن', 'اما', 'ولی', 'هم', 'را', 'رو']);
 const TITLE_QUESTION_OPEN = /^(?:آیا|چرا|چطور|چگونه)(?:\s|$)/u;
 const WHY_LABEL = /چرا[\s\u200c]+مهم(?:[\s\u200c]+است|[\s\u200c]*ه)?[ \t]*[:：]/u;
+// Fixed "importance" templates that make every post end the same way.
+const WHY_TEMPLATE = /(?:اهمیت این (?:خبر|موضوع|تحول|ماجرا|اتفاق|رویداد|تصمیم|توافق)|این (?:خبر|موضوع|تحول|توافق|تصمیم|اتحاد|رخداد) (?:به این دلیل|از این جهت|از این رو|بدین دلیل|به همین دلیل) مهم)/u;
 const DEFAULT_WHY_CUES = /(مهمه|مهم است|مهم اینه|اهمیت|اهمیتش|نکته مهم|نکته اینجاست|از این جهت|به همین دلیل|به همین خاطر|به این ترتیب|از این رو|با این کار|این یعنی|در نتیجه|نشان می‌دهد|نشان می‌دهد که|نشان‌دهنده|اثرش|اثر این|تأثیر|تاثیر|پیامد|نتیجه‌اش|نتیجه اینه|برای مخاطب|در عمل|در واقع|یعنی|کاربرد|کاربردی|مناسب|کمک می‌کند|کمک می‌کنه|اجازه می‌دهد|اجازه می‌ده|می‌توانید|می‌تونید|می‌توانند|می‌تونن)/u;
 const PLACEHOLDER = /\[(نام|تاریخ|لینک|عدد|شرکت|منبع)\]/u;
 const EMOJI = /\p{Extended_Pictographic}/gu;
@@ -21,6 +23,8 @@ export const QA_HINTS = {
   title_clean: 'تیتر بدون Markdown، بدون علامت سؤال یا نقطه انتهایی و بدون عبارت ممنوع باشد.',
   title_complete: 'تیتر باید یک جمله کامل خبری باشد، نه سؤال و نه نیمه‌کاره.',
   body_paragraphs: 'بدنه را به دو تا سه پاراگراف با یک خط خالی بین آن‌ها تقسیم کن.',
+  why: 'اهمیت یا پیامد خبر را در دل پاراگراف آخر و با جمله‌بندی طبیعی بگو؛ از الگوی ثابت «اهمیت این خبر ...» یا «این خبر به این دلیل مهم است» استفاده نکن.',
+  why_style: 'اهمیت خبر را در دل پاراگراف آخر و با جمله‌بندی طبیعی و متنوع بگو؛ الگوی ثابت «اهمیت این خبر در ... است» یا «این خبر به این دلیل مهم است» را کنار بگذار.',
   why_label: 'برچسب «چرا مهم است:» را حذف کن و اهمیت را در یک جمله طبیعی بنویس.',
   source: 'خط پایانی بدنه باید با برچسب منبع و لینک دقیق ورودی باشد.',
   source_url: 'source_url باید دقیقاً همان لینک ورودی باشد.',
@@ -239,6 +243,8 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
   const rawTitle = String(next.title ?? '').replace(/\*\*/g, ' ').replace(/\s+/g, ' ').trim();
   next.title = ctx.skipTitleTrim === true ? rawTitle : trimTitle(rawTitle, maxTitle);
   next.title = next.title.replace(/\p{Extended_Pictographic}/gu, '').replace(/[ \t]{2,}/g, ' ').trim();
+  // Breaking posts always open with a siren so they stand out in the channel feed.
+  if (next.post_type === 'breaking' && next.title) next.title = `🚨 ${next.title}`;
   if (normalizeLayout(profile.layout) === 'card') next.quote = '';
   next.body = String(next.body ?? '')
     .replace(/\r\n?/g, '\n')
@@ -384,7 +390,7 @@ export function qaPost(parsed, context = {}) {
   add('importance', Number.isInteger(parsed.importance) && parsed.importance >= 3 && parsed.importance <= 5);
   add('verification_enum', VERIFICATIONS.includes(parsed.verification));
 
-  const words = countTitleWords(title);
+  const words = countTitleWords(type === 'breaking' ? title.replace(/^🚨\s*/u, '') : title);
   const banned = Array.isArray(rules.banned_phrases) ? rules.banned_phrases.filter(Boolean) : [];
   const bannedHit = (text) => banned.find((phrase) => String(text).includes(phrase)) || '';
   add('title_words', words > 0 && words <= maxWords, `${words}/${maxWords}`);
@@ -428,6 +434,7 @@ export function qaPost(parsed, context = {}) {
     : DEFAULT_WHY_CUES;
   const whyOk = type === 'breaking' || layout === 'card' || cues.test(lastParagraph);
   add('why', whyOk, '', false);
+  add('why_style', type === 'breaking' || layout === 'card' || !WHY_TEMPLATE.test(lastParagraph), '', true);
   add('why_label', !WHY_LABEL.test(body));
 
   const sourceUrl = source.match(/https?:\/\/[^\s)]+/)?.[0] ?? '';
@@ -457,7 +464,9 @@ export function qaPost(parsed, context = {}) {
   const emojiCount = (`${title}\n${body}\n${quote}`.match(EMOJI) || []).length;
   const emojiMax = Number(rules.style?.emoji_max);
   add('emoji_limit', !Number.isFinite(emojiMax) || emojiCount <= emojiMax, `${emojiCount}/${emojiMax}`, false);
-  add('title_emoji', !EMOJI.test(title), '', false);
+  EMOJI.lastIndex = 0;
+  const titleForEmoji = type === 'breaking' ? title.replace(/^🚨\s*/u, '') : title;
+  add('title_emoji', !EMOJI.test(titleForEmoji), '', false);
   EMOJI.lastIndex = 0;
 
   const caption = [title, body, quote].filter(Boolean).join('\n\n');
