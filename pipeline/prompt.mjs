@@ -42,7 +42,7 @@ export function outputContract(profile, rules = {}) {
 - طول بدنه را دقیق رعایت کن؛ بدنهٔ کوتاه‌تر یا بلندتر از این بازه رد می‌شود.
 - تیتر حداکثر ${titleMax} کلمه، یک جمله کامل خبری، بدون علامت سؤال و بدون Markdown.
 - لحن خواسته‌شده: ${toneHint(profile.tone)}
-${layoutBodyRule(profile.layout)}
+${layoutBodyRule(profile.layout, profile.tone)}
 - خط پایانی بدنه دقیقاً با «${label}» شروع شود و لینک منبع همان لینک ورودی باشد.
 - image_url یا رشته خالی است یا دقیقاً همان تصویر مجاز ورودی؛ آدرس تازه نساز.
 - هیچ عدد، نام، تاریخ یا لینکی از خودت اضافه نکن؛ همه باید در متن خبر باشند.
