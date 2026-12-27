@@ -53,6 +53,7 @@ export const QA_HINTS = {
   quote_complete: 'نقل‌قول باید یک جملهٔ کامل باشد و با نقطه یا علامت پایان جمله تمام شود؛ اگر جملهٔ کامل نداری فیلد quote را خالی بگذار.',
   quote_short: 'نقل‌قول در لحن خودمانی باید کوتاه باشد؛ حداکثر یک جملهٔ کوتاه (حدود دوازده کلمه) از جانِ خبر بنویس یا فیلد quote را خالی بگذار.',
   body_paragraphs_max: 'پاراگراف‌ها را کم کن؛ لحن خودمانی دو پاراگراف کوتاه دارد و لحن تند دو پاراگراف به‌علاوهٔ حداکثر یک خط توضیح.',
+  analytical_paragraphs: 'لحن تحلیلی دقیقاً سه پاراگراف دارد: اول خبر، دوم زمینه و علت، سوم پیامد و جمع‌بندی.',
 };
 
 export function normalizeDigits(value) {
@@ -503,6 +504,9 @@ export function qaPost(parsed, context = {}) {
   const casualShort = shortTone && layout !== 'card';
   const maxShortParagraphs = profile.tone === 'energetic' ? 3 : 2;
   add('body_paragraphs_max', paragraphs.length <= (casualShort ? maxShortParagraphs : maxParagraphs + 1), `${paragraphs.length}`, casualShort);
+  if (profile.tone === 'analytical' && layout === 'standard' && type !== 'breaking') {
+    add('analytical_paragraphs', paragraphs.length === 3, `${paragraphs.length}`, true);
+  }
 
   const bulletLines = bodyContent.split('\n').filter((line) => /^\s*[-–•]\s+\S/.test(line)).length;
   if (layout === 'card') {
