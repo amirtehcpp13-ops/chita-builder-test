@@ -1,4 +1,4 @@
-import { POST_TYPES, VERIFICATIONS } from './profile.mjs';
+import { POST_TYPES, VERIFICATIONS, effectivePostTypes } from './profile.mjs';
 import { layoutPrompt, layoutBodyRule, normalizeLayout } from './layouts.mjs';
 import { tonePrompt, toneHint, normalizeTone } from './tones.mjs';
 
@@ -8,7 +8,8 @@ export function categoryList(profile) {
 
 export function outputContract(profile, rules = {}) {
   const content = profile.content;
-  const ranges = POST_TYPES.map((type) => `${type}: ${content.post_types[type][0]} تا ${content.post_types[type][1]} کاراکتر`).join('، ');
+  const effectiveRanges = effectivePostTypes(content, profile.layout);
+  const ranges = POST_TYPES.map((type) => `${type}: ${effectiveRanges[type][0]} تا ${effectiveRanges[type][1]} کاراکتر`).join('، ');
   const label = rules.source_line?.label || content.source_line || 'منبع:';
   return `## قرارداد خروجی (ثابت — همیشه رعایت شود)
 
