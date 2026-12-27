@@ -48,7 +48,7 @@ export const QA_HINTS = {
   quote_language: 'نقل‌قول باید فارسی باشد؛ اگر جملهٔ منبع انگلیسی است آن را به فارسی برگردان.',
   quote_complete: 'نقل‌قول باید یک جملهٔ کامل باشد و با نقطه یا علامت پایان جمله تمام شود؛ اگر جملهٔ کامل نداری فیلد quote را خالی بگذار.',
   quote_short: 'نقل‌قول در لحن خودمانی باید کوتاه باشد؛ حداکثر یک جملهٔ کوتاه (حدود دوازده کلمه) از جانِ خبر بنویس یا فیلد quote را خالی بگذار.',
-  body_paragraphs_max: 'پاراگراف‌ها را کم کن؛ این لحن دو پاراگراف کوتاه دارد.',
+  body_paragraphs_max: 'پاراگراف‌ها را کم کن؛ لحن خودمانی دو پاراگراف کوتاه دارد و لحن تند دو پاراگراف به‌علاوهٔ حداکثر یک خط توضیح.',
 };
 
 export function normalizeDigits(value) {
@@ -497,7 +497,8 @@ export function qaPost(parsed, context = {}) {
   add('body_paragraphs', type === 'breaking' || layout === 'card' ? true : paragraphs.length >= minParagraphs, `${paragraphs.length}`);
   // Short tones (casual, energetic) are deliberately two short paragraphs.
   const casualShort = shortTone && layout !== 'card';
-  add('body_paragraphs_max', paragraphs.length <= (casualShort ? 2 : maxParagraphs + 1), `${paragraphs.length}`, casualShort);
+  const maxShortParagraphs = profile.tone === 'energetic' ? 3 : 2;
+  add('body_paragraphs_max', paragraphs.length <= (casualShort ? maxShortParagraphs : maxParagraphs + 1), `${paragraphs.length}`, casualShort);
 
   const bulletLines = bodyContent.split('\n').filter((line) => /^\s*[-–•]\s+\S/.test(line)).length;
   if (layout === 'card') {
