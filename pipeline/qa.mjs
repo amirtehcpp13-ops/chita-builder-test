@@ -320,7 +320,9 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
     const parts = core.split(/\n{2,}/);
     if (parts.length >= 2) {
       const last = parts.at(-1);
-      const rewritten = last.replace(/^\s*این [^.!؟\n]{1,45}?(?:برای (?:شما|مخاطب|ما|همه) )?مهم (?:است|ه) (?:چون|که)\s*/u, 'یعنی ');
+      const rewritten = last
+        .replace(/^\s*این [^.!؟\n]{1,45}?(?:برای (?:شما|مخاطب|ما|همه) )?مهم (?:است|ه) (?:چون|که)\s*/u, 'یعنی ')
+        .replace(/^\s*اهمیت این (?:خبر|موضوع|تحول|ماجرا|اتفاق|رویداد) (?:در این است که|در این است|در آن است که|در آن است|در|این است که|این است)\s*/u, '');
       if (rewritten !== last) {
         parts[parts.length - 1] = rewritten;
         next.body = `${parts.join('\n\n')}${src ? `\n\n${src}` : ''}`.trim();
@@ -334,6 +336,27 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
     const ranges = effectivePostTypes(content, profile.layout);
     const maxVisible = Math.floor((ranges[next.post_type] ?? ranges.standard ?? [180, 270])[1] * 1.1);
     next.body = trimShortToneBody(next.body, maxVisible, bodyLabel, { keepEmoji: profile.tone === 'energetic' });
+  }
+
+  // The analytical tone needs exactly three paragraphs; if the model merged them into two,
+  // split the longer paragraph at a sentence boundary.
+  if (profile.tone === 'analytical' && normalizeLayout(profile.layout) === 'standard' && next.post_type !== 'breaking') {
+    const { content: core, source: src } = splitSourceLine(next.body, bodyLabel);
+    const paragraphs = core.split(/\n{2,}/).map((part) => part.trim()).filter(Boolean);
+    if (paragraphs.length === 2) {
+      // Prefer splitting the longer paragraph, but only if it actually has two sentences to split.
+      const order = [0, 1].sort((a, b) => paragraphs[b].length - paragraphs[a].length);
+      for (const target of order) {
+        const sentences = splitSentences(paragraphs[target]);
+        if (sentences.length < 2) continue;
+        const mid = Math.ceil(sentences.length / 2);
+        const first = sentences.slice(0, mid).join(' ');
+        const second = sentences.slice(mid).join(' ');
+        const split = target === 1 ? [paragraphs[0], first, second] : [first, second, paragraphs[1]];
+        next.body = `${split.join('\n\n')}${src ? `\n\n${src}` : ''}`.trim();
+        break;
+      }
+    }
   }
 
   const label = rules.source_line?.label || content.source_line || 'منبع:';
