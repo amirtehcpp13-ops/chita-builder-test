@@ -492,7 +492,7 @@ export function qaPost(parsed, context = {}) {
   const caption = [title, body, quote].filter(Boolean).join('\n\n');
   const limit = Number(content.caption_safe_limit ?? 900);
   add('caption', visibleLength(caption) <= limit, `${visibleLength(caption)}/${limit}`);
-  add('length', Boolean(bounds) && body.length >= Math.ceil(bounds[0] * 0.9) && body.length <= Math.floor(bounds[1] * 1.1), `${body.length}/${bounds?.[1] ?? ''}`);
+  add('length', Boolean(bounds) && visibleLength(body) >= Math.ceil(bounds[0] * 0.9) && visibleLength(body) <= Math.floor(bounds[1] * 1.1), `${visibleLength(body)}/${bounds?.[1] ?? ''}`);
 
   add('image_exact', parsed.image_url === '' || parsed.image_url === imageUrl);
   if (imageUrl && content.image === 'lead' && type !== 'deep' && !parsed.image_url) {
