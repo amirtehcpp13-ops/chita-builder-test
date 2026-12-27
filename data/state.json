@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T17:23:54.438Z",
+  "updatedAt": "2026-12-27T05:35:03.105Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -211,6 +211,26 @@
       "at": "2026-12-26T17:23:38.711Z",
       "sourceId": "bbc-world",
       "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile"
+    },
+    "url:029495d1c45b63fd": {
+      "at": "2026-12-27T05:34:17.065Z",
+      "sourceId": "isna",
+      "title": "موز چابهار در بازارهای روسیه و جمهوری آذربایجان"
+    },
+    "title:289447d0f019fc8e": {
+      "at": "2026-12-27T05:34:17.065Z",
+      "sourceId": "isna",
+      "title": "موز چابهار در بازارهای روسیه و جمهوری آذربایجان"
+    },
+    "url:6604c45f6c4dc6de": {
+      "at": "2026-12-27T05:34:17.065Z",
+      "sourceId": "ilna",
+      "title": "​بن‌بست انتقال حسین‌نژاد به رومانی؛ استقلال همچنان امیدوار"
+    },
+    "title:46ea1c3d5959dd9e": {
+      "at": "2026-12-27T05:34:17.065Z",
+      "sourceId": "ilna",
+      "title": "​بن‌بست انتقال حسین‌نژاد به رومانی؛ استقلال همچنان امیدوار"
     }
   },
   "slots": {
@@ -273,6 +293,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-26T17:23:54.437Z"
+    },
+    "2026-12-27T08:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-27T05:35:02.936Z"
     }
   },
   "published": [
@@ -563,7 +588,31 @@
       "method": "sendPhoto",
       "slot": "2026-12-26T20:30",
       "at": "2026-12-26T17:23:54.437Z"
+    },
+    {
+      "title": "حسین‌نژاد با مانع مالی در مسیر انتقال به رومانی",
+      "category": "iran",
+      "post_type": "standard",
+      "importance": 3,
+      "image_url": "https://cdn.ilna.ir/thumbnail/UMVBXVeaTTTL/ONFaDkcRJ8lMOgts350hAFxVo-lJMzmu27FzxPJrTr9OvtFUpuT4ifrO3bMctSH-MQGG70bOkGJcnzaao79Bv-6YCFgoukPGzJDy6jhh9ilmYsnsWhETJBuQyaIWzXXd/%D8%AD%D8%B3%DB%8C%D9%86+%D9%86%DA%98%D8%A7%D8%AF.jpg",
+      "source_url": "https://www.ilna.ir/fa/tiny/news-1884661",
+      "sourceId": "ilna",
+      "sourceName": "ایلنا",
+      "origin": "domestic",
+      "lang": "fa",
+      "dedupe_key": "hossein-najad-transfer",
+      "sourceTitle": "​بن‌بست انتقال حسین‌نژاد به رومانی؛ استقلال همچنان امیدوار",
+      "sourcePublished": "Sun, 27 Dec 2026 05:32:13 +0000",
+      "writer": "primary",
+      "qa": {
+        "score": 33,
+        "possible": 33
+      },
+      "messageId": 32,
+      "method": "sendMessage",
+      "slot": "2026-12-27T08:30",
+      "at": "2026-12-27T05:35:02.935Z"
     }
   ],
-  "lastCardDate": "2026-12-26"
+  "lastCardDate": "2026-12-27"
 }
