@@ -11,6 +11,7 @@ export function outputContract(profile, rules = {}) {
   const effectiveRanges = effectivePostTypes(content, profile.layout);
   const ranges = POST_TYPES.map((type) => `${type}: ${effectiveRanges[type][0]} تا ${effectiveRanges[type][1]} کاراکتر`).join('، ');
   const label = rules.source_line?.label || content.source_line || 'منبع:';
+  const titleMax = profile.layout === 'standard' && Number(content.tone_title_max_words) > 0 ? Number(content.tone_title_max_words) : content.title_max_words;
   return `## قرارداد خروجی (ثابت — همیشه رعایت شود)
 
 فقط یک آبجکت JSON معتبر بده؛ بدون هیچ متن، توضیح یا بلوک کد پیش و پس از آن.
@@ -39,7 +40,7 @@ export function outputContract(profile, rules = {}) {
 - دسته باید یکی از این شناسه‌ها باشد: ${categoryList(profile)}.
 - نوع پست و طول بدنه: ${ranges}.
 - طول بدنه را دقیق رعایت کن؛ بدنهٔ کوتاه‌تر یا بلندتر از این بازه رد می‌شود.
-- تیتر حداکثر ${content.title_max_words} کلمه، یک جمله کامل خبری، بدون علامت سؤال و بدون Markdown.
+- تیتر حداکثر ${titleMax} کلمه، یک جمله کامل خبری، بدون علامت سؤال و بدون Markdown.
 - لحن خواسته‌شده: ${toneHint(profile.tone)}
 ${layoutBodyRule(profile.layout)}
 - خط پایانی بدنه دقیقاً با «${label}» شروع شود و لینک منبع همان لینک ورودی باشد.
