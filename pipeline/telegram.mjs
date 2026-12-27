@@ -63,8 +63,15 @@ export function postText(post, { label = 'منبع:' } = {}) {
   const head = formatTitle(post?.title);
   const { body, source, separator } = splitSource(post?.body, label);
   const quote = String(post?.quote ?? '').trim();
-  const { lead, conclusion } = splitConclusion(body, Boolean(quote));
-  const main = [head, lead, quote, conclusion].filter(Boolean).join('\n\n');
+  const deep = post?.layout === 'deep';
+  let main;
+  if (quote && !deep) {
+    // Standard layouts treat the quote as a closing citation: all paragraphs first, quote last.
+    main = [head, body, quote].filter(Boolean).join('\n\n');
+  } else {
+    const { lead, conclusion } = splitConclusion(body, Boolean(quote));
+    main = [head, lead, quote, conclusion].filter(Boolean).join('\n\n');
+  }
   return source ? `${main}${separator}${source}` : main;
 }
 
@@ -81,10 +88,16 @@ export function postHtml(post, { label = 'منبع:' } = {}) {
   const title = formatTitle(post?.title);
   const { body, source, separator } = splitSource(post?.body, label);
   const quote = String(post?.quote ?? '').trim();
-  const { lead, conclusion } = splitConclusion(body, Boolean(quote));
   const head = title ? `<b>${RLM}${escapeHtml(title)}</b>` : '';
   const quoteHtml = quote ? `<blockquote expandable>${formatBodyHtml(quote)}</blockquote>` : '';
-  const main = [head, formatBodyHtml(lead), quoteHtml, formatBodyHtml(conclusion)].filter(Boolean).join('\n\n');
+  let main;
+  if (quote && post?.layout !== 'deep') {
+    // Standard layouts treat the quote as a closing citation: all paragraphs first, quote last.
+    main = [head, formatBodyHtml(body), quoteHtml].filter(Boolean).join('\n\n');
+  } else {
+    const { lead, conclusion } = splitConclusion(body, Boolean(quote));
+    main = [head, formatBodyHtml(lead), quoteHtml, formatBodyHtml(conclusion)].filter(Boolean).join('\n\n');
+  }
   return source ? `${main}${separator}${formatBodyHtml(source)}` : main;
 }
 
