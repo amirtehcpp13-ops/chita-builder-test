@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T05:35:03.105Z",
+  "updatedAt": "2026-12-27T09:32:03.316Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -231,6 +231,16 @@
       "at": "2026-12-27T05:34:17.065Z",
       "sourceId": "ilna",
       "title": "​بن‌بست انتقال حسین‌نژاد به رومانی؛ استقلال همچنان امیدوار"
+    },
+    "url:0527081a02d36d9c": {
+      "at": "2026-12-27T09:31:49.531Z",
+      "sourceId": "bbc-world",
+      "title": "Beirut flights to resume after street protests stopped air travel"
+    },
+    "title:e6fda456d70cec3f": {
+      "at": "2026-12-27T09:31:49.531Z",
+      "sourceId": "bbc-world",
+      "title": "Beirut flights to resume after street protests stopped air travel"
     }
   },
   "slots": {
@@ -298,6 +308,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-27T05:35:02.936Z"
+    },
+    "2026-12-27T12:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-27T09:32:03.316Z"
     }
   },
   "published": [
@@ -612,6 +627,30 @@
       "method": "sendMessage",
       "slot": "2026-12-27T08:30",
       "at": "2026-12-27T05:35:02.935Z"
+    },
+    {
+      "title": "پروازهای بیروت پس از تظاهرات مسدودکننده جاده‌ها از سر گرفته شد",
+      "category": "world",
+      "post_type": "breaking",
+      "importance": 4,
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc-world",
+      "sourceName": "BBC World",
+      "origin": "foreign",
+      "lang": "en",
+      "dedupe_key": "beirut-flights-resume",
+      "sourceTitle": "Beirut flights to resume after street protests stopped air travel",
+      "sourcePublished": "Sun, 27 Dec 2026 09:18:03 GMT",
+      "writer": "primary",
+      "qa": {
+        "score": 33,
+        "possible": 33
+      },
+      "messageId": 34,
+      "method": "sendPhoto",
+      "slot": "2026-12-27T12:30",
+      "at": "2026-12-27T09:32:03.316Z"
     }
   ],
   "lastCardDate": "2026-12-27"
