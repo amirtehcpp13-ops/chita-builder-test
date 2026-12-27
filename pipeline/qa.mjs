@@ -261,6 +261,22 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
     if (enLetters > faLetters) next.quote = '';
   }
 
+  // Rewrite the most common formulaic opener of the last paragraph into a plain sentence:
+  // "این خبر برای شما مهم است چون X" -> "یعنی X".
+  const bodyLabel = rules.source_line?.label || content.source_line || 'منبع:';
+  {
+    const { content: core, source: src } = splitSourceLine(next.body, bodyLabel);
+    const parts = core.split(/\n{2,}/);
+    if (parts.length >= 2) {
+      const last = parts.at(-1);
+      const rewritten = last.replace(/^\s*این خبر (?:برای (?:شما|مخاطب|ما|همه) )?(?:مهم است|مهمه|اهمیت دارد) (?:چون|که)\s*/u, 'یعنی ');
+      if (rewritten !== last) {
+        parts[parts.length - 1] = rewritten;
+        next.body = `${parts.join('\n\n')}${src ? `\n\n${src}` : ''}`.trim();
+      }
+    }
+  }
+
   const label = rules.source_line?.label || content.source_line || 'منبع:';
   if (url) {
     const safeName = String(sourceName || 'منبع').replace(/[\[\]\n]/g, ' ').replace(/\s+/g, ' ').trim() || 'منبع';
