@@ -41,6 +41,7 @@ export const QA_HINTS = {
   source_once: 'لینک منبع باید فقط یک بار و در خط پایانی بیاید؛ تکرار آن در متن را حذف کن.',
   title_emoji: 'ایموجی را از تیتر بردار و فقط در متن بیاور.',
   language_fa: 'متن باید فارسی باشد؛ تیتر و بدنه را به فارسی روان بازنویسی کن و فقط نام‌های خاص را لاتین نگه دار.',
+  quote_language: 'نقل‌قول باید فارسی باشد؛ اگر جملهٔ منبع انگلیسی است آن را به فارسی برگردان.',
 };
 
 export function normalizeDigits(value) {
@@ -367,6 +368,7 @@ export function qaPost(parsed, context = {}) {
   const bodyLetters = persianLetters(body) + latinLetters(body);
   const persianShare = bodyLetters ? persianLetters(body) / bodyLetters : 0;
   add('language_fa', persianLetters(title) > 0 && persianLetters(body) > 0 && persianShare >= 0.5, `${Math.round(persianShare * 100)}%`);
+  add('quote_language', !quote || persianLetters(quote) >= latinLetters(quote), quote ? `${persianLetters(quote)}/${latinLetters(quote)}` : '');
 
   const { content: bodyContent, source } = splitSourceLine(body, label);
   const paragraphs = bodyContent.split(/\n{2,}/).map((part) => part.trim()).filter(Boolean);
