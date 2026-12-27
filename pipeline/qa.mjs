@@ -217,6 +217,12 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
     .replace(/\n{3,}/g, '\n\n')
     .trim();
   next.quote = String(next.quote ?? '').replace(/\r\n?/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+  // A quote left in the source language would look broken in a Persian post; drop it rather than publish it.
+  if (next.quote) {
+    const faLetters = (next.quote.match(/[\u0600-\u06FF]/g) || []).length;
+    const enLetters = (next.quote.match(/[A-Za-z]/g) || []).length;
+    if (enLetters > faLetters) next.quote = '';
+  }
 
   const label = rules.source_line?.label || content.source_line || 'منبع:';
   if (url) {
