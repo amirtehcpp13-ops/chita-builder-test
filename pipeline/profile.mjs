@@ -228,11 +228,21 @@ export function validateProfile({ profile, sources, rules }) {
   return { errors, warnings };
 }
 
+// Effective body length ranges for a post type: the tone may shorten the standard layout,
+// but card and deep layouts keep their own ranges.
+export function effectivePostTypes(content = {}, layout = DEFAULT_LAYOUT) {
+  const id = LAYOUTS.includes(String(layout ?? '').trim()) ? String(layout).trim() : DEFAULT_LAYOUT;
+  const base = content.post_types ?? DEFAULT_CONTENT.post_types;
+  if (id !== 'standard') return base;
+  return { ...base, ...(content.tone_post_types ?? {}) };
+}
+
 export function normalizeProfile(profile, sources, rules, prompt) {
   const layout = LAYOUTS.includes(String(profile.layout ?? '').trim()) ? String(profile.layout).trim() : DEFAULT_LAYOUT;
   const tone = normalizeTone(profile.tone);
   const baseContent = { ...DEFAULT_CONTENT, ...(profile.content ?? {}) };
   baseContent.post_types = { ...DEFAULT_CONTENT.post_types, ...(profile.content?.post_types ?? {}) };
+  delete baseContent.tone_post_types;
   const content = applyToneContent(applyLayoutContent(baseContent, layout), tone);
   const mergedRules = mergeRules(rules ?? {});
   if (!rules?.title?.max_words || layoutOverridesTitle(layout)) mergedRules.title.max_words = content.title_max_words;
