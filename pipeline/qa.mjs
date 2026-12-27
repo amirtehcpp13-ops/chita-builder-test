@@ -332,9 +332,7 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
 
   next.image_url = imageUrl && next.image_url === imageUrl ? imageUrl : '';
 
-  const ranges = effectivePostTypes(content, profile.layout);
-  const range = ranges[next.post_type] ?? ranges.standard ?? [350, 800];
-  next.body = trimBody(next.body, Math.floor(range[1] * 1.1), label);
+  // Body length is checked by QA (and rewritten by the model on repair) instead of being chopped here.
   if (next.quote) next.quote = shortenText(next.quote, 1200);
 
   const limit = Number(content.caption_safe_limit ?? 900);
@@ -494,7 +492,7 @@ export function qaPost(parsed, context = {}) {
   const caption = [title, body, quote].filter(Boolean).join('\n\n');
   const limit = Number(content.caption_safe_limit ?? 900);
   add('caption', visibleLength(caption) <= limit, `${visibleLength(caption)}/${limit}`);
-  add('length', Boolean(bounds) && body.length >= Math.ceil(bounds[0] * 0.9) && body.length <= Math.floor(bounds[1] * 1.1), `${body.length}`);
+  add('length', Boolean(bounds) && body.length >= Math.ceil(bounds[0] * 0.9) && body.length <= Math.floor(bounds[1] * 1.1), `${body.length}/${bounds?.[1] ?? ''}`);
 
   add('image_exact', parsed.image_url === '' || parsed.image_url === imageUrl);
   if (imageUrl && content.image === 'lead' && type !== 'deep' && !parsed.image_url) {
@@ -533,6 +531,10 @@ export function buildRepairMessage({ user, parsed, qa }) {
     if (name === 'title_words' && /^\d+\/\d+$/.test(detail)) {
       const [words, max] = detail.split('/');
       return `- title_words (${detail}): تیتر الان ${words} کلمه است و سقف ${max} کلمه است؛ تیتر را کامل و کوتاه‌تر بازنویسی کن، نه با بریدن وسط جمله.`;
+    }
+    if (name === 'length' && /^\d+\/\d+$/.test(detail)) {
+      const [size, max] = detail.split('/');
+      return `- length (${detail}): بدنه الان ${size} کاراکتر است و سقف این لحن ${max} کاراکتر است؛ آن را کوتاه‌تر و کامل بازنویسی کن، نه با بریدن وسط جمله.`;
     }
     return `- ${name}${detail ? ` (${detail})` : ''}: ${QA_HINTS[name] || 'این مورد را اصلاح کن.'}`;
   };
