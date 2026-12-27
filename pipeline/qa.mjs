@@ -141,7 +141,12 @@ export function trimTitle(value, max = 12) {
     count += weight;
   }
   if (!kept.length) kept.push(words[0]);
-  while (kept.length > 1 && TITLE_STOPWORDS.has(kept[kept.length - 1].replace(/[.,،؛:!؟?]+$/u, ''))) kept.pop();
+  // Never end a trimmed title on a dangling connector or a bare number ("مرگ ۱۲").
+  const dangling = (word) => {
+    const clean = word.replace(/[.,،؛:!؟?]+$/u, '');
+    return TITLE_STOPWORDS.has(clean) || /^[0-9۰-۹]+$/.test(clean);
+  };
+  while (kept.length > 1 && dangling(kept[kept.length - 1])) kept.pop();
   return kept.join(' ').replace(/[.,،؛:!؟?]+$/u, '').trim();
 }
 
@@ -199,7 +204,10 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
   if (next.decision !== 'publish') return next;
 
   const maxTitle = Number(rules.title?.max_words || content.title_max_words || 12);
-  next.title = trimTitle(String(next.title ?? '').replace(/\*\*/g, ' '), maxTitle);
+  // First draft keeps the model's title untouched so QA can send it back for a proper rewrite
+  // instead of silently chopping the end of the sentence. The repair pass trims as a last resort.
+  const rawTitle = String(next.title ?? '').replace(/\*\*/g, ' ').replace(/\s+/g, ' ').trim();
+  next.title = ctx.skipTitleTrim === true ? rawTitle : trimTitle(rawTitle, maxTitle);
   next.title = next.title.replace(/\p{Extended_Pictographic}/gu, '').replace(/[ \t]{2,}/g, ' ').trim();
   if (normalizeLayout(profile.layout) === 'card') next.quote = '';
   next.body = String(next.body ?? '')
@@ -348,7 +356,10 @@ export function qaPost(parsed, context = {}) {
   const lastWord = title.split(/\s+/).filter(Boolean).at(-1)?.replace(/[.,،؛:!؟?"'»«]/gu, '') ?? '';
   add(
     'title_complete',
-    title.length > 0 && !(rules.title?.forbid_question !== false && TITLE_QUESTION_OPEN.test(title)) && !TITLE_STOPWORDS.has(lastWord)
+    title.length > 0 &&
+      !(rules.title?.forbid_question !== false && TITLE_QUESTION_OPEN.test(title)) &&
+      !TITLE_STOPWORDS.has(lastWord) &&
+      !/^[0-9۰-۹]+$/.test(lastWord)
   );
 
   const persianLetters = (text) => (String(text).match(/[\u0600-\u06FF]/g) || []).length;
