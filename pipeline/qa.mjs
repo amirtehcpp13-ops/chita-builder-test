@@ -608,6 +608,9 @@ export function buildRepairMessage({ user, parsed, qa }) {
       const [size, max] = detail.split('/');
       return `- length (${detail}): بدنه الان ${size} کاراکتر است و سقف این لحن ${max} کاراکتر است؛ آن را کوتاه‌تر و کامل بازنویسی کن، نه با بریدن وسط جمله.`;
     }
+    if (name === 'analytical_paragraphs' && /^\d+$/.test(detail)) {
+      return `- analytical_paragraphs (${detail}): بدنه الان ${detail} پاراگراف دارد؛ باید دقیقاً سه پاراگراف جدا با یک خط خالی باشد: خبر، زمینه و علت، پیامد و جمع‌بندی.`;
+    }
     return `- ${name}${detail ? ` (${detail})` : ''}: ${QA_HINTS[name] || 'این مورد را اصلاح کن.'}`;
   };
   const notes = problems.map(noteFor);
