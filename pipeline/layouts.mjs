@@ -92,13 +92,16 @@ export function layoutPrompt(layout) {
   return `## چینش پست: ${guide.title}\n${guide.prompt.join('\n')}`;
 }
 
-export function layoutBodyRule(layout) {
+export function layoutBodyRule(layout, tone = '') {
   const id = normalizeLayout(layout);
   if (id === 'card') {
     return '- بدنه دو یا سه خط بولت‌دار است؛ هر خط با «- » شروع شود و یک نکتهٔ مستقل باشد. فیلد quote خالی بماند.';
   }
   if (id === 'deep') {
     return '- بدنه سه بخش دارد: لید دو جمله‌ای، بعد دو تا چهار خط بولت‌دار با «- »، بعد پاراگراف «چرا مهم است» به زبان طبیعی. برچسب «چرا مهم است:» نگذار.';
+  }
+  if (String(tone).trim().toLowerCase() === 'analytical') {
+    return '- بدنه دقیقاً سه پاراگراف جدا از هم با یک خط خالی است: اول خبر، دوم زمینه و علت، سوم پیامد و جمع‌بندی. برچسب «چرا مهم است:» نگذار.';
   }
   return '- بدنه دو تا سه پاراگراف؛ پاراگراف آخر جمله «چرا مهم است» به زبان طبیعی. برچسب «چرا مهم است:» نگذار.';
 }
