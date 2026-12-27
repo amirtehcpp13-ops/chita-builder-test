@@ -6,8 +6,8 @@ export const DEFAULT_TONE = 'casual';
 // standard layout (card and deep keep their own ranges).
 export const TONE_CONTENT = {
   formal: { emoji: 'none', emoji_max: 0, temperature: 0.4 },
-  casual: { emoji: 'low', emoji_max: 2, temperature: 0.6, post_types: { standard: [180, 270] } },
-  energetic: { emoji: 'medium', emoji_max: 4, temperature: 0.8, post_types: { standard: [140, 220] } },
+  casual: { emoji: 'low', emoji_max: 2, temperature: 0.6, title_max_words: 12, post_types: { standard: [180, 270] } },
+  energetic: { emoji: 'medium', emoji_max: 4, temperature: 0.8, title_max_words: 8, post_types: { standard: [140, 220] } },
   analytical: { emoji: 'low', emoji_max: 1, temperature: 0.5 },
 };
 
@@ -66,15 +66,15 @@ export const TONE_GUIDES = {
     sample: {
       title: 'دردسر انتقال فایل تمام شد',
       body:
-        'بالاخره خبر خوب رسید! اپل و گوگل توافق کردند از ماه آینده یک استاندارد مشترک برای انتقال فایل راه بیندازند.\n\n' +
-        'یعنی عکس و ویدیو و فایل بین گوشی اندروید و آیفون مستقیم جابه‌جا می‌شود، بدون برنامهٔ واسطه. 📲 دیگر خبری از آن دردسر همیشگی نیست.\n\n' +
+        'بالاخره خبر خوب رسید! اپل و گوگل از ماه آینده انتقال فایل بین اندروید و آیفون را مستقیم می‌کنند. 📲\n\n' +
+        'یعنی دیگر خبری از برنامهٔ واسطه نیست و کار برای هر دو دسته کاربر راحت‌تر می‌شود. ⚡\n\n' +
         'منبع: نام رسانه',
     },
     prompt: [
       '- لحن پرانرژی و جوانانه است، ولی دقیق و بی‌اغراق.',
       '- این لحن بر ساختار پایهٔ بالا اولویت دارد: پست فقط دو پاراگراف کوتاه دارد؛ هر پاراگراف فقط یک جملهٔ کوتاه (حدود ۶۰ تا ۸۰ کاراکتر) و جمع دو پاراگراف حدود ۱۴۰ تا ۱۸۰ کاراکتر.',
-      '- تیتر حداکثر هفت کلمه و ضربتی است (مثلاً «دردسر تمام شد»، «وارد میدان شد»، «خبر خوب رسید»)؛ با فعل ساده و قاطع بنویس.',
-      '- بدنه دو پاراگراف کوتاه است؛ جمله‌ها حداکثر دوازده کلمه و با ریتم تند.',
+      '- تیتر حداکثر هشت کلمه و ضربتی است (مثلاً «دردسر تمام شد»، «وارد میدان شد»، «خبر خوب رسید»)؛ با فعل ساده و قاطع بنویس.',
+      '- جمله‌ها کوتاه و تند (حداکثر دوازده کلمه)؛ جملهٔ دوم به پاراگراف اضافه نکن.',
       '- ایموجی متوسط: دو تا چهار ایموجی مرتبط، فقط در متن و نه در تیتر.',
       '- مخاطب را با «تو» یا «شما» خطاب کن.',
       '- از بزرگ‌نمایی و وعدهٔ دروغ پرهیز کن؛ هیجان در لحن باشد نه در فکت‌ها.',
@@ -114,7 +114,7 @@ export function normalizeTone(value) {
 
 export function applyToneContent(content = {}, tone = DEFAULT_TONE) {
   const preset = TONE_CONTENT[normalizeTone(tone)] ?? TONE_CONTENT[DEFAULT_TONE];
-  return { ...content, emoji: preset.emoji, tone_post_types: preset.post_types ? { ...preset.post_types } : {} };
+  return { ...content, emoji: preset.emoji, tone_post_types: preset.post_types ? { ...preset.post_types } : {}, tone_title_max_words: preset.title_max_words || 0 };
 }
 
 export function toneEmojiMax(tone) {
