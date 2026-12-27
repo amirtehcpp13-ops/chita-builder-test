@@ -42,6 +42,7 @@ export const QA_HINTS = {
   title_emoji: 'ایموجی را از تیتر بردار و فقط در متن بیاور.',
   language_fa: 'متن باید فارسی باشد؛ تیتر و بدنه را به فارسی روان بازنویسی کن و فقط نام‌های خاص را لاتین نگه دار.',
   quote_language: 'نقل‌قول باید فارسی باشد؛ اگر جملهٔ منبع انگلیسی است آن را به فارسی برگردان.',
+  quote_complete: 'نقل‌قول باید یک جملهٔ کامل باشد و با نقطه یا علامت پایان جمله تمام شود؛ اگر جملهٔ کامل نداری فیلد quote را خالی بگذار.',
 };
 
 export function normalizeDigits(value) {
@@ -191,15 +192,34 @@ export function trimBody(body, max = 900, label = 'منبع:') {
   return `${joined}${source ? `\n\n${source}` : ''}`.trim();
 }
 
+// A quote is optional decoration: either it fits whole, or we cut it at a real sentence end,
+// or we drop it. Never leave a half sentence hanging in the post.
+function fitQuote(value, max) {
+  const text = String(value ?? '').trim();
+  if (text.length <= max) return text;
+  if (max < 24) return '';
+  const slice = text.slice(0, max);
+  let end = -1;
+  for (const mark of ['.', '!', '?', '؟', '…']) {
+    let at = slice.lastIndexOf(mark);
+    if (mark === '.') {
+      while (at > 0 && /[0-9۰-۹]/.test(slice[at - 1]) && /[0-9۰-۹]/.test(text[at + 1] ?? '')) at = slice.lastIndexOf('.', at - 1);
+    }
+    if (at > end) end = at;
+  }
+  if (end >= 23) return slice.slice(0, end + 1).trim();
+  return '';
+}
+
 function fitCaption(parsed, limit, label) {
   let body = String(parsed.body ?? '');
   let quote = String(parsed.quote ?? '');
   const measure = () => visibleLength([parsed.title, body, quote].filter(Boolean).join('\n\n'));
   if (measure() <= limit) return { body, quote };
   const first = measure() - limit;
-  if (quote) quote = shortenText(quote, Math.max(0, quote.length - first - 4));
+  if (quote) quote = fitQuote(quote, Math.max(0, quote.length - first - 4));
   if (measure() > limit) body = trimBody(body, Math.max(120, body.length - (measure() - limit) - 4), label);
-  if (measure() > limit && quote) quote = shortenText(quote, Math.max(0, quote.length - (measure() - limit) - 4));
+  if (measure() > limit && quote) quote = fitQuote(quote, Math.max(0, quote.length - (measure() - limit) - 4));
   return { body, quote };
 }
 
@@ -384,6 +404,7 @@ export function qaPost(parsed, context = {}) {
   const persianShare = bodyLetters ? persianLetters(body) / bodyLetters : 0;
   add('language_fa', persianLetters(title) > 0 && persianLetters(body) > 0 && persianShare >= 0.5, `${Math.round(persianShare * 100)}%`);
   add('quote_language', !quote || persianLetters(quote) >= latinLetters(quote), quote ? `${persianLetters(quote)}/${latinLetters(quote)}` : '');
+  add('quote_complete', !quote || /[.!?؟…»"”)]\s*$/u.test(quote), quote ? quote.slice(-14) : '');
 
   const { content: bodyContent, source } = splitSourceLine(body, label);
   const paragraphs = bodyContent.split(/\n{2,}/).map((part) => part.trim()).filter(Boolean);
