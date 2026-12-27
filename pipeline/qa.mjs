@@ -229,6 +229,32 @@ function fitCaption(parsed, limit, label) {
   return { body, quote };
 }
 
+// Short tones (casual, energetic) must stay short. When the model still writes too much,
+// drop whole sentences from the end of the longest paragraph (never cut mid-sentence).
+function trimShortToneBody(body, maxVisible, label) {
+  const { content, source } = splitSourceLine(body, label);
+  const paragraphs = content.split(/\n{2,}/).map((part) => part.trim()).filter(Boolean);
+  const measure = () => visibleLength([...paragraphs, source].filter(Boolean).join('\n\n'));
+  let guard = 0;
+  while (measure() > maxVisible && guard < 8) {
+    let index = -1;
+    let best = 0;
+    paragraphs.forEach((paragraph, i) => {
+      const sentences = paragraph.split(/(?<=[.!؟…])\s+/u).map((s) => s.trim()).filter(Boolean);
+      if (sentences.length >= 2 && paragraph.length > best) {
+        best = paragraph.length;
+        index = i;
+      }
+    });
+    if (index < 0) break;
+    const sentences = paragraphs[index].split(/(?<=[.!؟…])\s+/u).map((s) => s.trim()).filter(Boolean);
+    sentences.pop();
+    paragraphs[index] = sentences.join(' ');
+    guard += 1;
+  }
+  return `${paragraphs.join('\n\n')}${source ? `\n\n${source}` : ''}`.trim();
+}
+
 export function applyMechanicalFixes(parsed, ctx = {}) {
   if (!parsed || typeof parsed !== 'object') return parsed;
   const { profile = {}, rules = {}, url = '', sourceName = '', imageUrl = '' } = ctx;
@@ -275,6 +301,14 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
         next.body = `${parts.join('\n\n')}${src ? `\n\n${src}` : ''}`.trim();
       }
     }
+  }
+
+  // Keep the short tones short even when the model ignores the length hint.
+  const shortTone = profile.tone === 'casual' || profile.tone === 'energetic';
+  if (shortTone && normalizeLayout(profile.layout) === 'standard' && next.post_type !== 'breaking') {
+    const ranges = effectivePostTypes(content, profile.layout);
+    const maxVisible = Math.floor((ranges[next.post_type] ?? ranges.standard ?? [180, 270])[1] * 1.1);
+    next.body = trimShortToneBody(next.body, maxVisible, bodyLabel);
   }
 
   const label = rules.source_line?.label || content.source_line || 'منبع:';
