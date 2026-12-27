@@ -6,8 +6,8 @@ export const DEFAULT_TONE = 'casual';
 // standard layout (card and deep keep their own ranges).
 export const TONE_CONTENT = {
   formal: { emoji: 'none', emoji_max: 0, temperature: 0.4 },
-  casual: { emoji: 'low', emoji_max: 2, temperature: 0.6, post_types: { standard: [260, 430] } },
-  energetic: { emoji: 'medium', emoji_max: 4, temperature: 0.8, post_types: { standard: [190, 310] } },
+  casual: { emoji: 'low', emoji_max: 2, temperature: 0.6, post_types: { standard: [200, 320] } },
+  energetic: { emoji: 'medium', emoji_max: 4, temperature: 0.8, post_types: { standard: [140, 220] } },
   analytical: { emoji: 'low', emoji_max: 1, temperature: 0.5 },
 };
 
@@ -47,7 +47,7 @@ export const TONE_GUIDES = {
     },
     prompt: [
       '- لحن ساده و خودمانی است، مثل خبرنگاری که برای دوستش خبر می‌گوید.',
-      '- پست کوتاه است: دقیقاً دو پاراگراف، هر پاراگراف حداکثر دو خط (حدود دو جملهٔ کوتاه).',
+      '- پست کوتاه است: دقیقاً دو پاراگراف، هر پاراگراف حداکثر دو خط (حدود ۹۰ تا ۱۱۰ کاراکتر، یک تا دو جملهٔ کوتاه).',
       '- پست را مستقیم با خود خبر شروع کن؛ با عبارت‌هایی مثل «خلاصه‌اش این است که» شروع نکن.',
       '- تیتر را با فعل محاوره‌ای و ساده بنویس (مثلاً «می‌خواهد ...»، «قرار است ...»، «راحت شد»)؛ ساخت رسمی مثل «اعلام آمادگی کرد» را برای تیتر به کار نبر.',
       '- جمله‌ها کوتاه و روان؛ از واژه‌های اداری و رسمی مثل «ضمن»، «لزوم»، «برخوردار است» پرهیز کن؛ «یعنی» آزاد است.',
