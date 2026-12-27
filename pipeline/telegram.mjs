@@ -63,10 +63,11 @@ export function postText(post, { label = 'منبع:' } = {}) {
   const head = formatTitle(post?.title);
   const { body, source, separator } = splitSource(post?.body, label);
   const quote = String(post?.quote ?? '').trim();
-  const deep = post?.layout === 'deep';
+  // Deep layout and the casual tone keep the quote between the lead and the closing paragraph;
+  // other standard posts show it as a closing citation after all paragraphs.
+  const midQuote = post?.layout === 'deep' || post?.tone === 'casual';
   let main;
-  if (quote && !deep) {
-    // Standard layouts treat the quote as a closing citation: all paragraphs first, quote last.
+  if (quote && !midQuote) {
     main = [head, body, quote].filter(Boolean).join('\n\n');
   } else {
     const { lead, conclusion } = splitConclusion(body, Boolean(quote));
@@ -91,8 +92,8 @@ export function postHtml(post, { label = 'منبع:' } = {}) {
   const head = title ? `<b>${RLM}${escapeHtml(title)}</b>` : '';
   const quoteHtml = quote ? `<blockquote expandable>${formatBodyHtml(quote)}</blockquote>` : '';
   let main;
-  if (quote && post?.layout !== 'deep') {
-    // Standard layouts treat the quote as a closing citation: all paragraphs first, quote last.
+  const midQuote = post?.layout === 'deep' || post?.tone === 'casual';
+  if (quote && !midQuote) {
     main = [head, formatBodyHtml(body), quoteHtml].filter(Boolean).join('\n\n');
   } else {
     const { lead, conclusion } = splitConclusion(body, Boolean(quote));
