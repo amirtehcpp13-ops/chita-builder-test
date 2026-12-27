@@ -314,7 +314,7 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
 
   // Keep the short tones short even when the model ignores the length hint.
   const shortTone = profile.tone === 'casual' || profile.tone === 'energetic';
-  if (shortTone && normalizeLayout(profile.layout) === 'standard' && next.post_type !== 'breaking') {
+  if (shortTone && normalizeLayout(profile.layout) === 'standard') {
     const ranges = effectivePostTypes(content, profile.layout);
     const maxVisible = Math.floor((ranges[next.post_type] ?? ranges.standard ?? [180, 270])[1] * 1.1);
     next.body = trimShortToneBody(next.body, maxVisible, bodyLabel, { keepEmoji: profile.tone === 'energetic' });
@@ -481,7 +481,7 @@ export function qaPost(parsed, context = {}) {
   const maxParagraphs = Number(rules.body?.max_paragraphs ?? 3);
   add('body_paragraphs', type === 'breaking' || layout === 'card' ? true : paragraphs.length >= minParagraphs, `${paragraphs.length}`);
   // Short tones (casual, energetic) are deliberately two short paragraphs.
-  const casualShort = shortTone && layout !== 'card' && type !== 'breaking';
+  const casualShort = shortTone && layout !== 'card';
   add('body_paragraphs_max', paragraphs.length <= (casualShort ? 2 : maxParagraphs + 1), `${paragraphs.length}`, casualShort);
 
   const bulletLines = bodyContent.split('\n').filter((line) => /^\s*[-–•]\s+\S/.test(line)).length;
