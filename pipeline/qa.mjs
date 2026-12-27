@@ -132,11 +132,20 @@ function shortenText(value, max) {
 export function trimTitle(value, max = 12) {
   const title = String(value ?? '').replace(/\*\*/g, ' ').replace(/\s+/g, ' ').trim();
   if (!title) return title;
+  const weightOf = (word) => word.replace(/\u200c/g, ' ').split(/\s+/).filter(Boolean).length;
   const words = title.split(/\s+/).filter(Boolean);
+  // A two-part headline ("topic؛ angle"): if the whole thing is too long but the first part fits, keep the first part.
+  if (title.includes('؛') && words.reduce((sum, word) => sum + weightOf(word), 0) > max) {
+    const head = title.split('؛')[0].trim();
+    const headWords = head.split(/\s+/).filter(Boolean);
+    if (headWords.length && headWords.reduce((sum, word) => sum + weightOf(word), 0) <= max) {
+      return head.replace(/[.,،؛:!؟?]+$/u, '').trim();
+    }
+  }
   const kept = [];
   let count = 0;
   for (const word of words) {
-    const weight = word.replace(/\u200c/g, ' ').split(/\s+/).filter(Boolean).length;
+    const weight = weightOf(word);
     if (count + weight > max) break;
     kept.push(word);
     count += weight;
@@ -466,7 +475,16 @@ export function qaPost(parsed, context = {}) {
 
 export function buildRepairMessage({ user, parsed, qa }) {
   const problems = [...(qa?.problems ?? []), ...((qa?.warnings ?? []).filter((name) => ['why', 'numbers_grounded', 'layout_bullets', 'title_emoji'].includes(name)))];
-  const notes = problems.map((name) => `- ${name}: ${QA_HINTS[name] || 'این مورد را اصلاح کن.'}`);
+  const failedCheck = (name) => (qa?.checks ?? []).find((check) => check.name === name && !check.ok);
+  const noteFor = (name) => {
+    const detail = failedCheck(name)?.detail || '';
+    if (name === 'title_words' && /^\d+\/\d+$/.test(detail)) {
+      const [words, max] = detail.split('/');
+      return `- title_words (${detail}): تیتر الان ${words} کلمه است و سقف ${max} کلمه است؛ تیتر را کامل و کوتاه‌تر بازنویسی کن، نه با بریدن وسط جمله.`;
+    }
+    return `- ${name}${detail ? ` (${detail})` : ''}: ${QA_HINTS[name] || 'این مورد را اصلاح کن.'}`;
+  };
+  const notes = problems.map(noteFor);
   return `${user}
 
 ## بازبینی کیفیت رد شد
