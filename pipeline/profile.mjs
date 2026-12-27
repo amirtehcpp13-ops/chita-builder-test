@@ -246,6 +246,8 @@ export function normalizeProfile(profile, sources, rules, prompt) {
   const content = applyToneContent(applyLayoutContent(baseContent, layout), tone);
   const mergedRules = mergeRules(rules ?? {});
   if (!rules?.title?.max_words || layoutOverridesTitle(layout)) mergedRules.title.max_words = content.title_max_words;
+  // A tone may set its own title limit (energetic: short punchy titles) for the standard layout.
+  if (layout === 'standard' && Number(content.tone_title_max_words) > 0) mergedRules.title.max_words = Number(content.tone_title_max_words);
   mergedRules.style.emoji_max = toneEmojiMax(tone);
   const mergedProfile = {
     ...profile,
