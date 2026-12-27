@@ -7,7 +7,7 @@ export const DEFAULT_TONE = 'casual';
 export const TONE_CONTENT = {
   formal: { emoji: 'none', emoji_max: 0, temperature: 0.4 },
   casual: { emoji: 'low', emoji_max: 2, temperature: 0.6, title_max_words: 12, post_types: { standard: [180, 300], breaking: [140, 300] } },
-  energetic: { emoji: 'low', emoji_max: 1, temperature: 0.8, title_max_words: 10, post_types: { standard: [150, 300], breaking: [120, 260] } },
+  energetic: { emoji: 'low', emoji_max: 1, temperature: 0.8, title_max_words: 10, post_types: { standard: [150, 340], breaking: [120, 280] } },
   analytical: { emoji: 'low', emoji_max: 1, temperature: 0.5 },
 };
 
@@ -77,6 +77,7 @@ export const TONE_GUIDES = {
       '- اگر خبر اسم یا نهادی دارد که مخاطب عام نمی‌شناسد، یک پاراگراف سوم خیلی کوتاه اضافه کن: «اگه نمی‌دونی [نام] چیه: ...» (حداکثر دو جملهٔ کوتاه محاوره‌ای).',
       '- تیتر حداکثر ده کلمه، ضربتی و محاوره‌ای است (مثلاً «تلاش کاریکام برای جلوگیری از جنگ و دعوا»).',
       '- فقط یک ایموجی در کل پست بگذار: همان 😁 در پایان شوخی. هیچ ایموجی دیگری (مثل 🤝 یا 🌍) نگذار.',
+      '- فیلد quote را خالی بگذار؛ در این لحن نقل‌قول نمی‌آوریم.',
       '- مخاطب را با «تو» خطاب کن.',
       '- شوخی فقط در لحن باشد نه در فکت‌ها؛ از توهین، تمسخر، بزرگ‌نمایی، کلیک‌بیت و وعدهٔ دروغ پرهیز کن.',
     ],
