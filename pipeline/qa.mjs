@@ -1,5 +1,5 @@
 import { canonicalEqual, canonicalOrEmpty, contentHash, freshness } from './normalize.mjs';
-import { POST_TYPES, VERIFICATIONS } from './profile.mjs';
+import { POST_TYPES, VERIFICATIONS, effectivePostTypes } from './profile.mjs';
 import { normalizeLayout } from './layouts.mjs';
 
 const TITLE_STOPWORDS = new Set(['و', 'یا', 'با', 'از', 'به', 'در', 'برای', 'که', 'تا', 'بر', 'این', 'آن', 'اما', 'ولی', 'هم', 'را', 'رو']);
@@ -47,6 +47,8 @@ export const QA_HINTS = {
   language_fa: 'متن باید فارسی باشد؛ تیتر و بدنه را به فارسی روان بازنویسی کن و فقط نام‌های خاص را لاتین نگه دار.',
   quote_language: 'نقل‌قول باید فارسی باشد؛ اگر جملهٔ منبع انگلیسی است آن را به فارسی برگردان.',
   quote_complete: 'نقل‌قول باید یک جملهٔ کامل باشد و با نقطه یا علامت پایان جمله تمام شود؛ اگر جملهٔ کامل نداری فیلد quote را خالی بگذار.',
+  quote_short: 'نقل‌قول در لحن خودمانی باید کوتاه باشد؛ حداکثر یک جملهٔ کوتاه (حدود دوازده کلمه) از جانِ خبر بنویس یا فیلد quote را خالی بگذار.',
+  body_paragraphs_max: 'پاراگراف‌ها را کم کن؛ این لحن دو پاراگراف کوتاه دارد.',
 };
 
 export function normalizeDigits(value) {
@@ -314,7 +316,8 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
 
   next.image_url = imageUrl && next.image_url === imageUrl ? imageUrl : '';
 
-  const range = (content.post_types ?? {})[next.post_type] ?? content.post_types?.standard ?? [350, 800];
+  const ranges = effectivePostTypes(content, profile.layout);
+  const range = ranges[next.post_type] ?? ranges.standard ?? [350, 800];
   next.body = trimBody(next.body, Math.floor(range[1] * 1.1), label);
   if (next.quote) next.quote = shortenText(next.quote, 1200);
 
@@ -363,7 +366,7 @@ export function qaPost(parsed, context = {}) {
   const body = String(parsed.body ?? '').trim();
   const quote = String(parsed.quote ?? '').trim();
   const type = parsed.post_type;
-  const bounds = content.post_types?.[type];
+  const bounds = effectivePostTypes(content, profile.layout)[type];
 
   add(
     'schema',
@@ -411,6 +414,7 @@ export function qaPost(parsed, context = {}) {
   add('language_fa', persianLetters(title) > 0 && persianLetters(body) > 0 && persianShare >= 0.5, `${Math.round(persianShare * 100)}%`);
   add('quote_language', !quote || persianLetters(quote) >= latinLetters(quote), quote ? `${persianLetters(quote)}/${latinLetters(quote)}` : '');
   add('quote_complete', !quote || /[.!?؟…»"”)]\s*$/u.test(quote), quote ? quote.slice(-14) : '');
+  add('quote_short', profile.tone !== 'casual' || !quote || quote.length <= 110, quote ? String(quote.length) : '');
 
   const { content: bodyContent, source } = splitSourceLine(body, label);
   const paragraphs = bodyContent.split(/\n{2,}/).map((part) => part.trim()).filter(Boolean);
@@ -418,7 +422,9 @@ export function qaPost(parsed, context = {}) {
   const maxParagraphs = Number(rules.body?.max_paragraphs ?? 3);
   const layout = normalizeLayout(profile.layout);
   add('body_paragraphs', type === 'breaking' || layout === 'card' ? true : paragraphs.length >= minParagraphs, `${paragraphs.length}`);
-  add('body_paragraphs_max', paragraphs.length <= maxParagraphs + 1, `${paragraphs.length}`, false);
+  // The casual tone is deliberately short: exactly two short paragraphs.
+  const casualShort = profile.tone === 'casual' && layout !== 'card' && type !== 'breaking';
+  add('body_paragraphs_max', paragraphs.length <= (casualShort ? 2 : maxParagraphs + 1), `${paragraphs.length}`, casualShort);
 
   const bulletLines = bodyContent.split('\n').filter((line) => /^\s*[-–•]\s+\S/.test(line)).length;
   if (layout === 'card') {
