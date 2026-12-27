@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:32:03.316Z",
+  "updatedAt": "2026-12-27T13:41:28.272Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -241,6 +241,26 @@
       "at": "2026-12-27T09:31:49.531Z",
       "sourceId": "bbc-world",
       "title": "Beirut flights to resume after street protests stopped air travel"
+    },
+    "url:40a1c4f5b023b9be": {
+      "at": "2026-12-27T13:39:43.704Z",
+      "sourceId": "irna",
+      "title": "زنجان دومین استان پیشرو در اجرای طرح مهان است"
+    },
+    "title:41a3ddba14051ba4": {
+      "at": "2026-12-27T13:39:43.704Z",
+      "sourceId": "irna",
+      "title": "زنجان دومین استان پیشرو در اجرای طرح مهان است"
+    },
+    "url:048247928abc0df0": {
+      "at": "2026-12-27T13:39:43.704Z",
+      "sourceId": "hamshahri",
+      "title": "پایان ارزیابی ایمنی ۱۶ هزار ساختمان مهم و بلندمرتبه |آموزش یک میلیون و ۳۰۰ هزار شهروند"
+    },
+    "title:56ad11331e818823": {
+      "at": "2026-12-27T13:39:43.704Z",
+      "sourceId": "hamshahri",
+      "title": "پایان ارزیابی ایمنی ۱۶ هزار ساختمان مهم و بلندمرتبه |آموزش یک میلیون و ۳۰۰ هزار شهروند"
     }
   },
   "slots": {
@@ -313,6 +333,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-27T09:32:03.316Z"
+    },
+    "2026-12-27T16:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-27T13:41:28.272Z"
     }
   },
   "published": [
@@ -651,6 +676,30 @@
       "method": "sendPhoto",
       "slot": "2026-12-27T12:30",
       "at": "2026-12-27T09:32:03.316Z"
+    },
+    {
+      "title": "ارزیابی ایمنی ۱۶ هزار ساختمان مهم و بلندمرتبه در تهران پایان یافت",
+      "category": "iran",
+      "post_type": "standard",
+      "importance": 4,
+      "image_url": "https://media.hamshahrionline.ir/d/2026/09/16/4/5404056.jpg?ts=1789562907000",
+      "source_url": "https://www.hamshahrionline.ir/news/1098267/%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A7%D8%B1%D8%B2%DB%8C%D8%A7%D8%A8%DB%8C-%D8%A7%DB%8C%D9%85%D9%86%DB%8C-%DB%B1%DB%B6-%D9%87%D8%B2%D8%A7%D8%B1-%D8%B3%D8%A7%D8%AE%D8%AA%D9%85%D8%A7%D9%86-%D9%85%D9%87%D9%85-%D9%88-%D8%A8%D9%84%D9%86%D8%AF%D9%85%D8%B1%D8%AA%D8%A8%D9%87-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%DB%8C%DA%A9",
+      "sourceId": "hamshahri",
+      "sourceName": "همشهری آنلاین",
+      "origin": "domestic",
+      "lang": "fa",
+      "dedupe_key": "tehran-building-safety-assessment-16000",
+      "sourceTitle": "پایان ارزیابی ایمنی ۱۶ هزار ساختمان مهم و بلندمرتبه |آموزش یک میلیون و ۳۰۰ هزار شهروند",
+      "sourcePublished": "Sun, 27 Dec 2026 13:38:20 GMT",
+      "writer": "fallback_3",
+      "qa": {
+        "score": 33,
+        "possible": 33
+      },
+      "messageId": 35,
+      "method": "sendMessage",
+      "slot": "2026-12-27T16:30",
+      "at": "2026-12-27T13:41:28.271Z"
     }
   ],
   "lastCardDate": "2026-12-27"
