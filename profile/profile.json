@@ -93,20 +93,20 @@
   },
   "model": {
     "provider": "openai-compatible",
-    "base_url": "https://api.groq.com/openai/v1",
-    "model": "openai/gpt-oss-120b",
+    "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+    "model": "gemini-3.1-flash-lite",
     "fallbacks": [
-      {
-        "base_url": "https://inference.dahl.global/v1",
-        "model": "MiniMaxAI/MiniMax-M2.7"
-      },
       {
         "base_url": "https://api.z.ai/api/paas/v4",
         "model": "glm-4.7-flash"
       },
       {
-        "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
-        "model": "gemini-3.1-flash-lite"
+        "base_url": "https://inference.dahl.global/v1",
+        "model": "MiniMaxAI/MiniMax-M2.7"
+      },
+      {
+        "base_url": "https://api.groq.com/openai/v1",
+        "model": "openai/gpt-oss-120b"
       }
     ],
     "max_tokens": 2200,
