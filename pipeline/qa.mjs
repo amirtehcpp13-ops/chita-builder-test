@@ -428,7 +428,7 @@ export function qaPost(parsed, context = {}) {
   add('language_fa', persianLetters(title) > 0 && persianLetters(body) > 0 && persianShare >= 0.5, `${Math.round(persianShare * 100)}%`);
   add('quote_language', !quote || persianLetters(quote) >= latinLetters(quote), quote ? `${persianLetters(quote)}/${latinLetters(quote)}` : '');
   add('quote_complete', !quote || /[.!?؟…»"”)]\s*$/u.test(quote), quote ? quote.slice(-14) : '');
-  add('quote_short', profile.tone !== 'casual' || !quote || quote.length <= 110, quote ? String(quote.length) : '');
+  add('quote_short', !shortTone || !quote || quote.length <= 110, quote ? String(quote.length) : '');
 
   const { content: bodyContent, source } = splitSourceLine(body, label);
   const paragraphs = bodyContent.split(/\n{2,}/).map((part) => part.trim()).filter(Boolean);
@@ -437,7 +437,8 @@ export function qaPost(parsed, context = {}) {
   const layout = normalizeLayout(profile.layout);
   add('body_paragraphs', type === 'breaking' || layout === 'card' ? true : paragraphs.length >= minParagraphs, `${paragraphs.length}`);
   // The casual tone is deliberately short: exactly two short paragraphs.
-  const casualShort = profile.tone === 'casual' && layout !== 'card' && type !== 'breaking';
+  const shortTone = profile.tone === 'casual' || profile.tone === 'energetic';
+  const casualShort = shortTone && layout !== 'card' && type !== 'breaking';
   add('body_paragraphs_max', paragraphs.length <= (casualShort ? 2 : maxParagraphs + 1), `${paragraphs.length}`, casualShort);
 
   const bulletLines = bodyContent.split('\n').filter((line) => /^\s*[-–•]\s+\S/.test(line)).length;
