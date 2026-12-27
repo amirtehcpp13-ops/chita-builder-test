@@ -6,8 +6,8 @@ export const DEFAULT_TONE = 'casual';
 // standard layout (card and deep keep their own ranges).
 export const TONE_CONTENT = {
   formal: { emoji: 'none', emoji_max: 0, temperature: 0.4 },
-  casual: { emoji: 'low', emoji_max: 2, temperature: 0.6, title_max_words: 12, post_types: { standard: [180, 270] } },
-  energetic: { emoji: 'medium', emoji_max: 4, temperature: 0.8, title_max_words: 8, post_types: { standard: [140, 220] } },
+  casual: { emoji: 'low', emoji_max: 2, temperature: 0.6, title_max_words: 12, post_types: { standard: [180, 270], breaking: [140, 270] } },
+  energetic: { emoji: 'medium', emoji_max: 4, temperature: 0.8, title_max_words: 8, post_types: { standard: [140, 220], breaking: [120, 220] } },
   analytical: { emoji: 'low', emoji_max: 1, temperature: 0.5 },
 };
 
