@@ -272,7 +272,7 @@ export async function runSlot({
       now,
       article,
     };
-    let post = applyMechanicalFixes(parsed, ctx);
+    let post = applyMechanicalFixes(parsed, { ...ctx, skipTitleTrim: true });
     let qa = qaPost(post, ctx);
 
     if (!qa.pass) {
