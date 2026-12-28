@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T09:53:54.054Z",
+  "updatedAt": "2026-12-28T13:56:11.830Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -301,6 +301,16 @@
       "at": "2026-12-28T09:53:34.068Z",
       "sourceId": "hamshahri",
       "title": "نظر قهرمان آمریکایی MMA درباره آقای شهید ایران"
+    },
+    "url:12d367648b9a967a": {
+      "at": "2026-12-28T13:55:41.010Z",
+      "sourceId": "bbc-world",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh"
+    },
+    "title:8a2e241d78ad9dd5": {
+      "at": "2026-12-28T13:55:41.010Z",
+      "sourceId": "bbc-world",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh"
     }
   },
   "slots": {
@@ -393,6 +403,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-28T09:53:54.054Z"
+    },
+    "2026-12-28T16:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-28T13:56:11.829Z"
     }
   },
   "published": [
@@ -827,6 +842,30 @@
       "method": "sendPhoto",
       "slot": "2026-12-28T12:30",
       "at": "2026-12-28T09:53:54.053Z"
+    },
+    {
+      "title": "شیخ حسینه دوباره برای بازگشت به بنگلادش خیز برمی‌دارد",
+      "category": "world",
+      "post_type": "standard",
+      "importance": 5,
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc-world",
+      "sourceName": "BBC World",
+      "origin": "foreign",
+      "lang": "en",
+      "dedupe_key": "sheikh-hasina-bangladesh-return",
+      "sourceTitle": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "sourcePublished": "Mon, 28 Dec 2026 10:58:53 GMT",
+      "writer": "primary",
+      "qa": {
+        "score": 38,
+        "possible": 39
+      },
+      "messageId": 76,
+      "method": "sendPhoto",
+      "slot": "2026-12-28T16:30",
+      "at": "2026-12-28T13:56:11.829Z"
     }
   ],
   "lastCardDate": "2026-12-28"
