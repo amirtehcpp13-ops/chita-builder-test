@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T13:56:11.830Z",
+  "updatedAt": "2026-12-28T17:38:58.376Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -311,6 +311,16 @@
       "at": "2026-12-28T13:55:41.010Z",
       "sourceId": "bbc-world",
       "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh"
+    },
+    "url:1cb6a13e7dc48060": {
+      "at": "2026-12-28T17:38:43.359Z",
+      "sourceId": "aljazeera",
+      "title": "Major airlines halt flights to Cuba after US air strikes"
+    },
+    "title:2b8082819ff073fe": {
+      "at": "2026-12-28T17:38:43.359Z",
+      "sourceId": "aljazeera",
+      "title": "Major airlines halt flights to Cuba after US air strikes"
     }
   },
   "slots": {
@@ -408,6 +418,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-28T13:56:11.829Z"
+    },
+    "2026-12-28T20:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-28T17:38:58.375Z"
     }
   },
   "published": [
@@ -866,6 +881,30 @@
       "method": "sendPhoto",
       "slot": "2026-12-28T16:30",
       "at": "2026-12-28T13:56:11.829Z"
+    },
+    {
+      "title": "شرکت‌های هواپیمایی پروازهای خود به کوبا را متوقف کردند",
+      "category": "world",
+      "post_type": "standard",
+      "importance": 5,
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b328d38-1798475064.jpg?resize=1920%2C1440",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+      "sourceId": "aljazeera",
+      "sourceName": "Al Jazeera",
+      "origin": "foreign",
+      "lang": "en",
+      "dedupe_key": "airlines-cuba-flight-suspension",
+      "sourceTitle": "Major airlines halt flights to Cuba after US air strikes",
+      "sourcePublished": "Mon, 28 Dec 2026 17:12:17 +0000",
+      "writer": "primary",
+      "qa": {
+        "score": 38,
+        "possible": 39
+      },
+      "messageId": 77,
+      "method": "sendPhoto",
+      "slot": "2026-12-28T20:30",
+      "at": "2026-12-28T17:38:58.375Z"
     }
   ],
   "lastCardDate": "2026-12-28"
