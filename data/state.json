@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T17:23:41.775Z",
+  "updatedAt": "2026-12-28T05:53:58.018Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -271,6 +271,16 @@
       "at": "2026-12-27T17:23:22.595Z",
       "sourceId": "mehrnews",
       "title": "تجلیل از خیرین مدرسه‌ساز آذربایجان‌غربی؛ افتتاح و کلنگ‌زنی مدارس خیرسا"
+    },
+    "url:928ec77690245c2e": {
+      "at": "2026-12-28T05:51:00.387Z",
+      "sourceId": "mehrnews",
+      "title": "بازار رمزارزها در مسیر نوسان؛ ورود بیت‌کوین به کانال ۴۸ هزار دلار"
+    },
+    "title:0d5ffd7a70f07527": {
+      "at": "2026-12-28T05:51:00.387Z",
+      "sourceId": "mehrnews",
+      "title": "بازار رمزارزها در مسیر نوسان؛ ورود بیت‌کوین به کانال ۴۸ هزار دلار"
     }
   },
   "slots": {
@@ -353,6 +363,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-27T17:23:41.775Z"
+    },
+    "2026-12-28T08:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-28T05:53:57.841Z"
     }
   },
   "published": [
@@ -739,7 +754,31 @@
       "method": "sendMessage",
       "slot": "2026-12-27T20:30",
       "at": "2026-12-27T17:23:41.774Z"
+    },
+    {
+      "title": "بیت‌کوین ارزان شد و به کانال ۴۸ هزار دلار برگشت",
+      "category": "economy",
+      "post_type": "standard",
+      "importance": 4,
+      "image_url": "https://media.mehrnews.com/d/2025/11/21/4/5785706.jpg?ts=1763719112876",
+      "source_url": "https://www.mehrnews.com/news/7055839/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B1%D9%85%D8%B2%D8%A7%D8%B1%D8%B2%D9%87%D8%A7-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%D9%86%D9%88%D8%B3%D8%A7%D9%86-%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%DB%8C%D8%AA-%DA%A9%D9%88%DB%8C%D9%86-%D8%A8%D9%87-%DA%A9%D8%A7%D9%86%D8%A7%D9%84-%DB%B4%DB%B8-%D9%87%D8%B2%D8%A7%D8%B1",
+      "sourceId": "mehrnews",
+      "sourceName": "خبرگزاری مهر",
+      "origin": "domestic",
+      "lang": "fa",
+      "dedupe_key": "post-431df4d4e001cf5e",
+      "sourceTitle": "بازار رمزارزها در مسیر نوسان؛ ورود بیت‌کوین به کانال ۴۸ هزار دلار",
+      "sourcePublished": "Mon, 28 Dec 2026 05:49:14 GMT",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "messageId": 74,
+      "method": "sendPhoto",
+      "slot": "2026-12-28T08:30",
+      "at": "2026-12-28T05:53:57.841Z"
     }
   ],
-  "lastCardDate": "2026-12-27"
+  "lastCardDate": "2026-12-28"
 }
