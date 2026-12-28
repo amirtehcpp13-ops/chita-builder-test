@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T05:53:58.018Z",
+  "updatedAt": "2026-12-28T09:53:54.054Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -281,6 +281,26 @@
       "at": "2026-12-28T05:51:00.387Z",
       "sourceId": "mehrnews",
       "title": "بازار رمزارزها در مسیر نوسان؛ ورود بیت‌کوین به کانال ۴۸ هزار دلار"
+    },
+    "url:97469b6161cc3e70": {
+      "at": "2026-12-28T09:53:34.068Z",
+      "sourceId": "irna",
+      "title": "وضعیت اضطراری در شبکه برق پرو در پی افزایش دما ناشی از النینو"
+    },
+    "title:361811336a6fc207": {
+      "at": "2026-12-28T09:53:34.068Z",
+      "sourceId": "irna",
+      "title": "وضعیت اضطراری در شبکه برق پرو در پی افزایش دما ناشی از النینو"
+    },
+    "url:8bd86090c0f17bcc": {
+      "at": "2026-12-28T09:53:34.068Z",
+      "sourceId": "hamshahri",
+      "title": "نظر قهرمان آمریکایی MMA درباره آقای شهید ایران"
+    },
+    "title:9f62135a236a19ba": {
+      "at": "2026-12-28T09:53:34.068Z",
+      "sourceId": "hamshahri",
+      "title": "نظر قهرمان آمریکایی MMA درباره آقای شهید ایران"
     }
   },
   "slots": {
@@ -368,6 +388,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-28T05:53:57.841Z"
+    },
+    "2026-12-28T12:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-28T09:53:54.054Z"
     }
   },
   "published": [
@@ -778,6 +803,30 @@
       "method": "sendPhoto",
       "slot": "2026-12-28T08:30",
       "at": "2026-12-28T05:53:57.841Z"
+    },
+    {
+      "title": "قهرمان آمریکایی هنرهای رزمی از احترامش به رهبر ایران گفت",
+      "category": "iran",
+      "post_type": "standard",
+      "importance": 3,
+      "image_url": "https://media.hamshahrionline.ir/d/2026/12/28/4/5457978.jpg?ts=1798441690000",
+      "source_url": "https://www.hamshahrionline.ir/news/1098434/%D9%86%D8%B8%D8%B1-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-MMA-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A2%D9%82%D8%A7%DB%8C-%D8%B4%D9%87%DB%8C%D8%AF-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+      "sourceId": "hamshahri",
+      "sourceName": "همشهری آنلاین",
+      "origin": "domestic",
+      "lang": "fa",
+      "dedupe_key": "jeff-monson-iran-comments",
+      "sourceTitle": "نظر قهرمان آمریکایی MMA درباره آقای شهید ایران",
+      "sourcePublished": "Mon, 28 Dec 2026 09:52:48 GMT",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "messageId": 75,
+      "method": "sendPhoto",
+      "slot": "2026-12-28T12:30",
+      "at": "2026-12-28T09:53:54.053Z"
     }
   ],
   "lastCardDate": "2026-12-28"
