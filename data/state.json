@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T09:47:41.820Z",
+  "updatedAt": "2026-12-29T13:53:12.546Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -371,6 +371,16 @@
       "at": "2026-12-29T09:47:23.060Z",
       "sourceId": "mehrnews",
       "title": "متقیان: مدارس به محور شناسایی و جذب بازماندگان از سواد تبدیل می‌شوند"
+    },
+    "url:6af5c2a922b4bfa4": {
+      "at": "2026-12-29T13:52:52.327Z",
+      "sourceId": "aljazeera",
+      "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap"
+    },
+    "title:00c71918bc5b9399": {
+      "at": "2026-12-29T13:52:52.327Z",
+      "sourceId": "aljazeera",
+      "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap"
     }
   },
   "slots": {
@@ -483,6 +493,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-29T09:47:41.820Z"
+    },
+    "2026-12-29T16:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-29T13:53:12.545Z"
     }
   },
   "published": [
@@ -1013,6 +1028,30 @@
       "method": "sendPhoto",
       "slot": "2026-12-29T12:30",
       "at": "2026-12-29T09:47:41.820Z"
+    },
+    {
+      "title": "روسیه و اوکراین پیش از آتش‌بس سال نو ۷۰۰ زندانی مبادله",
+      "category": "world",
+      "post_type": "standard",
+      "importance": 5,
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b328a97-1798474391.jpg?resize=1920%2C1440",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
+      "sourceId": "aljazeera",
+      "sourceName": "Al Jazeera",
+      "origin": "foreign",
+      "lang": "en",
+      "dedupe_key": "russia-ukraine-prisoner-swap-zaporizhzhia",
+      "sourceTitle": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+      "sourcePublished": "Tue, 29 Dec 2026 13:11:16 +0000",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "messageId": 83,
+      "method": "sendPhoto",
+      "slot": "2026-12-29T16:30",
+      "at": "2026-12-29T13:53:12.545Z"
     }
   ],
   "lastCardDate": "2026-12-29"
