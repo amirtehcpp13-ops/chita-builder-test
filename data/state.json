@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:53:12.546Z",
+  "updatedAt": "2026-12-29T17:37:30.439Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -381,6 +381,26 @@
       "at": "2026-12-29T13:52:52.327Z",
       "sourceId": "aljazeera",
       "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap"
+    },
+    "url:16c9442b1c091f5b": {
+      "at": "2026-12-29T17:37:09.939Z",
+      "sourceId": "isna",
+      "title": "شهردار: ۸۰۰ واحد مسکونی در بافت فرسوده شیراز تولید شد"
+    },
+    "title:e7adb0ac8bbf623b": {
+      "at": "2026-12-29T17:37:09.939Z",
+      "sourceId": "isna",
+      "title": "شهردار: ۸۰۰ واحد مسکونی در بافت فرسوده شیراز تولید شد"
+    },
+    "url:5212dc3d684b855d": {
+      "at": "2026-12-29T17:37:09.939Z",
+      "sourceId": "hamshahri",
+      "title": "هر ۱۵ گرم پروتئین با چه مقدار غذا تأمین می‌شود؟ | این غذاها پروتئین بیشتری دارند"
+    },
+    "title:f3a2da6000d2811c": {
+      "at": "2026-12-29T17:37:09.939Z",
+      "sourceId": "hamshahri",
+      "title": "هر ۱۵ گرم پروتئین با چه مقدار غذا تأمین می‌شود؟ | این غذاها پروتئین بیشتری دارند"
     }
   },
   "slots": {
@@ -498,6 +518,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-29T13:53:12.545Z"
+    },
+    "2026-12-29T20:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-29T17:37:30.438Z"
     }
   },
   "published": [
@@ -1052,6 +1077,30 @@
       "method": "sendPhoto",
       "slot": "2026-12-29T16:30",
       "at": "2026-12-29T13:53:12.545Z"
+    },
+    {
+      "title": "مقدار دقیق مواد غذایی برای دریافت ۱۵ گرم پروتئین مشخص شد",
+      "category": "economy",
+      "post_type": "standard",
+      "importance": 3,
+      "image_url": "https://media.hamshahrionline.ir/d/2025/08/30/4/5236843.jpg?ts=1756565767000",
+      "source_url": "https://www.hamshahrionline.ir/news/1098936/%D9%87%D8%B1-%DB%B1%DB%B5-%DA%AF%D8%B1%D9%85-%D9%BE%D8%B1%D9%88%D8%AA%D8%A6%DB%8C%D9%86-%D8%A8%D8%A7-%DA%86%D9%87-%D9%85%D9%82%D8%AF%D8%A7%D8%B1-%D8%BA%D8%B0%D8%A7-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF-%D8%A7%DB%8C%D9%86-%D8%BA%D8%B0%D8%A7%D9%87%D8%A7-%D9%BE%D8%B1%D9%88%D8%AA%D8%A6%DB%8C%D9%86",
+      "sourceId": "hamshahri",
+      "sourceName": "همشهری آنلاین",
+      "origin": "domestic",
+      "lang": "fa",
+      "dedupe_key": "hamshahrionline-protein-nutrition",
+      "sourceTitle": "هر ۱۵ گرم پروتئین با چه مقدار غذا تأمین می‌شود؟ | این غذاها پروتئین بیشتری دارند",
+      "sourcePublished": "Tue, 29 Dec 2026 17:34:00 GMT",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "messageId": 84,
+      "method": "sendPhoto",
+      "slot": "2026-12-29T20:30",
+      "at": "2026-12-29T17:37:30.438Z"
     }
   ],
   "lastCardDate": "2026-12-29"
