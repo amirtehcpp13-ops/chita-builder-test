@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T06:16:57.890Z",
+  "updatedAt": "2026-12-29T09:47:41.820Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -361,6 +361,16 @@
       "at": "2026-12-29T06:16:36.596Z",
       "sourceId": "khabaronline",
       "title": "واژگونی یک دستگاه مینی‌بوس در محور طبس - اردکان با 10 مصدوم"
+    },
+    "url:8989618f49744986": {
+      "at": "2026-12-29T09:47:23.060Z",
+      "sourceId": "mehrnews",
+      "title": "متقیان: مدارس به محور شناسایی و جذب بازماندگان از سواد تبدیل می‌شوند"
+    },
+    "title:db6d5d2b947a83af": {
+      "at": "2026-12-29T09:47:23.060Z",
+      "sourceId": "mehrnews",
+      "title": "متقیان: مدارس به محور شناسایی و جذب بازماندگان از سواد تبدیل می‌شوند"
     }
   },
   "slots": {
@@ -468,6 +478,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-29T06:16:57.643Z"
+    },
+    "2026-12-29T12:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-29T09:47:41.820Z"
     }
   },
   "published": [
@@ -974,6 +989,30 @@
       "method": "sendPhoto",
       "slot": "2026-12-29T08:30",
       "at": "2026-12-29T06:16:57.643Z"
+    },
+    {
+      "title": "مدارس خراسان شمالی مسئول شناسایی و جذب افراد بی‌سواد می‌شوند",
+      "category": "iran",
+      "post_type": "standard",
+      "importance": 3,
+      "image_url": "https://media.mehrnews.com/d/2026/01/17/4/5870251.jpg?ts=1768640976910",
+      "source_url": "https://www.mehrnews.com/news/7057404/%D9%85%D8%AA%D9%82%DB%8C%D8%A7%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D9%87-%D9%85%D8%AD%D9%88%D8%B1-%D8%B4%D9%86%D8%A7%D8%B3%D8%A7%DB%8C%DB%8C-%D9%88-%D8%AC%D8%B0%D8%A8-%D8%A8%D8%A7%D8%B2%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D8%A7%D8%B2-%D8%B3%D9%88%D8%A7%D8%AF-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84",
+      "sourceId": "mehrnews",
+      "sourceName": "خبرگزاری مهر",
+      "origin": "domestic",
+      "lang": "fa",
+      "dedupe_key": "khorasan-shomali-savad-amoozi",
+      "sourceTitle": "متقیان: مدارس به محور شناسایی و جذب بازماندگان از سواد تبدیل می‌شوند",
+      "sourcePublished": "Tue, 29 Dec 2026 09:45:43 GMT",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "messageId": 79,
+      "method": "sendPhoto",
+      "slot": "2026-12-29T12:30",
+      "at": "2026-12-29T09:47:41.820Z"
     }
   ],
   "lastCardDate": "2026-12-29"
