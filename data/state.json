@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T13:51:12.284Z",
+  "updatedAt": "2026-12-30T17:35:22.519Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -441,6 +441,16 @@
       "at": "2026-12-30T13:50:52.140Z",
       "sourceId": "khabaronline",
       "title": "شکایت نکردن تاجرنیا از اندونگ برخلاف مصوبه هیئت مدیره استقلال"
+    },
+    "url:51b8893285c22412": {
+      "at": "2026-12-30T17:34:59.344Z",
+      "sourceId": "bbc-world",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement"
+    },
+    "title:9debf2c5e116f562": {
+      "at": "2026-12-30T17:34:59.344Z",
+      "sourceId": "bbc-world",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement"
     }
   },
   "slots": {
@@ -578,6 +588,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-30T13:51:12.283Z"
+    },
+    "2026-12-30T20:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-30T17:35:22.519Z"
     }
   },
   "published": [
@@ -1228,6 +1243,30 @@
       "method": "sendPhoto",
       "slot": "2026-12-30T16:30",
       "at": "2026-12-30T13:51:12.283Z"
+    },
+    {
+      "title": "اسنپ‌چت برای حل اتهامات مربوط به سلامت نوجوانان ۵۰۰ میلیون دلار",
+      "category": "tech",
+      "post_type": "standard",
+      "importance": 4,
+      "image_url": "",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc-world",
+      "sourceName": "BBC World",
+      "origin": "foreign",
+      "lang": "en",
+      "dedupe_key": "snap-snapchat-settlement",
+      "sourceTitle": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "sourcePublished": "Wed, 30 Dec 2026 17:04:41 GMT",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "messageId": 88,
+      "method": "sendMessage",
+      "slot": "2026-12-30T20:30",
+      "at": "2026-12-30T17:35:22.519Z"
     }
   ],
   "lastCardDate": "2026-12-30"
