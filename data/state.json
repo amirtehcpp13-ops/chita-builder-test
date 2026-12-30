@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T05:44:02.011Z",
+  "updatedAt": "2026-12-30T09:45:58.211Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -411,6 +411,16 @@
       "at": "2026-12-30T05:43:46.765Z",
       "sourceId": "aljazeera",
       "title": "US strikes Cuba live: Trump says Rubio in talks with Cuban leaders"
+    },
+    "url:5d2c5009e5c77f57": {
+      "at": "2026-12-30T09:45:08.893Z",
+      "sourceId": "mehrnews",
+      "title": "رستگار: رمز ماندگاری انقلاب اسلامی، بصیرت و مقاومت مردم است"
+    },
+    "title:52722a0522cec0b6": {
+      "at": "2026-12-30T09:45:08.893Z",
+      "sourceId": "mehrnews",
+      "title": "رستگار: رمز ماندگاری انقلاب اسلامی، بصیرت و مقاومت مردم است"
     }
   },
   "slots": {
@@ -538,6 +548,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-30T05:44:01.840Z"
+    },
+    "2026-12-30T12:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-30T09:45:58.211Z"
     }
   },
   "published": [
@@ -1140,6 +1155,30 @@
       "method": "sendMessage",
       "slot": "2026-12-30T08:30",
       "at": "2026-12-30T05:44:01.840Z"
+    },
+    {
+      "title": "رستگار می‌گوید بصیرت و مقاومت مردم رمز ماندگاری انقلاب است",
+      "category": "iran",
+      "post_type": "standard",
+      "importance": 3,
+      "image_url": "https://media.mehrnews.com/d/2026/12/30/4/6321200.jpg?ts=1798623713211",
+      "source_url": "https://www.mehrnews.com/news/7058663/%D8%B1%D8%B3%D8%AA%DA%AF%D8%A7%D8%B1-%D8%B1%D9%85%D8%B2-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1%DB%8C-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D8%A8%D8%B5%DB%8C%D8%B1%D8%AA-%D9%88-%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%AA-%D9%85%D8%B1%D8%AF%D9%85-%D8%A7%D8%B3%D8%AA",
+      "sourceId": "mehrnews",
+      "sourceName": "خبرگزاری مهر",
+      "origin": "domestic",
+      "lang": "fa",
+      "dedupe_key": "post-f11828b56f87061b",
+      "sourceTitle": "رستگار: رمز ماندگاری انقلاب اسلامی، بصیرت و مقاومت مردم است",
+      "sourcePublished": "Wed, 30 Dec 2026 09:43:43 GMT",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "messageId": 86,
+      "method": "sendPhoto",
+      "slot": "2026-12-30T12:30",
+      "at": "2026-12-30T09:45:58.211Z"
     }
   ],
   "lastCardDate": "2026-12-30"
