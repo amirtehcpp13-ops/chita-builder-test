@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T17:37:30.439Z",
+  "updatedAt": "2026-12-30T05:44:02.011Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -401,6 +401,16 @@
       "at": "2026-12-29T17:37:09.939Z",
       "sourceId": "hamshahri",
       "title": "هر ۱۵ گرم پروتئین با چه مقدار غذا تأمین می‌شود؟ | این غذاها پروتئین بیشتری دارند"
+    },
+    "url:50209c78652898e9": {
+      "at": "2026-12-30T05:43:46.765Z",
+      "sourceId": "aljazeera",
+      "title": "US strikes Cuba live: Trump says Rubio in talks with Cuban leaders"
+    },
+    "title:2c838dde3ecc2e5a": {
+      "at": "2026-12-30T05:43:46.765Z",
+      "sourceId": "aljazeera",
+      "title": "US strikes Cuba live: Trump says Rubio in talks with Cuban leaders"
     }
   },
   "slots": {
@@ -523,6 +533,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-29T17:37:30.438Z"
+    },
+    "2026-12-30T08:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-30T05:44:01.840Z"
     }
   },
   "published": [
@@ -1101,7 +1116,31 @@
       "method": "sendPhoto",
       "slot": "2026-12-29T20:30",
       "at": "2026-12-29T17:37:30.438Z"
+    },
+    {
+      "title": "کوبا ادعای ترامپ درباره مذاکره و سلاح تهاجمی را رد کرد",
+      "category": "world",
+      "post_type": "standard",
+      "importance": 4,
+      "image_url": "",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+      "sourceId": "aljazeera",
+      "sourceName": "Al Jazeera",
+      "origin": "foreign",
+      "lang": "en",
+      "dedupe_key": "cuba-usa-talks",
+      "sourceTitle": "US strikes Cuba live: Trump says Rubio in talks with Cuban leaders",
+      "sourcePublished": "Wed, 30 Dec 2026 05:30:00 +0000",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "messageId": 85,
+      "method": "sendMessage",
+      "slot": "2026-12-30T08:30",
+      "at": "2026-12-30T05:44:01.840Z"
     }
   ],
-  "lastCardDate": "2026-12-29"
+  "lastCardDate": "2026-12-30"
 }
