@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T09:45:58.211Z",
+  "updatedAt": "2026-12-30T13:51:12.284Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -421,6 +421,26 @@
       "at": "2026-12-30T09:45:08.893Z",
       "sourceId": "mehrnews",
       "title": "رستگار: رمز ماندگاری انقلاب اسلامی، بصیرت و مقاومت مردم است"
+    },
+    "url:3b711ecd3e24e410": {
+      "at": "2026-12-30T13:50:52.140Z",
+      "sourceId": "irna",
+      "title": "عضو هیات مدیره ناوبری هوایی: تمام فرودگاه‌های آسیب دیده از جنگ به چرخه عملیاتی بازگشتند"
+    },
+    "title:b02c98634d663a1d": {
+      "at": "2026-12-30T13:50:52.140Z",
+      "sourceId": "irna",
+      "title": "عضو هیات مدیره ناوبری هوایی: تمام فرودگاه‌های آسیب دیده از جنگ به چرخه عملیاتی بازگشتند"
+    },
+    "url:965b0f409d716dad": {
+      "at": "2026-12-30T13:50:52.140Z",
+      "sourceId": "khabaronline",
+      "title": "شکایت نکردن تاجرنیا از اندونگ برخلاف مصوبه هیئت مدیره استقلال"
+    },
+    "title:13ea342ae8aeb391": {
+      "at": "2026-12-30T13:50:52.140Z",
+      "sourceId": "khabaronline",
+      "title": "شکایت نکردن تاجرنیا از اندونگ برخلاف مصوبه هیئت مدیره استقلال"
     }
   },
   "slots": {
@@ -553,6 +573,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2026-12-30T09:45:58.211Z"
+    },
+    "2026-12-30T16:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2026-12-30T13:51:12.283Z"
     }
   },
   "published": [
@@ -1179,6 +1204,30 @@
       "method": "sendPhoto",
       "slot": "2026-12-30T12:30",
       "at": "2026-12-30T09:45:58.211Z"
+    },
+    {
+      "title": "تاجرنیا مصوبه هیئت مدیره برای شکایت از اندونگ را نادیده گرفت",
+      "category": "iran",
+      "post_type": "standard",
+      "importance": 4,
+      "image_url": "https://cdn.khabaronline.ir/thumbnail/zEUJpyM80LTJ/fpyVbgcQemHxlo0yKG3WJ9RZei6BkHHjjEUO0B3VO-BtvqxgSOUk0sCEZaxQNm91EfmUUEnYYFK6p-7flBNm0zOlg-FbmWuNSs57oupbgqDobi1TF9HuOYZhr7UVMZ5D/%D8%AF%DB%8C%D8%AF%DB%8C%D9%87+%D8%A7%D9%86%D8%AF%D9%88%D9%86%DA%AF.jpg",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320841",
+      "sourceId": "khabaronline",
+      "sourceName": "خبرآنلاین",
+      "origin": "domestic",
+      "lang": "fa",
+      "dedupe_key": "post-2e8815574979fa7e",
+      "sourceTitle": "شکایت نکردن تاجرنیا از اندونگ برخلاف مصوبه هیئت مدیره استقلال",
+      "sourcePublished": "Wed, 30 Dec 2026 13:49:47 +0000",
+      "writer": "primary",
+      "qa": {
+        "score": 38,
+        "possible": 39
+      },
+      "messageId": 87,
+      "method": "sendPhoto",
+      "slot": "2026-12-30T16:30",
+      "at": "2026-12-30T13:51:12.283Z"
     }
   ],
   "lastCardDate": "2026-12-30"
