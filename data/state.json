@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T01:58:01.893Z",
+  "updatedAt": "2026-12-31T02:48:14.261Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -1371,6 +1371,12 @@
       "posts": 1,
       "reason": "urgent",
       "at": "2026-12-31T01:58:01.893Z"
+    },
+    "2026-12-31T06:10": {
+      "status": "skipped",
+      "reason": "urgent_waiting",
+      "posts": 0,
+      "at": "2026-12-31T02:48:14.260Z"
     }
   },
   "published": [
@@ -2097,7 +2103,1052 @@
       "at": "2026-12-31T01:58:01.893Z"
     }
   ],
-  "urgentPending": [],
+  "urgentPending": [
+    {
+      "id": "urgent-6ed8d54490e70d01",
+      "tokens": [
+        "حمایت",
+        "تراکتور",
+        "نکونام",
+        "انتشار",
+        "آمار",
+        "تنها",
+        "خورده",
+        "ثبت",
+        "کلین",
+        "شیت",
+        "مسابقه",
+        "عملکردی",
+        "فوق",
+        "العاده",
+        "نیم",
+        "فصل",
+        "نخست"
+      ],
+      "firstSeenAt": "2026-12-31T02:47:58.994Z",
+      "lastSeenAt": "2026-12-31T02:47:58.994Z",
+      "candidates": [
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "حمایت تراکتور از نکونام با انتشار یک آمار",
+          "link": "https://www.khabaronline.ir/tiny/news-2320937",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2320937",
+          "published": "Thu, 31 Dec 2026 02:40:56 +0000",
+          "summary": "تنها ۴ گل خورده و‌ثبت ۱۳ کلین شیت در ۱۶ مسابقه، عملکردی فوق العاده از تراکتور در نیم‌فصل‌نخست بود.",
+          "keys": [
+            "url:e69fda00ddbab896",
+            "title:782e0cc578f71248"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-46ae8b24dba4ce68",
+      "tokens": [
+        "ترامپ",
+        "دنبال",
+        "هدف",
+        "قرار",
+        "دادن",
+        "کوه",
+        "کلنگ",
+        "نقل",
+        "مقامات",
+        "آمریکایی",
+        "داد",
+        "صورت",
+        "جدی",
+        "حمله",
+        "اهداف",
+        "ایران",
+        "بررسی",
+        "کند",
+        "تهدید",
+        "پهپادی",
+        "رئیس",
+        "جمهور",
+        "حضور",
+        "نداشت",
+        "راب",
+        "منندز",
+        "نماینده",
+        "کنگره",
+        "آمریکا",
+        "موضوع",
+        "فکر",
+        "کنید",
+        "فلوریدا",
+        "همان",
+        "ایالتی",
+        "بنا",
+        "ادعاها",
+        "بیش",
+        "جای",
+        "دیگری",
+        "معرض",
+        "خطر",
+        "پهپادهای",
+        "ادعایی",
+        "کوبا",
+        "داشت",
+        "آیزنکوت",
+        "شکست",
+        "تحقق",
+        "جنگ",
+        "غزه",
+        "اذعان",
+        "تدوین",
+        "دکترین",
+        "امنیتی",
+        "رژیم",
+        "اسرائیل",
+        "تهران",
+        "ایرنا",
+        "نخست",
+        "وزیر",
+        "صهیونیستی",
+        "محقق",
+        "نشدن",
+        "تعیین",
+        "اعلام",
+        "هنوز",
+        "پایان",
+        "نیافته",
+        "ارائه",
+        "سندی",
+        "ترسیم",
+        "امنیت",
+        "۱۴۰",
+        "آینده",
+        "چراغ",
+        "سبز",
+        "داده",
+        "افزایش",
+        "تحرکات",
+        "نظامی",
+        "چین",
+        "اطراف",
+        "تایوان",
+        "تجاوز",
+        "اخیر",
+        "تروریست",
+        "بسیاری",
+        "پرسش",
+        "مطرح",
+        "کرده",
+        "اند",
+        "ناخواسته",
+        "حال",
+        "ایجاد",
+        "الگویی",
+        "بتواند",
+        "توجیه",
+        "اقدام",
+        "استفاده",
+        "نگرانی",
+        "سناتور",
+        "جمهوری",
+        "خواه",
+        "تام",
+        "تیلیس",
+        "گوترش",
+        "خواستار",
+        "توقف",
+        "درگیری",
+        "عقب",
+        "نشینی",
+        "مناطق",
+        "شمال",
+        "آبی",
+        "سازمان",
+        "ملل",
+        "متحد",
+        "آنتونیو",
+        "دبیرکل",
+        "طرف",
+        "خواسته",
+        "اقدامات",
+        "خصمانه",
+        "متوقف",
+        "کنند",
+        "تمامی",
+        "واقع",
+        "گوتیرش",
+        "نزدیک",
+        "دهه",
+        "دبیرکلی",
+        "ترک",
+        "دوره",
+        "مسئولیت",
+        "عنوان",
+        "رهبری",
+        "خدمت",
+        "مراسمی",
+        "رسمی",
+        "مقر",
+        "نیویورک",
+        "مأموریت",
+        "یونیفل",
+        "لبنان",
+        "یابد",
+        "نیروهای",
+        "حافظ",
+        "صلح",
+        "رسد",
+        "اولین",
+        "پیام",
+        "شورش",
+        "خیابان",
+        "بیایید",
+        "روایت",
+        "کودتا",
+        "اعتراف",
+        "نشان",
+        "دهد",
+        "وقایع",
+        "۱۴۰۴",
+        "پروژه",
+        "موساد",
+        "بوده",
+        "شاید",
+        "ولید",
+        "گادبان",
+        "مشاور",
+        "سیاسی",
+        "نمایندگی",
+        "دفتر",
+        "نفر",
+        "توئیت",
+        "فارسی",
+        "ضمن",
+        "دعوت",
+        "عوامل",
+        "نوشت",
+        "کمک",
+        "خواهد",
+        "پشت",
+        "پرده",
+        "بعدی",
+        "باشد",
+        "واشنگتن",
+        "پیشرفت",
+        "روند",
+        "خروج",
+        "سامانه",
+        "های",
+        "۴۰۰",
+        "ترکیه",
+        "پنتاگون",
+        "انتظار",
+        "دریافت",
+        "جزئیات",
+        "مشاهده",
+        "پدافند",
+        "هوایی",
+        "ساخت",
+        "روسیه",
+        "خاک",
+        "کنار",
+        "گذاشتن",
+        "توسط",
+        "استقبال",
+        "وزارت",
+        "خارجه",
+        "تصمیم",
+        "دفاع",
+        "موشکی",
+        "تواند",
+        "مسیر",
+        "ازسرگیری",
+        "همکاری",
+        "جنگنده",
+        "هموار",
+        "بامداد",
+        "صادر",
+        "بیانیه",
+        "کتائب",
+        "سیدالشهداء",
+        "عراق",
+        "تاکید",
+        "تبعیت",
+        "کامل",
+        "حشدالشعبی",
+        "گروه",
+        "مجدد",
+        "پایبندی",
+        "مفاد",
+        "تعهدات",
+        "مندرج",
+        "سند",
+        "حاکمیت",
+        "یگان",
+        "مقاومت",
+        "نظر",
+        "فرماندهی",
+        "سلسله",
+        "مراتب",
+        "طور",
+        "تابع",
+        "حشد",
+        "الشعبی",
+        "روزی",
+        "موشک",
+        "فرود",
+        "آمدند",
+        "تایمز",
+        "جنایت",
+        "مدرسه",
+        "میناب",
+        "شجره",
+        "طیبه",
+        "کودکانی",
+        "خون",
+        "کشید",
+        "خنده",
+        "شادی",
+        "صبح",
+        "خانه",
+        "قصد",
+        "نوشتند",
+        "گزارشی",
+        "بازماندگان",
+        "پدران",
+        "مادران",
+        "داغدار",
+        "کودکان",
+        "تلاش",
+        "صبر",
+        "فقدان",
+        "نوشته",
+        "استونی",
+        "وجود",
+        "گونه",
+        "برنامه",
+        "ناتو",
+        "کشورهای",
+        "عضو",
+        "پیمان",
+        "آتلانتیک",
+        "شمالی",
+        "هیچ",
+        "بخش",
+        "هایی",
+        "تصرف",
+        "ندارند",
+        "راهی",
+        "ندارد",
+        "سلاح",
+        "هسته",
+        "بگذاریم",
+        "شرط",
+        "کیم",
+        "جونگ",
+        "اون",
+        "خلع",
+        "مواضعی",
+        "صریح",
+        "زمانی",
+        "ساختار",
+        "دگرگون",
+        "نشود",
+        "پیونگ",
+        "یانگ",
+        "اتمی",
+        "نخواهد",
+        "گذاشت"
+      ],
+      "firstSeenAt": "2026-12-31T02:47:58.994Z",
+      "lastSeenAt": "2026-12-31T02:47:58.994Z",
+      "candidates": [
+        {
+          "sourceId": "hamshahri",
+          "sourceName": "همشهری آنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "ترامپ به دنبال هدف قرار دادن کوه کلنگ",
+          "link": "https://www.hamshahrionline.ir/news/1099443/%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D9%87%D8%AF%D9%81-%D9%82%D8%B1%D8%A7%D8%B1-%D8%AF%D8%A7%D8%AF%D9%86-%DA%A9%D9%88%D9%87-%DA%A9%D9%84%D9%86%DA%AF",
+          "canonical": "https://www.hamshahrionline.ir/news/1099443/%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D9%87%D8%AF%D9%81-%D9%82%D8%B1%D8%A7%D8%B1-%D8%AF%D8%A7%D8%AF%D9%86-%DA%A9%D9%88%D9%87-%DA%A9%D9%84%D9%86%DA%AF",
+          "published": "Thu, 31 Dec 2026 02:43:33 GMT",
+          "summary": "سی‌ان‌ان به نقل از مقامات آمریکایی گزارش داد: ترامپ به صورت جدی حمله به اهداف جدید در ایران را بررسی می‌کند.",
+          "keys": [
+            "url:644408b3f9062444",
+            "title:cfba87b07de95c26"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "hamshahri",
+          "sourceName": "همشهری آنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "اگر تهدید حمله پهپادی جدی بود، رئیس جمهور در این منطقه حضور نداشت",
+          "link": "https://www.hamshahrionline.ir/news/1099442/%D8%A7%DA%AF%D8%B1-%D8%AA%D9%87%D8%AF%DB%8C%D8%AF-%D8%AD%D9%85%D9%84%D9%87-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF%DB%8C-%D8%AC%D8%AF%DB%8C-%D8%A8%D9%88%D8%AF-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D8%AF%D8%B1-%D8%A7%DB%8C%D9%86-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D8%AD%D8%B6%D9%88%D8%B1-%D9%86%D8%AF%D8%A7%D8%B4%D8%AA",
+          "canonical": "https://www.hamshahrionline.ir/news/1099442/%D8%A7%DA%AF%D8%B1-%D8%AA%D9%87%D8%AF%DB%8C%D8%AF-%D8%AD%D9%85%D9%84%D9%87-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF%DB%8C-%D8%AC%D8%AF%DB%8C-%D8%A8%D9%88%D8%AF-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D8%AF%D8%B1-%D8%A7%DB%8C%D9%86-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D8%AD%D8%B6%D9%88%D8%B1-%D9%86%D8%AF%D8%A7%D8%B4%D8%AA",
+          "published": "Thu, 31 Dec 2026 02:38:15 GMT",
+          "summary": "راب منندز، نماینده کنگره آمریکا گفت: اگر به موضوع فکر کنید، رئیس‌جمهور ترامپ در فلوریدا بود؛ همان ایالتی که بنا بر ادعاها، بیش از هر جای دیگری در معرض خطر پهپادهای ادعایی کوبا قرار داشت.",
+          "keys": [
+            "url:72f00b42945cb5e7",
+            "title:ede81f9461fffd78"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "آیزنکوت به شکست در تحقق اهداف جنگ غزه اذعان کرد/تدوین دکترین امنیتی جدید رژیم اسرائیل",
+          "link": "https://www.irna.ir/news/86364129/%D8%A2%DB%8C%D8%B2%D9%86%DA%A9%D9%88%D8%AA-%D8%A8%D9%87-%D8%B4%DA%A9%D8%B3%D8%AA-%D8%AF%D8%B1-%D8%AA%D8%AD%D9%82%D9%82-%D8%A7%D9%87%D8%AF%D8%A7%D9%81-%D8%AC%D9%86%DA%AF-%D8%BA%D8%B2%D9%87-%D8%A7%D8%B0%D8%B9%D8%A7%D9%86-%DA%A9%D8%B1%D8%AF-%D8%AA%D8%AF%D9%88%DB%8C%D9%86-%D8%AF%DA%A9%D8%AA%D8%B1%DB%8C%D9%86",
+          "canonical": "https://www.irna.ir/news/86364129/%D8%A2%DB%8C%D8%B2%D9%86%DA%A9%D9%88%D8%AA-%D8%A8%D9%87-%D8%B4%DA%A9%D8%B3%D8%AA-%D8%AF%D8%B1-%D8%AA%D8%AD%D9%82%D9%82-%D8%A7%D9%87%D8%AF%D8%A7%D9%81-%D8%AC%D9%86%DA%AF-%D8%BA%D8%B2%D9%87-%D8%A7%D8%B0%D8%B9%D8%A7%D9%86-%DA%A9%D8%B1%D8%AF-%D8%AA%D8%AF%D9%88%DB%8C%D9%86-%D8%AF%DA%A9%D8%AA%D8%B1%DB%8C%D9%86",
+          "published": "Thu, 31 Dec 2026 02:20:40 GMT",
+          "summary": "تهران - ایرنا - نخست‌وزیر رژیم صهیونیستی با اذعان به محقق نشدن اهداف تعیین‌ شده در جنگ غزه اعلام کرد که این جنگ هنوز پایان نیافته است و از تدوین و ارائه سندی برای ترسیم دکترین جدید امنیت رژیم اسرائیل در ۱۴۰ روز آینده خبر داد.",
+          "keys": [
+            "url:6b6f5f748bcdfbc4",
+            "title:203b0099bfbd0ae6"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "hamshahri",
+          "sourceName": "همشهری آنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "چراغ سبز حمله داده شد؛ افزایش تحرکات نظامی چین در اطراف تایوان",
+          "link": "https://www.hamshahrionline.ir/news/1099438/%DA%86%D8%B1%D8%A7%D8%BA-%D8%B3%D8%A8%D8%B2-%D8%AD%D9%85%D9%84%D9%87-%D8%AF%D8%A7%D8%AF%D9%87-%D8%B4%D8%AF-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%AA%D8%AD%D8%B1%DA%A9%D8%A7%D8%AA-%D9%86%D8%B8%D8%A7%D9%85%DB%8C-%DA%86%DB%8C%D9%86-%D8%AF%D8%B1-%D8%A7%D8%B7%D8%B1%D8%A7%D9%81-%D8%AA%D8%A7%DB%8C%D9%88%D8%A7%D9%86",
+          "canonical": "https://www.hamshahrionline.ir/news/1099438/%DA%86%D8%B1%D8%A7%D8%BA-%D8%B3%D8%A8%D8%B2-%D8%AD%D9%85%D9%84%D9%87-%D8%AF%D8%A7%D8%AF%D9%87-%D8%B4%D8%AF-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%AA%D8%AD%D8%B1%DA%A9%D8%A7%D8%AA-%D9%86%D8%B8%D8%A7%D9%85%DB%8C-%DA%86%DB%8C%D9%86-%D8%AF%D8%B1-%D8%A7%D8%B7%D8%B1%D8%A7%D9%81-%D8%AA%D8%A7%DB%8C%D9%88%D8%A7%D9%86",
+          "published": "Thu, 31 Dec 2026 02:14:37 GMT",
+          "summary": "پس از تجاوز اخیر دولت تروریست ترامپ به کوبا بسیاری این پرسش را مطرح کرده‌اند: ترامپ با این تجاوز به صورت ناخواسته در حال ایجاد الگویی است که چین بتواند در آینده برای توجیه اقدام نظامی علیه تایوان از آن استفاده کند؟ این نگرانی را سناتور جمهوری‌خواه «تام تیلیس» هم مطرح کرده است.",
+          "keys": [
+            "url:1330d3f04e62e3c2",
+            "title:df2518c3d5fb1d8c"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "mehrnews",
+          "sourceName": "خبرگزاری مهر",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "گوترش خواستار توقف درگیری‌ و عقب‌نشینی اسرائیل از مناطق شمال خط آبی شد",
+          "link": "https://www.mehrnews.com/news/7059396/%DA%AF%D9%88%D8%AA%D8%B1%D8%B4-%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1-%D8%AA%D9%88%D9%82%D9%81-%D8%AF%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C-%D9%88-%D8%B9%D9%82%D8%A8-%D9%86%D8%B4%DB%8C%D9%86%DB%8C-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%A7%D8%B2-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%B4%D9%85%D8%A7%D9%84",
+          "canonical": "https://www.mehrnews.com/news/7059396/%DA%AF%D9%88%D8%AA%D8%B1%D8%B4-%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1-%D8%AA%D9%88%D9%82%D9%81-%D8%AF%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C-%D9%88-%D8%B9%D9%82%D8%A8-%D9%86%D8%B4%DB%8C%D9%86%DB%8C-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%A7%D8%B2-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%B4%D9%85%D8%A7%D9%84",
+          "published": "Thu, 31 Dec 2026 02:33:43 GMT",
+          "summary": "سازمان ملل متحد اعلام کرد آنتونیو گوترش، دبیرکل این سازمان از طرف‌ها خواسته است اقدامات خصمانه را متوقف کنند و اسرائیل از تمامی مناطق واقع در شمال خط آبی عقب‌نشینی کند.",
+          "keys": [
+            "url:799c0d493fe71497",
+            "title:6d2a9e97689c742c"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "isna",
+          "sourceName": "ایسنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "گوتیرش پس از نزدیک به یک دهه دبیرکلی، سازمان ملل را ترک کرد",
+          "link": "https://www.isna.ir/news/1405101005930/%DA%AF%D9%88%D8%AA%DB%8C%D8%B1%D8%B4-%D9%BE%D8%B3-%D8%A7%D8%B2-%D9%86%D8%B2%D8%AF%DB%8C%DA%A9-%D8%A8%D9%87-%DB%8C%DA%A9-%D8%AF%D9%87%D9%87-%D8%AF%D8%A8%DB%8C%D8%B1%DA%A9%D9%84%DB%8C-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D9%85%D9%84%D9%84-%D8%B1%D8%A7-%D8%AA%D8%B1%DA%A9-%DA%A9%D8%B1%D8%AF",
+          "canonical": "https://www.isna.ir/news/1405101005930/%DA%AF%D9%88%D8%AA%DB%8C%D8%B1%D8%B4-%D9%BE%D8%B3-%D8%A7%D8%B2-%D9%86%D8%B2%D8%AF%DB%8C%DA%A9-%D8%A8%D9%87-%DB%8C%DA%A9-%D8%AF%D9%87%D9%87-%D8%AF%D8%A8%DB%8C%D8%B1%DA%A9%D9%84%DB%8C-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D9%85%D9%84%D9%84-%D8%B1%D8%A7-%D8%AA%D8%B1%DA%A9-%DA%A9%D8%B1%D8%AF",
+          "published": "Thu, 31 Dec 2026 02:35:50 GMT",
+          "summary": "آنتونیو گوتیرش با پایان دوره مسئولیت خود به‌عنوان دبیرکل سازمان ملل متحد، پس از نزدیک به ۱۰ سال رهبری این سازمان و بیش از ۲۰ سال خدمت در آن، طی مراسمی رسمی مقر سازمان ملل در نیویورک را ترک کرد.",
+          "keys": [
+            "url:dfb9c97bc75ac731",
+            "title:4c7a610d0009c408"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "mehrnews",
+          "sourceName": "خبرگزاری مهر",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "مأموریت یونیفل در لبنان امروز پایان می‌یابد",
+          "link": "https://www.mehrnews.com/news/7059395/%D9%85%D8%A3%D9%85%D9%88%D8%B1%DB%8C%D8%AA-%DB%8C%D9%88%D9%86%DB%8C%D9%81%D9%84-%D8%AF%D8%B1-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%85%DB%8C-%DB%8C%D8%A7%D8%A8%D8%AF",
+          "canonical": "https://www.mehrnews.com/news/7059395/%D9%85%D8%A3%D9%85%D9%88%D8%B1%DB%8C%D8%AA-%DB%8C%D9%88%D9%86%DB%8C%D9%81%D9%84-%D8%AF%D8%B1-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%85%DB%8C-%DB%8C%D8%A7%D8%A8%D8%AF",
+          "published": "Thu, 31 Dec 2026 02:32:41 GMT",
+          "summary": "سازمان ملل متحد اعلام کرد که مأموریت نیروهای حافظ صلح این سازمان در لبنان (یونیفل) امروز به پایان می‌رسد.",
+          "keys": [
+            "url:1cf3496862411baf",
+            "title:acd55bb61632829f"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "hamshahri",
+          "sourceName": "همشهری آنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "اولین پیام از اسرائیل؛ برای شورش به خیابان‌ها بیایید... | روایت کودتا؛ ۵۲ اعتراف که نشان می‌دهد وقایع دی‌ماه ۱۴۰۴ پروژه موساد بوده است",
+          "link": "https://www.hamshahrionline.ir/news/1099441/%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D9%BE%DB%8C%D8%A7%D9%85-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B4%D9%88%D8%B1%D8%B4-%D8%A8%D9%87-%D8%AE%DB%8C%D8%A7%D8%A8%D8%A7%D9%86-%D9%87%D8%A7-%D8%A8%DB%8C%D8%A7%DB%8C%DB%8C%D8%AF-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA",
+          "canonical": "https://www.hamshahrionline.ir/news/1099441/%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D9%BE%DB%8C%D8%A7%D9%85-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B4%D9%88%D8%B1%D8%B4-%D8%A8%D9%87-%D8%AE%DB%8C%D8%A7%D8%A8%D8%A7%D9%86-%D9%87%D8%A7-%D8%A8%DB%8C%D8%A7%DB%8C%DB%8C%D8%AF-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA",
+          "published": "Thu, 31 Dec 2026 02:29:24 GMT",
+          "summary": "شاید ولید گادبان، مشاور سیاسی نمایندگی اسرائیل در دفتر سازمان ملل اولین نفر بود که با توئیت خود به فارسی در ۷ دی ۱۴۰۴ ضمن دعوت عوامل خود به حضور در خیابان نوشت: «برای شورش به خیابان‌ها بیایید. اسرائیل به شما کمک خواهد کرد.» تا به حضور موساد در پشت پرده وقایع بعدی اعتراف کرده باشد.",
+          "keys": [
+            "url:7ec1b49889bdb5d5",
+            "title:a872debb10dbd3e8"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "ilna",
+          "sourceName": "ایلنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "واشنگتن خواستار پیشرفت در روند خروج سامانه‌های اس-۴۰۰ از ترکیه است",
+          "link": "https://www.ilna.ir/fa/tiny/news-1887027",
+          "canonical": "https://www.ilna.ir/fa/tiny/news-1887027",
+          "published": "Thu, 31 Dec 2026 02:23:59 +0000",
+          "summary": "پنتاگون اعلام کرد که واشنگتن در انتظار دریافت جزئیات بیشتر و مشاهده پیشرفت در روند خروج سامانه‌های پدافند هوایی اس-۴۰۰ ساخت روسیه از خاک ترکیه است.",
+          "keys": [
+            "url:5da4d03424fd99df",
+            "title:aa36eccc392fab33"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "isna",
+          "sourceName": "ایسنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "آمریکا از کنار گذاشتن سامانه اس-۴۰۰ توسط ترکیه استقبال کرد",
+          "link": "https://www.isna.ir/news/1405101005928/%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A7%D8%B2-%DA%A9%D9%86%D8%A7%D8%B1-%DA%AF%D8%B0%D8%A7%D8%B4%D8%AA%D9%86-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87-%D8%A7%D8%B3-%DB%B4%DB%B0%DB%B0-%D8%AA%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%DA%A9%D8%B1%D8%AF",
+          "canonical": "https://www.isna.ir/news/1405101005928/%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A7%D8%B2-%DA%A9%D9%86%D8%A7%D8%B1-%DA%AF%D8%B0%D8%A7%D8%B4%D8%AA%D9%86-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87-%D8%A7%D8%B3-%DB%B4%DB%B0%DB%B0-%D8%AA%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%DA%A9%D8%B1%D8%AF",
+          "published": "Thu, 31 Dec 2026 02:09:19 GMT",
+          "summary": "وزارت خارجه آمریکا از تصمیم ترکیه برای کنار گذاشتن سامانه دفاع موشکی اس-۴۰۰ روسیه استقبال و اعلام کرد که این اقدام می‌تواند مسیر ازسرگیری همکاری‌های دو کشور درباره جنگنده‌های اف-۳۵ را هموار کند.",
+          "keys": [
+            "url:abce93d7167857c6",
+            "title:4dd43962e6cda8dc"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "hamshahri",
+          "sourceName": "همشهری آنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "بامداد امروز صادر شد؛ بیانیه مهم کتائب سیدالشهداء عراق | تاکید بر تبعیت کامل از حشدالشعبی",
+          "link": "https://www.hamshahrionline.ir/news/1099436/%D8%A8%D8%A7%D9%85%D8%AF%D8%A7%D8%AF-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B5%D8%A7%D8%AF%D8%B1-%D8%B4%D8%AF-%D8%A8%DB%8C%D8%A7%D9%86%DB%8C%D9%87-%D9%85%D9%87%D9%85-%DA%A9%D8%AA%D8%A7%D8%A6%D8%A8-%D8%B3%DB%8C%D8%AF%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%B9%D8%B1%D8%A7%D9%82-%D8%AA%D8%A7%DA%A9%DB%8C%D8%AF",
+          "canonical": "https://www.hamshahrionline.ir/news/1099436/%D8%A8%D8%A7%D9%85%D8%AF%D8%A7%D8%AF-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B5%D8%A7%D8%AF%D8%B1-%D8%B4%D8%AF-%D8%A8%DB%8C%D8%A7%D9%86%DB%8C%D9%87-%D9%85%D9%87%D9%85-%DA%A9%D8%AA%D8%A7%D8%A6%D8%A8-%D8%B3%DB%8C%D8%AF%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%B9%D8%B1%D8%A7%D9%82-%D8%AA%D8%A7%DA%A9%DB%8C%D8%AF",
+          "published": "Thu, 31 Dec 2026 01:46:10 GMT",
+          "summary": "گروه کتائب سیدالشهداء عراق با تاکید مجدد بر پایبندی کامل به مفاد و تعهدات مندرج در «سند حاکمیت» اعلام کرد که یگان‌های مقاومت از نظر فرماندهی و سلسله‌ مراتب نظامی به‌طور کامل تابع سازمان حشد الشعبی هستند.",
+          "keys": [
+            "url:11fdaa5d41ef4b99",
+            "title:977f923c47f90138"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "isna",
+          "sourceName": "ایسنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "«روزی که موشک‌ها فرود آمدند»؛ روایت نیویورک تایمز از جنایت مدرسه میناب",
+          "link": "https://www.isna.ir/news/1405100905364/%D8%B1%D9%88%D8%B2%DB%8C-%DA%A9%D9%87-%D9%85%D9%88%D8%B4%DA%A9-%D9%87%D8%A7-%D9%81%D8%B1%D9%88%D8%AF-%D8%A2%D9%85%D8%AF%D9%86%D8%AF-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D9%86%DB%8C%D9%88%DB%8C%D9%88%D8%B1%DA%A9-%D8%AA%D8%A7%DB%8C%D9%85%D8%B2-%D8%A7%D8%B2-%D8%AC%D9%86%D8%A7%DB%8C%D8%AA-%D9%85%D8%AF%D8%B1%D8%B3%D9%87",
+          "canonical": "https://www.isna.ir/news/1405100905364/%D8%B1%D9%88%D8%B2%DB%8C-%DA%A9%D9%87-%D9%85%D9%88%D8%B4%DA%A9-%D9%87%D8%A7-%D9%81%D8%B1%D9%88%D8%AF-%D8%A2%D9%85%D8%AF%D9%86%D8%AF-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D9%86%DB%8C%D9%88%DB%8C%D9%88%D8%B1%DA%A9-%D8%AA%D8%A7%DB%8C%D9%85%D8%B2-%D8%A7%D8%B2-%D8%AC%D9%86%D8%A7%DB%8C%D8%AA-%D9%85%D8%AF%D8%B1%D8%B3%D9%87",
+          "published": "Thu, 31 Dec 2026 02:30:00 GMT",
+          "summary": "جنایت آمریکا در حمله به مدرسه شجره طیبه میناب، کودکانی را به خاک و خون کشید که با خنده و شادی صبح خانه را به قصد مدرسه ترک کردند اما خط خون نوشتند. نیویورک تایمز در گزارشی، از بازماندگان و پدران و مادران داغدار این کودکان و تلاش آن‌ها برای صبر بر این فقدان نوشته است.",
+          "keys": [
+            "url:fef80c4e61a32849",
+            "title:1e4de81f931718f9"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "isna",
+          "sourceName": "ایسنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "استونی وجود هر گونه برنامه در ناتو برای حمله به روسیه را رد کرد",
+          "link": "https://www.isna.ir/news/1405101005929/%D8%A7%D8%B3%D8%AA%D9%88%D9%86%DB%8C-%D9%88%D8%AC%D9%88%D8%AF-%D9%87%D8%B1-%DA%AF%D9%88%D9%86%D9%87-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D8%B1-%D9%86%D8%A7%D8%AA%D9%88-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D9%85%D9%84%D9%87-%D8%A8%D9%87-%D8%B1%D9%88%D8%B3%DB%8C%D9%87-%D8%B1%D8%A7-%D8%B1%D8%AF-%DA%A9%D8%B1%D8%AF",
+          "canonical": "https://www.isna.ir/news/1405101005929/%D8%A7%D8%B3%D8%AA%D9%88%D9%86%DB%8C-%D9%88%D8%AC%D9%88%D8%AF-%D9%87%D8%B1-%DA%AF%D9%88%D9%86%D9%87-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D8%B1-%D9%86%D8%A7%D8%AA%D9%88-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D9%85%D9%84%D9%87-%D8%A8%D9%87-%D8%B1%D9%88%D8%B3%DB%8C%D9%87-%D8%B1%D8%A7-%D8%B1%D8%AF-%DA%A9%D8%B1%D8%AF",
+          "published": "Thu, 31 Dec 2026 02:22:31 GMT",
+          "summary": "رئیس‌جمهور استونی گفت: کشورهای عضو سازمان پیمان آتلانتیک شمالی (ناتو) هیچ برنامه‌ای برای حمله به بخش‌هایی از خاک روسیه یا تصرف آن ندارند.",
+          "keys": [
+            "url:d145635d89bfe4b0",
+            "title:9bff4d53fb98a803"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "hamshahri",
+          "sourceName": "همشهری آنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "هیچ راهی وجود ندارد که ما سلاح هسته ای را کنار بگذاریم |‌ شرط کیم جونگ اون برای خلع سلاح هسته ای!",
+          "link": "https://www.hamshahrionline.ir/news/1099439/%D9%87%DB%8C%DA%86-%D8%B1%D8%A7%D9%87%DB%8C-%D9%88%D8%AC%D9%88%D8%AF-%D9%86%D8%AF%D8%A7%D8%B1%D8%AF-%DA%A9%D9%87-%D9%85%D8%A7-%D8%B3%D9%84%D8%A7%D8%AD-%D9%87%D8%B3%D8%AA%D9%87-%D8%A7%DB%8C-%D8%B1%D8%A7-%DA%A9%D9%86%D8%A7%D8%B1-%D8%A8%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C%D9%85-%D8%B4%D8%B1%D8%B7",
+          "canonical": "https://www.hamshahrionline.ir/news/1099439/%D9%87%DB%8C%DA%86-%D8%B1%D8%A7%D9%87%DB%8C-%D9%88%D8%AC%D9%88%D8%AF-%D9%86%D8%AF%D8%A7%D8%B1%D8%AF-%DA%A9%D9%87-%D9%85%D8%A7-%D8%B3%D9%84%D8%A7%D8%AD-%D9%87%D8%B3%D8%AA%D9%87-%D8%A7%DB%8C-%D8%B1%D8%A7-%DA%A9%D9%86%D8%A7%D8%B1-%D8%A8%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C%D9%85-%D8%B4%D8%B1%D8%B7",
+          "published": "Thu, 31 Dec 2026 02:09:28 GMT",
+          "summary": "کیم جونگ اون در مواضعی صریح اعلام کرد تا زمانی که ساختار کل جهان دگرگون نشود، پیونگ‌یانگ به هیچ عنوان برنامه اتمی خود را کنار نخواهد گذاشت.",
+          "keys": [
+            "url:ae7f4d25a29a967b",
+            "title:12e2eeb2aba7010d"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-599bc3f08f77d1f7",
+      "tokens": [
+        "australian",
+        "supermarket",
+        "giant",
+        "woolworths",
+        "cyber",
+        "attack",
+        "cost",
+        "647m",
+        "retailer",
+        "shut",
+        "website",
+        "earlier",
+        "hackers",
+        "gained",
+        "access",
+        "systems",
+        "french",
+        "lecornu",
+        "blames",
+        "wave",
+        "cyberattacks",
+        "parliament",
+        "site",
+        "goes",
+        "offline",
+        "artificial",
+        "intelligence",
+        "enabling",
+        "carry",
+        "industrial",
+        "scale",
+        "prime",
+        "minister",
+        "sébastien",
+        "warned",
+        "wednesday",
+        "hours",
+        "france",
+        "national",
+        "assembly",
+        "became",
+        "latest",
+        "casualty",
+        "hacks",
+        "targeting",
+        "companies",
+        "institutions"
+      ],
+      "firstSeenAt": "2026-12-31T02:47:58.994Z",
+      "lastSeenAt": "2026-12-31T02:47:58.994Z",
+      "candidates": [
+        {
+          "sourceId": "bbc-world",
+          "sourceName": "BBC World",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+          "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+          "canonical": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_campaign=rss&at_medium=RSS",
+          "published": "Thu, 31 Dec 2026 01:52:39 GMT",
+          "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+          "keys": [
+            "url:a28b4b3c72c0819c",
+            "title:0568eb0cabf8f848"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "france24",
+          "sourceName": "France 24",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "French PM Lecornu blames AI for 'wave' of cyberattacks as parliament site goes offline",
+          "link": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
+          "canonical": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
+          "published": "Wed, 30 Dec 2026 16:12:07 GMT",
+          "summary": "Artificial intelligence is enabling hackers to carry out cyberattacks \"on an industrial scale\", French Prime Minister Sébastien Lecornu warned on Wednesday, hours after the website of France's National Assembly became the latest casualty of a wave of hacks targeting French companies and institutions.",
+          "keys": [
+            "url:2bbec8cdb2138622",
+            "title:9fa1b1104e0b51a3"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-880a8079dd0cf7ef",
+      "tokens": [
+        "calls",
+        "urgent",
+        "action",
+        "cuba",
+        "opposition",
+        "leader",
+        "detention",
+        "following",
+        "strikes",
+        "rights",
+        "groups",
+        "surge",
+        "dissident",
+        "arrests",
+        "surveillance",
+        "cuban",
+        "government",
+        "south",
+        "africans",
+        "voice",
+        "solidarity",
+        "first",
+        "turned",
+        "again",
+        "support",
+        "anger",
+        "trump",
+        "administration",
+        "airstrikes",
+        "caribbean",
+        "country",
+        "top",
+        "figure",
+        "anc",
+        "speaking",
+        "further",
+        "strain",
+        "pretoria",
+        "relationship",
+        "washington",
+        "people",
+        "come",
+        "wednesday",
+        "marks",
+        "eve",
+        "deadline",
+        "mahamid",
+        "nomads",
+        "forced",
+        "niger",
+        "many",
+        "headed",
+        "nigeria",
+        "allowing"
+      ],
+      "firstSeenAt": "2026-12-31T02:47:58.994Z",
+      "lastSeenAt": "2026-12-31T02:47:58.994Z",
+      "candidates": [
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+          "link": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+          "published": "Thu, 31 Dec 2026 01:25:51 +0000",
+          "summary": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
+          "keys": [
+            "url:27720edc3054f3da",
+            "title:7e4b2b845382b72a"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "france24",
+          "sourceName": "France 24",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "South Africans voice solidarity after US strikes on Cuba",
+          "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba",
+          "canonical": "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba",
+          "published": "Wed, 30 Dec 2026 21:57:56 GMT",
+          "summary": "First, South Africans have turned out again in support of Cuba to voice their anger over the Trump administration's airstrikes on the Caribbean country. A top figure from the ANC says that speaking up may further strain Pretoria's relationship with Washington, but the people of Cuba come first. Then, Wednesday marks the eve of the deadline for the Mahamid nomads being forced out of Niger. Many have headed to Nigeria, where opposition to allowing the Arab community to stay has been growing. And, in Madagascar, children with autism or attention deficit disorder are rarely diagnosed, and little support is available for them or their families. There is little public awareness about neurodiversity, and those affected face profound stigma.",
+          "keys": [
+            "url:2fd003e66b7a941a",
+            "title:ba068d7400c5dfb8"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-0636d6aeb874c272",
+      "tokens": [
+        "bishop",
+        "christians",
+        "beheaded",
+        "mozambique",
+        "latest",
+        "attacks",
+        "drawn",
+        "condemnation",
+        "countries",
+        "around"
+      ],
+      "firstSeenAt": "2026-12-31T02:47:58.994Z",
+      "lastSeenAt": "2026-12-31T02:47:58.994Z",
+      "candidates": [
+        {
+          "sourceId": "bbc-world",
+          "sourceName": "BBC World",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+          "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+          "canonical": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_campaign=rss&at_medium=RSS",
+          "published": "Thu, 31 Dec 2026 01:16:09 GMT",
+          "summary": "The latest attacks have drawn condemnation from countries around the world.",
+          "keys": [
+            "url:89f8c6c719bab519",
+            "title:a10f92fb50efc7f8"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-0b1d12f43cf90390",
+      "tokens": [
+        "israeli",
+        "drone",
+        "strikes",
+        "syrian",
+        "passenger",
+        "bus",
+        "north",
+        "lebanon",
+        "struck",
+        "northern",
+        "allegedly",
+        "carrying",
+        "weapons",
+        "destined",
+        "hezbollah"
+      ],
+      "firstSeenAt": "2026-12-31T02:47:58.994Z",
+      "lastSeenAt": "2026-12-31T02:47:58.994Z",
+      "candidates": [
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+          "published": "Thu, 31 Dec 2026 00:45:45 +0000",
+          "summary": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
+          "keys": [
+            "url:ae89bdeb7108947a",
+            "title:cbf0fffdcced0bac"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-843f47e1e4968a97",
+      "tokens": [
+        "jazeera",
+        "cameraman",
+        "eltayib",
+        "hassan",
+        "killed",
+        "drone",
+        "attack",
+        "sudan",
+        "hiba",
+        "morgan",
+        "second",
+        "strike",
+        "colleagues",
+        "tried",
+        "evacuate",
+        "him"
+      ],
+      "firstSeenAt": "2026-12-31T02:47:58.994Z",
+      "lastSeenAt": "2026-12-31T02:47:58.994Z",
+      "candidates": [
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
+          "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+          "published": "Thu, 31 Dec 2026 00:40:46 +0000",
+          "summary": "Al Jazeera's Hiba Morgan says Eltayib Hassan was killed in a second drone strike as colleagues tried to evacuate him.",
+          "keys": [
+            "url:3e78540609f9ef01",
+            "title:67310887afb6ca73"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-0bc035c927a71793",
+      "tokens": [
+        "does",
+        "gadarif",
+        "matter",
+        "sudan",
+        "war",
+        "farms",
+        "grain",
+        "reserves",
+        "border",
+        "location",
+        "give",
+        "major",
+        "economic",
+        "military",
+        "importance"
+      ],
+      "firstSeenAt": "2026-12-31T02:47:58.994Z",
+      "lastSeenAt": "2026-12-31T02:47:58.994Z",
+      "candidates": [
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Why does Gadarif matter in Sudan’s war?",
+          "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+          "published": "Thu, 31 Dec 2026 00:06:23 +0000",
+          "summary": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+          "keys": [
+            "url:fcb5976841de1b84",
+            "title:c6bb2e5a77b3965f"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-316d562b6177109a",
+      "tokens": [
+        "iran",
+        "war",
+        "tankers",
+        "catch",
+        "fire",
+        "hitting",
+        "strait",
+        "hormuz",
+        "mines",
+        "trump",
+        "prepares",
+        "meet",
+        "team",
+        "combat"
+      ],
+      "firstSeenAt": "2026-12-31T02:47:58.994Z",
+      "lastSeenAt": "2026-12-31T02:47:58.994Z",
+      "candidates": [
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+          "published": "Thu, 31 Dec 2026 00:00:00 +0000",
+          "summary": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
+          "keys": [
+            "url:38fd1d6129163e21",
+            "title:9c9ebd497f1516fc"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    }
+  ],
   "storyIndex": [
     {
       "tokens": [
