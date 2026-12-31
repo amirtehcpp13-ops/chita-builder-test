@@ -53,10 +53,11 @@ export function formatBodyHtml(body) {
 }
 
 function splitConclusion(body, hasQuote) {
-  if (!hasQuote) return { lead: body, conclusion: '' };
+  if (!hasQuote) return { lead: body, middle: '', conclusion: '' };
   const parts = String(body ?? '').split(/\n{2,}/);
-  if (parts.length < 2) return { lead: body, conclusion: '' };
-  return { lead: parts.slice(0, -1).join('\n\n'), conclusion: parts.at(-1) };
+  if (parts.length < 2) return { lead: body, middle: '', conclusion: '' };
+  if (parts.length === 2) return { lead: parts[0], middle: '', conclusion: parts[1] };
+  return { lead: parts[0], middle: parts.slice(1, -1).join('\n\n'), conclusion: parts.at(-1) };
 }
 
 export function postText(post, { label = 'منبع:' } = {}) {
@@ -70,10 +71,15 @@ export function postText(post, { label = 'منبع:' } = {}) {
   if (quote && !midQuote) {
     main = [head, body, quote].filter(Boolean).join('\n\n');
   } else {
-    const { lead, conclusion } = splitConclusion(body, Boolean(quote));
-    main = [head, lead, quote, conclusion].filter(Boolean).join('\n\n');
+    const { lead, middle, conclusion } = splitConclusion(body, Boolean(quote));
+    main = [head, lead, quote, middle, conclusion].filter(Boolean).join('\n\n');
   }
-  return source ? `${main}${separator}${source}` : main;
+  const signature = String(post?.signature ?? '').trim();
+  const dateRaw = String(post?.date ?? '').trim();
+  const sourceLine = source ? `🔗 ${source}` : '';
+  const dateLine = dateRaw ? `📅 تاریخ: ${dateRaw}` : '';
+  const tail = [sourceLine, dateLine, signature].filter(Boolean).join('\n\n');
+  return tail ? `${main}${separator}${tail}` : main;
 }
 
 export function captionLength(post, options = {}) {
@@ -96,10 +102,15 @@ export function postHtml(post, { label = 'منبع:' } = {}) {
   if (quote && !midQuote) {
     main = [head, formatBodyHtml(body), quoteHtml].filter(Boolean).join('\n\n');
   } else {
-    const { lead, conclusion } = splitConclusion(body, Boolean(quote));
-    main = [head, formatBodyHtml(lead), quoteHtml, formatBodyHtml(conclusion)].filter(Boolean).join('\n\n');
+    const { lead, middle, conclusion } = splitConclusion(body, Boolean(quote));
+    main = [head, formatBodyHtml(lead), quoteHtml, formatBodyHtml(middle), formatBodyHtml(conclusion)].filter(Boolean).join('\n\n');
   }
-  return source ? `${main}${separator}${formatBodyHtml(source)}` : main;
+  const signature = String(post?.signature ?? '').trim();
+  const dateRaw = String(post?.date ?? '').trim();
+  const sourceLine = source ? `🔗 ${formatBodyHtml(source)}` : '';
+  const dateLine = dateRaw ? `📅 ${escapeHtml(`تاریخ: ${dateRaw}`)}` : '';
+  const tail = [sourceLine, dateLine, signature ? escapeHtml(signature) : ''].filter(Boolean).join('\n\n');
+  return tail ? `${main}${separator}${tail}` : main;
 }
 
 async function readRawResult(response) {
