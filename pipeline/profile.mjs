@@ -110,28 +110,38 @@ export function validateProfile({ profile, sources, rules }) {
   }
 
   const schedule = profile.schedule ?? {};
+  const scheduleMode = String(schedule.mode ?? 'slots').trim();
+  if (!['slots', 'always_on'].includes(scheduleMode)) errors.push('حالت زمان‌بندی نامعتبر است.');
   const slots = Array.isArray(schedule.slots) ? schedule.slots : [];
-  if (!slots.length) errors.push('هیچ اسلات انتشار تعریف نشده است.');
   const slotMins = [];
-  for (const slot of slots) {
-    const mins = slotMinutes(slot);
-    if (mins == null) errors.push(`قالب ساعت اسلات نامعتبر است: ${slot}`);
-    else slotMins.push(mins);
-  }
-  if (new Set(slots).size !== slots.length) errors.push('ساعت اسلات تکراری است.');
-  if (slotMins.some((mins, index) => index > 0 && mins <= slotMins[index - 1])) {
-    errors.push('اسلات‌ها باید مرتب و بدون تکرار باشند.');
-  }
-
-  const maxPerDay = Number(schedule.max_posts_per_day);
-  const maxPerSlot = Number(schedule.max_posts_per_slot ?? 1);
-  if (!Number.isInteger(maxPerDay) || maxPerDay < 1) errors.push('سقف پست روزانه نامعتبر است.');
-  if (!Number.isInteger(maxPerSlot) || maxPerSlot < 1) errors.push('سقف پست هر اسلات نامعتبر است.');
-  if (Number.isInteger(maxPerDay) && Number.isInteger(maxPerSlot) && slots.length && maxPerDay > slots.length * maxPerSlot) {
-    errors.push('سقف پست روزانه از ظرفیت اسلات‌ها بیشتر است.');
-  }
-  if (Number.isFinite(Number(schedule.posts_per_day)) && Number(schedule.posts_per_day) > maxPerDay) {
-    errors.push('تعداد پست روزانه از سقف روزانه بیشتر است.');
+  if (scheduleMode === 'always_on') {
+    const hourlyCap = Number(schedule.hourly_cap ?? 2);
+    if (!Number.isInteger(hourlyCap) || hourlyCap < 1) errors.push('سقف پست در ساعت نامعتبر است.');
+    if (schedule.daily_cap !== null && schedule.daily_cap !== undefined && schedule.daily_cap !== '') {
+      const dailyCap = Number(schedule.daily_cap);
+      if (!Number.isInteger(dailyCap) || dailyCap < 1) errors.push('سقف پست روزانه نامعتبر است.');
+    }
+  } else {
+    if (!slots.length) errors.push('هیچ اسلات انتشار تعریف نشده است.');
+    for (const slot of slots) {
+      const mins = slotMinutes(slot);
+      if (mins == null) errors.push(`قالب ساعت اسلات نامعتبر است: ${slot}`);
+      else slotMins.push(mins);
+    }
+    if (new Set(slots).size !== slots.length) errors.push('ساعت اسلات تکراری است.');
+    if (slotMins.some((mins, index) => index > 0 && mins <= slotMins[index - 1])) {
+      errors.push('اسلات‌ها باید مرتب و بدون تکرار باشند.');
+    }
+    const maxPerDay = Number(schedule.max_posts_per_day);
+    const maxPerSlot = Number(schedule.max_posts_per_slot ?? 1);
+    if (!Number.isInteger(maxPerDay) || maxPerDay < 1) errors.push('سقف پست روزانه نامعتبر است.');
+    if (!Number.isInteger(maxPerSlot) || maxPerSlot < 1) errors.push('سقف پست هر اسلات نامعتبر است.');
+    if (Number.isInteger(maxPerDay) && Number.isInteger(maxPerSlot) && slots.length && maxPerDay > slots.length * maxPerSlot) {
+      errors.push('سقف پست روزانه از ظرفیت اسلات‌ها بیشتر است.');
+    }
+    if (Number.isFinite(Number(schedule.posts_per_day)) && Number(schedule.posts_per_day) > maxPerDay) {
+      errors.push('تعداد پست روزانه از سقف روزانه بیشتر است.');
+    }
   }
   if (!Number.isFinite(Number(schedule.min_gap_minutes ?? 12)) || Number(schedule.min_gap_minutes ?? 12) < 0) {
     errors.push('حداقل فاصله بین پست‌ها نامعتبر است.');
