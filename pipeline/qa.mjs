@@ -4,6 +4,16 @@ import { normalizeLayout } from './layouts.mjs';
 
 const TITLE_STOPWORDS = new Set(['و', 'یا', 'با', 'از', 'به', 'در', 'برای', 'که', 'تا', 'بر', 'این', 'آن', 'اما', 'ولی', 'هم', 'را', 'رو']);
 const TITLE_QUESTION_OPEN = /^(?:آیا|چرا|چطور|چگونه)(?:\s|$)/u;
+// A title that stops on a connector, a bare number or a plural/ezafe suffix («موشک‌های») is cut mid-phrase.
+function titleWordDangling(word) {
+  const clean = String(word ?? '').replace(/[.,،؛:!؟?"'»«]/gu, '').trim();
+  if (!clean) return true;
+  if (TITLE_STOPWORDS.has(clean)) return true;
+  if (/^[0-9۰-۹]+$/.test(clean)) return true;
+  const bare = clean.replace(/\u200c/g, '');
+  if (/(?:های|هایی|هایم|هایت|هایش)$/.test(bare)) return true;
+  return false;
+}
 const WHY_LABEL = /چرا[\s\u200c]+مهم(?:[\s\u200c]+است|[\s\u200c]*ه)?[ \t]*[:：]/u;
 // Fixed "importance" templates that make every post end the same way.
 const WHY_TEMPLATE = /(?:اهمیت این (?:خبر|موضوع|تحول|ماجرا|اتفاق|رویداد|تصمیم|توافق)|این (?:خبر|موضوع|تحول|توافق|تصمیم|اتحاد|رخداد) (?:به این دلیل|از این جهت|از این رو|بدین دلیل|به همین دلیل|برای (?:شما|مخاطب|ما|همه)) مهم|این [\u0600-\u06FF\u200c]+(?: [\u0600-\u06FF\u200c]+){0,2} برای (?:شما|مخاطب|ما|همه) مهم (?:است|ه) (?:چون|که|زیرا|چراکه|از این رو که|به این دلیل که))/u;
@@ -23,7 +33,7 @@ export const QA_HINTS = {
   verification_enum: 'verification باید یکی از official، reported، rumor یا unverified باشد.',
   title_words: 'تیتر را کوتاه‌تر کن تا از سقف کلمات پروفایل بیشتر نشود و فعل و بخش اصلی خبر بماند.',
   title_clean: 'تیتر بدون Markdown، بدون علامت سؤال یا نقطه انتهایی و بدون عبارت ممنوع باشد.',
-  title_complete: 'تیتر باید یک جمله کامل خبری باشد، نه سؤال و نه نیمه‌کاره.',
+  title_complete: 'تیتر باید یک جمله کامل خبری باشد، نه سؤال و نه نیمه‌کاره؛ روی کلمه‌های اضافه‌دار یا ناقص مثل «موشک‌های» یا «برنامه‌های» تمام نشود و جمله را کامل کن.',
   body_paragraphs: 'بدنه را به دو تا سه پاراگراف با یک خط خالی بین آن‌ها تقسیم کن.',
   why: 'اهمیت یا پیامد خبر را در دل پاراگراف آخر و با جمله‌بندی طبیعی بگو؛ از الگوی ثابت «اهمیت این خبر ...» یا «این خبر به این دلیل مهم است» استفاده نکن.',
   why_style: 'اهمیت خبر را در دل پاراگراف آخر و با جمله‌بندی طبیعی و متنوع بگو؛ الگوی ثابت «اهمیت این خبر در ... است» یا «این خبر به این دلیل مهم است» را کنار بگذار.',
@@ -164,11 +174,8 @@ export function trimTitle(value, max = 12) {
     count += weight;
   }
   if (!kept.length) kept.push(words[0]);
-  // Never end a trimmed title on a dangling connector or a bare number ("مرگ ۱۲").
-  const dangling = (word) => {
-    const clean = word.replace(/[.,،؛:!؟?]+$/u, '');
-    return TITLE_STOPWORDS.has(clean) || /^[0-9۰-۹]+$/.test(clean);
-  };
+  // Never end a trimmed title on a dangling connector, bare number or a cut plural/ezafe phrase.
+  const dangling = (word) => titleWordDangling(word);
   while (kept.length > 1 && dangling(kept[kept.length - 1])) kept.pop();
   return kept.join(' ').replace(/[.,،؛:!؟?]+$/u, '').trim();
 }
@@ -577,8 +584,7 @@ export function qaPost(parsed, context = {}) {
     'title_complete',
     title.length > 0 &&
       !(rules.title?.forbid_question !== false && TITLE_QUESTION_OPEN.test(title)) &&
-      !TITLE_STOPWORDS.has(lastWord) &&
-      !/^[0-9۰-۹]+$/.test(lastWord)
+      !titleWordDangling(lastWord)
   );
 
   const persianLetters = (text) => (String(text).match(/[\u0600-\u06FF]/g) || []).length;
