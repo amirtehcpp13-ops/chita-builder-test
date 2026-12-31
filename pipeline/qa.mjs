@@ -45,6 +45,7 @@ export const QA_HINTS = {
   footer: 'جمله ثابت خواسته‌شده در قواعد پروفایل باید در متن باشد.',
   category_fresh: 'این خبر برای پنجره تازگی پروفایل قدیمی است؛ skip بده.',
   layout_bullets: 'بدنه باید دو یا سه خط بولت‌دار داشته باشد؛ هر خط با «- » شروع شود و یک نکتهٔ مستقل باشد.',
+  layout_card: 'چینش کارتی فقط یک پاراگراف کوتاه دارد؛ مهم‌ترین بخش خبر را در حداکثر دو جملهٔ کوتاه بنویس و بولت نگذار.',
   layout_no_quote: 'در چینش کارتی فیلد quote باید خالی باشد.',
   source_once: 'لینک منبع باید فقط یک بار و در خط پایانی بیاید؛ تکرار آن در متن را حذف کن.',
   title_emoji: 'ایموجی را از تیتر بردار و فقط در متن بیاور.',
@@ -321,9 +322,62 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
     if (enLetters > faLetters) next.quote = '';
   }
 
+  const bodyLabel = rules.source_line?.label || content.source_line || 'منبع:';
+
+  // Deep layout: a quote written as "> ..." inside the body belongs in the quote field, and an
+  // inline " - " list should become proper bullet lines.
+  if (normalizeLayout(profile.layout) === 'deep') {
+    const { content: core, source: src } = splitSourceLine(next.body, bodyLabel);
+    const quoteLines = [];
+    let parts = core
+      .split(/\n{2,}/)
+      .map((part) => {
+        const kept = [];
+        for (const line of String(part).split('\n')) {
+          const match = line.match(/^\s*>\s?(.*)$/);
+          if (match && match[1].trim()) quoteLines.push(match[1].trim());
+          else kept.push(line);
+        }
+        return kept.join('\n').trim();
+      })
+      .filter(Boolean);
+    if (quoteLines.length && !next.quote) {
+      next.quote = quoteLines.join(' ').replace(/^[«"“]|[»"”]$/g, '').trim();
+    }
+    parts = parts.map((part) => {
+      const stripped = part.replace(/^\s*-\s+/, '');
+      if (!stripped.includes(' - ')) return part;
+      const chunks = stripped.split(/\s+-\s+/).map((chunk) => chunk.trim().replace(/^-\s*/, '')).filter(Boolean);
+      if (chunks.length >= 2) return chunks.map((chunk) => `- ${chunk}`).join('\n');
+      return part;
+    });
+    next.body = `${parts.join('\n\n')}${src ? `\n\n${src}` : ''}`.trim();
+  }
+
+  // Card layout: a compact paragraph of at most two short sentences, never a bullet list.
+  if (normalizeLayout(profile.layout) === 'card') {
+    const { content: core, source: src } = splitSourceLine(next.body, bodyLabel);
+    const lines = core
+      .split('\n')
+      .map((line) => line.trim())
+      .filter(Boolean);
+    if (lines.length > 1 && lines.every((line) => /^[-–•]\s+/.test(line))) {
+      const sentences = lines.map((line) => {
+        const text = line.replace(/^[-–•]\s+/, '').trim();
+        return /[.!؟…]$/.test(text) ? text : `${text}.`;
+      });
+      next.body = `${sentences.join(' ')}${src ? `\n\n${src}` : ''}`.trim();
+    }
+  }
+
+  // When the channel turned the source line off, drop any source line the model still wrote.
+  if (rules.source_line?.required === false) {
+    const { content: core } = splitSourceLine(next.body, bodyLabel);
+    if (core) next.body = core.trim();
+  }
+
   // Rewrite the most common formulaic opener of the last paragraph into a plain sentence:
   // "این خبر برای شما مهم است چون X" -> "یعنی X".
-  const bodyLabel = rules.source_line?.label || content.source_line || 'منبع:';
   {
     const { content: core, source: src } = splitSourceLine(next.body, bodyLabel);
     const parts = core.split(/\n{2,}/);
@@ -338,6 +392,19 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
         parts[parts.length - 1] = rewritten;
         next.body = `${parts.join('\n\n')}${src ? `\n\n${src}` : ''}`.trim();
       }
+    }
+  }
+
+  // Some models repeat the quote inside the body; remove that duplicate paragraph so the
+  // rendered post does not show the same sentence twice.
+  if (next.quote) {
+    const { content: core, source: src } = splitSourceLine(next.body, bodyLabel);
+    const norm = (value) => String(value).replace(/[«»"'“”]/g, '').replace(/\s+/g, ' ').trim();
+    const qn = norm(next.quote);
+    const parts = core.split(/\n{2,}/).map((part) => part.trim()).filter(Boolean);
+    const kept = parts.filter((part) => norm(part) !== qn);
+    if (qn && kept.length !== parts.length && kept.length >= 2) {
+      next.body = `${kept.join('\n\n')}${src ? `\n\n${src}` : ''}`.trim();
     }
   }
 
@@ -371,7 +438,7 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
   }
 
   const label = rules.source_line?.label || content.source_line || 'منبع:';
-  if (url) {
+  if (url && rules.source_line?.required !== false) {
     const safeName = String(sourceName || 'منبع').replace(/[\[\]\n]/g, ' ').replace(/\s+/g, ' ').trim() || 'منبع';
     const { source } = splitSourceLine(next.body, label);
     if (!source) {
@@ -527,15 +594,17 @@ export function qaPost(parsed, context = {}) {
   add('quote_complete', !quote || /[.!?؟…»"”)]\s*$/u.test(quote), quote ? quote.slice(-14) : '');
   const layout = normalizeLayout(profile.layout);
   const shortTone = profile.tone === 'casual' || profile.tone === 'energetic';
-  add('quote_short', !shortTone || !quote || quote.length <= 110, quote ? String(quote.length) : '');
+  // The short-quote and two-paragraph rules belong to short tones in the standard layout;
+  // card and deep layouts keep their own structure and quote rules.
+  add('quote_short', !shortTone || layout !== 'standard' || !quote || quote.length <= 110, quote ? String(quote.length) : '');
 
   const { content: bodyContent, source } = splitSourceLine(body, label);
   const paragraphs = bodyContent.split(/\n{2,}/).map((part) => part.trim()).filter(Boolean);
   const minParagraphs = Number(rules.body?.min_paragraphs ?? 2);
   const maxParagraphs = Number(rules.body?.max_paragraphs ?? 3);
   add('body_paragraphs', type === 'breaking' || layout === 'card' ? true : paragraphs.length >= minParagraphs, `${paragraphs.length}`);
-  // Short tones (casual, energetic) are deliberately two short paragraphs.
-  const casualShort = shortTone && layout !== 'card';
+  // Short tones (casual, energetic) are deliberately two short paragraphs in the standard layout.
+  const casualShort = shortTone && layout === 'standard';
   const maxShortParagraphs = profile.tone === 'energetic' ? 3 : 2;
   add('body_paragraphs_max', paragraphs.length <= (casualShort ? maxShortParagraphs : maxParagraphs + 1), `${paragraphs.length}`, casualShort);
   if (profile.tone === 'analytical' && layout === 'standard' && type !== 'breaking') {
@@ -544,10 +613,18 @@ export function qaPost(parsed, context = {}) {
 
   const bulletLines = bodyContent.split('\n').filter((line) => /^\s*[-–•]\s+\S/.test(line)).length;
   if (layout === 'card') {
-    add('layout_bullets', bulletLines >= 2, `${bulletLines}`);
+    const cardSentences = splitSentences(paragraphs.join(' '));
+    add('layout_card', bulletLines === 0 && cardSentences.length >= 1 && cardSentences.length <= 2, `${cardSentences.length} جمله`);
     add('layout_no_quote', quote.length === 0, '', false);
   } else if (layout === 'deep') {
-    add('layout_bullets', bulletLines >= 2, `${bulletLines}`, false);
+    // Bullets in the deep layout are optional: use them only when the news has two or more
+    // independent points; a single bullet or a fragment is not a real list.
+    const bulletTexts = bodyContent
+      .split('\n')
+      .map((line) => line.match(/^\s*[-–•]\s+(.+)$/)?.[1]?.trim())
+      .filter(Boolean);
+    const bulletsOk = bulletLines === 0 || (bulletLines >= 2 && bulletTexts.every((text) => text.split(/\s+/).filter(Boolean).length >= 3));
+    add('layout_bullets', bulletsOk, `${bulletLines}`, false);
   }
 
   const lastParagraph = paragraphs.at(-1) || '';
@@ -565,7 +642,12 @@ export function qaPost(parsed, context = {}) {
 
   const sourceUrl = source.match(/https?:\/\/[^\s)]+/)?.[0] ?? '';
   const labelOk = source ? hasLabel(source.split('\n').at(-1), label) : false;
-  add('source', Boolean(source) && labelOk && canonicalEqual(sourceUrl, url), source ? 'ok' : 'missing');
+  const sourceRequired = rules.source_line?.required !== false;
+  add(
+    'source',
+    sourceRequired ? Boolean(source) && labelOk && canonicalEqual(sourceUrl, url) : !source || (labelOk && canonicalEqual(sourceUrl, url)),
+    source ? 'ok' : 'missing'
+  );
   add('source_once', !url || body.split(url).length - 1 <= 1, url ? String(body.split(url).length - 1) : '', false);
   add('source_url', canonicalEqual(parsed.source_url, url));
 
@@ -587,11 +669,12 @@ export function qaPost(parsed, context = {}) {
   add('banned_phrases', !bannedHit(body) && !bannedHit(quote));
   const tags = (`${body}\n${quote}`.match(/#[\p{L}\p{N}_]+/gu) || []).length;
   add('hashtags', rules.style?.hashtags === false ? tags === 0 : true);
-  const emojiCount = (`${title}\n${body}\n${quote}`.match(EMOJI) || []).length;
+  // The siren belongs to the breaking marker, not to the tone emoji budget.
+  const titleForEmoji = type === 'breaking' ? title.replace(/^🚨\s*/u, '') : title;
+  const emojiCount = (`${titleForEmoji}\n${body}\n${quote}`.match(EMOJI) || []).length;
   const emojiMax = Number(rules.style?.emoji_max);
   add('emoji_limit', !Number.isFinite(emojiMax) || emojiCount <= emojiMax, `${emojiCount}/${emojiMax}`, false);
   EMOJI.lastIndex = 0;
-  const titleForEmoji = type === 'breaking' ? title.replace(/^🚨\s*/u, '') : title;
   add('title_emoji', !EMOJI.test(titleForEmoji), '', false);
   EMOJI.lastIndex = 0;
 
