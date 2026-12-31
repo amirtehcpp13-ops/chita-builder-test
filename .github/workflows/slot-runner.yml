@@ -3,10 +3,8 @@ name: انتشار پست
 on:
   schedule:
     # CRON_LINES_START (ویزارد این خط‌ها را از روی اسلات‌های تو می‌سازد)
-    - cron: '0 5 * * *'
-    - cron: '0 9 * * *'
-    - cron: '0 13 * * *'
-    - cron: '0 17 * * *'
+    - cron: '*/10 * * * *'
+
 
     # CRON_LINES_END
   workflow_dispatch:
@@ -71,7 +69,7 @@ jobs:
           DATE: ${{ inputs.date }}
           EXTERNAL_TICK: ${{ github.event_name == 'repository_dispatch' && 'true' || 'false' }}
         run: |
-          args=(--send --profile profile --env .env --owner data/owner.json)
+          args=(--send --always-on --profile profile --env .env --owner data/owner.json)
           if [ "$FORCE" = "true" ]; then args+=(--force); fi
           if [ -n "$SLOT" ]; then args+=(--slot "$SLOT"); fi
           if [ -n "$DATE" ]; then args+=(--date "$DATE"); fi
