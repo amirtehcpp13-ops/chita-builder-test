@@ -97,7 +97,8 @@ export function overlapCount(left, right) {
   return count;
 }
 
-// Greedy clustering of candidates that describe the same event (shared significant tokens).
+// Greedy clustering of candidates that describe the same event. Each cluster is anchored on the
+// tokens of its first candidate (seed) so chains of loosely related stories do not merge together.
 export function clusterCandidates(candidates = [], { minOverlap = 2 } = {}) {
   const clusters = [];
   for (const candidate of candidates) {
@@ -105,7 +106,7 @@ export function clusterCandidates(candidates = [], { minOverlap = 2 } = {}) {
     let best = null;
     let bestOverlap = 0;
     for (const cluster of clusters) {
-      const overlap = overlapCount(cluster.tokens, tokens);
+      const overlap = overlapCount(cluster.seed, tokens);
       if (overlap >= minOverlap && overlap > bestOverlap) {
         best = cluster;
         bestOverlap = overlap;
@@ -115,7 +116,7 @@ export function clusterCandidates(candidates = [], { minOverlap = 2 } = {}) {
       best.candidates.push(candidate);
       for (const token of tokens) best.tokens.add(token);
     } else {
-      clusters.push({ tokens: new Set(tokens), candidates: [candidate] });
+      clusters.push({ seed: tokens, tokens: new Set(tokens), candidates: [candidate] });
     }
   }
   return clusters.map((cluster) => ({ tokens: [...cluster.tokens], candidates: cluster.candidates }));
