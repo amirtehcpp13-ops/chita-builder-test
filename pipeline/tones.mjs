@@ -131,8 +131,14 @@ export function toneTemperature(tone) {
   return (TONE_CONTENT[normalizeTone(tone)] ?? TONE_CONTENT[DEFAULT_TONE]).temperature;
 }
 
-export function tonePrompt(tone) {
+// Lines that define the post structure (paragraph count, title format, quote). Those belong to
+// the layout; for card/deep layouts the tone keeps only its voice lines so the two never fight.
+const STRUCTURE_LINE = /(پاراگراف|نقل‌قول|quote|ساختار پایه|تیتر حداکثر|تیتر دو بخشی)/u;
+
+export function tonePrompt(tone, layout = 'standard') {
   const guide = TONE_GUIDES[normalizeTone(tone)];
+  const standard = String(layout || 'standard').trim().toLowerCase() === 'standard';
+  const lines = standard ? guide.prompt : guide.prompt.filter((line) => !STRUCTURE_LINE.test(line));
   const sampleBody = guide.sample.body
     .split('\n\n')
     .filter((part) => !/^منبع/.test(part.trim()))
@@ -140,7 +146,8 @@ export function tonePrompt(tone) {
     .join('\n\n');
   return [
     `## لحن: ${guide.title}`,
-    ...guide.prompt,
+    ...lines,
+    ...(standard ? [] : ['', 'ساختار پست را چینش تعیین می‌کند (تعداد پاراگراف یا بولت، نقل‌قول و طول تیتر)؛ لحن فقط نحوهٔ بیان و انتخاب کلمه‌هاست.']),
     '',
     'نمونهٔ کوتاه این لحن (فقط برای حس گرفتن و دیدن طول و ریتم؛ محتوایش را کپی نکن):',
     `تیتر: ${guide.sample.title}`,
