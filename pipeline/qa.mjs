@@ -11,7 +11,7 @@ function titleWordDangling(word) {
   if (TITLE_STOPWORDS.has(clean)) return true;
   if (/^[0-9۰-۹]+$/.test(clean)) return true;
   const bare = clean.replace(/\u200c/g, '');
-  if (/(?:های|هایی|هایم|هایت|هایش)$/.test(bare)) return true;
+  if (/(?:ها|های|هایی|هایم|هایت|هایش)$/.test(bare)) return true;
   return false;
 }
 const WHY_LABEL = /چرا[\s\u200c]+مهم(?:[\s\u200c]+است|[\s\u200c]*ه)?[ \t]*[:：]/u;
