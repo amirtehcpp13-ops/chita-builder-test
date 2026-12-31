@@ -11,6 +11,7 @@ export function outputContract(profile, rules = {}) {
   const effectiveRanges = effectivePostTypes(content, profile.layout);
   const ranges = POST_TYPES.map((type) => `${type}: ${effectiveRanges[type][0]} تا ${effectiveRanges[type][1]} کاراکتر`).join('، ');
   const label = rules.source_line?.label || content.source_line || 'منبع:';
+  const sourceLine = rules.source_line?.required !== false;
   const titleMax = profile.layout === 'standard' && Number(content.tone_title_max_words) > 0 ? Number(content.tone_title_max_words) : content.title_max_words;
   return `## قرارداد خروجی (ثابت — همیشه رعایت شود)
 
@@ -43,7 +44,7 @@ export function outputContract(profile, rules = {}) {
 - تیتر حداکثر ${titleMax} کلمه، یک جمله کامل خبری، بدون علامت سؤال و بدون Markdown.
 - لحن خواسته‌شده: ${toneHint(profile.tone)}
 ${layoutBodyRule(profile.layout, profile.tone)}
-- خط پایانی بدنه دقیقاً با «${label}» شروع شود و لینک منبع همان لینک ورودی باشد.
+${sourceLine ? `- خط پایانی بدنه دقیقاً با «${label}» شروع شود و لینک منبع همان لینک ورودی باشد.` : '- خط منبع نگذار؛ بدنه با آخرین پاراگراف تمام می‌شود و لینک منبع فقط در فیلد source_url می‌آید.'}
 - image_url یا رشته خالی است یا دقیقاً همان تصویر مجاز ورودی؛ آدرس تازه نساز.
 - هیچ عدد، نام، تاریخ یا لینکی از خودت اضافه نکن؛ همه باید در متن خبر باشند.
 - هشتگ نگذار.`;
@@ -53,7 +54,14 @@ export function buildSystemPrompt({ profile, rules = {}, prompt }) {
   const base = String(prompt ?? '').trim();
   const tone = normalizeTone(profile?.tone);
   const layout = normalizeLayout(profile?.layout);
-  return [base, tonePrompt(tone), layoutPrompt(layout), outputContract(profile, rules)].filter(Boolean).join('\n\n---\n\n');
+  const sourceLine = rules?.source_line?.required !== false;
+  const baseText = sourceLine
+    ? base
+    : base
+        .split('\n')
+        .filter((line) => !/خط منبع|خط پایانی/.test(line))
+        .join('\n');
+  return [baseText, tonePrompt(tone, layout), layoutPrompt(layout, { sourceLine }), outputContract(profile, rules)].filter(Boolean).join('\n\n---\n\n');
 }
 
 export function buildUserMessage({ profile, source, item, article, url, now, imageUrl = '', maxAgeHours = 72 }) {
