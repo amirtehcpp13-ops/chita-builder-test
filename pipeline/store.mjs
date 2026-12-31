@@ -105,7 +105,7 @@ export function resolveSlot(now, { slots = [], timeZone = 'Asia/Tehran', earlyMi
 }
 
 export function emptyState() {
-  return { version: 1, updatedAt: '', seen: {}, slots: {}, published: [] };
+  return { version: 1, updatedAt: '', seen: {}, slots: {}, published: [], urgentPending: [], storyIndex: [] };
 }
 
 export function normalizeState(value) {
@@ -117,6 +117,8 @@ export function normalizeState(value) {
     seen: value.seen && typeof value.seen === 'object' ? value.seen : {},
     slots: value.slots && typeof value.slots === 'object' ? value.slots : {},
     published: Array.isArray(value.published) ? value.published : [],
+    urgentPending: Array.isArray(value.urgentPending) ? value.urgentPending : [],
+    storyIndex: Array.isArray(value.storyIndex) ? value.storyIndex : [],
   };
 }
 
