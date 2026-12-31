@@ -6,19 +6,20 @@ export const DEFAULT_DIVERSITY = {
   max_per_source_per_week: 4,
 };
 
-export function planSlotQueue({ candidates = [], profile, state, date, maxCandidates = 6 }) {
+export function planSlotQueue({ candidates = [], profile, state, date, maxCandidates = 6, relaxed = false }) {
   const week = weekKey(date);
   const categories = profile.categories ?? [];
   const categoryIds = new Set(categories.map((category) => category.id));
   const remaining = Object.fromEntries(categories.map((category) => [category.id, Math.max(0, Number(category.weekly_quota) || 0)]));
   const usage = categoryUsage(state, { date, week });
   for (const category of categories) {
-    remaining[category.id] = Math.max(0, remaining[category.id] - (usage.week[category.id] ?? 0));
+    remaining[category.id] = relaxed ? 999 : Math.max(0, remaining[category.id] - (usage.week[category.id] ?? 0));
   }
   const dayCount = { ...usage.day };
   const sourceDay = { ...usage.sourceDay };
   const sourceWeek = { ...usage.sourceWeek };
-  const settings = { ...DEFAULT_DIVERSITY, ...(profile.diversity ?? {}) };
+  const relaxedSettings = relaxed ? { max_per_category_per_day: 4, max_per_source_per_day: 2, max_per_source_per_week: 20 } : {};
+  const settings = { ...DEFAULT_DIVERSITY, ...(profile.diversity ?? {}), ...relaxedSettings };
 
   const mix = profile.source_mix ?? {};
   const target = Number(mix.domestic_ratio ?? 0.5);
