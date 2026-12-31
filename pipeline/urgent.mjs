@@ -98,25 +98,39 @@ export function overlapCount(left, right) {
 }
 
 // Greedy clustering of candidates that describe the same event. Each cluster is anchored on the
-// tokens of its first candidate (seed) so chains of loosely related stories do not merge together.
-export function clusterCandidates(candidates = [], { minOverlap = 2 } = {}) {
+// tokens of its first candidate (seed); tokens that appear in many candidates of this batch
+// (like country names on a busy day) are ignored for matching so unrelated hot stories do not merge.
+export function clusterCandidates(candidates = [], { minOverlap = 2, maxShare = 0.15 } = {}) {
+  const tokenLists = candidates.map((candidate) => candidate.tokens ?? significantTokens(`${candidate.title ?? ''} ${candidate.summary ?? ''}`));
+  const frequency = new Map();
+  for (const list of tokenLists) {
+    for (const token of new Set(list)) frequency.set(token, (frequency.get(token) || 0) + 1);
+  }
+  const commonLimit = Math.max(3, Math.floor(candidates.length * maxShare));
+  const items = candidates.map((candidate, index) => ({
+    candidate,
+    full: tokenLists[index],
+    rare: tokenLists[index].filter((token) => (frequency.get(token) || 0) <= commonLimit),
+  }));
   const clusters = [];
-  for (const candidate of candidates) {
-    const tokens = candidate.tokens ?? significantTokens(`${candidate.title ?? ''} ${candidate.summary ?? ''}`);
+  for (const item of items) {
     let best = null;
-    let bestOverlap = 0;
+    let bestScore = 0;
     for (const cluster of clusters) {
-      const overlap = overlapCount(cluster.seed, tokens);
-      if (overlap >= minOverlap && overlap > bestOverlap) {
+      const fullOverlap = overlapCount(cluster.seedFull, item.full);
+      const rareOverlap = overlapCount(cluster.seedRare, item.rare);
+      if (rareOverlap < minOverlap && fullOverlap < 3) continue;
+      const score = rareOverlap * 10 + fullOverlap;
+      if (score > bestScore) {
         best = cluster;
-        bestOverlap = overlap;
+        bestScore = score;
       }
     }
     if (best) {
-      best.candidates.push(candidate);
-      for (const token of tokens) best.tokens.add(token);
+      best.candidates.push(item.candidate);
+      for (const token of item.full) best.tokens.add(token);
     } else {
-      clusters.push({ seed: tokens, tokens: new Set(tokens), candidates: [candidate] });
+      clusters.push({ seedFull: item.full, seedRare: item.rare, tokens: new Set(item.full), candidates: [item.candidate] });
     }
   }
   return clusters.map((cluster) => ({ tokens: [...cluster.tokens], candidates: cluster.candidates }));
