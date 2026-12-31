@@ -102,7 +102,8 @@ export function visibleLength(value) {
 export function countTitleWords(value) {
   const title = String(value ?? '').trim();
   if (!title) return 0;
-  return title.replace(/\u200c/g, ' ').split(/\s+/).filter(Boolean).length;
+  // Half-spaces (نیم‌فاصله) join parts of one Persian word («موشک‌های», «جونگ‌ون») and do not count as a new word.
+  return title.split(/\s+/).filter(Boolean).length;
 }
 
 function escapeRegExp(value) {
@@ -155,7 +156,7 @@ function shortenText(value, max) {
 export function trimTitle(value, max = 12) {
   const title = String(value ?? '').replace(/\*\*/g, ' ').replace(/\s+/g, ' ').trim();
   if (!title) return title;
-  const weightOf = (word) => word.replace(/\u200c/g, ' ').split(/\s+/).filter(Boolean).length;
+  const weightOf = () => 1;
   const words = title.split(/\s+/).filter(Boolean);
   // A two-part headline ("topic؛ angle"): if the whole thing is too long but the first part fits, keep the first part.
   if (title.includes('؛') && words.reduce((sum, word) => sum + weightOf(word), 0) > max) {
