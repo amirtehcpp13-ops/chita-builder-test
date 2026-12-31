@@ -1,7 +1,7 @@
 import { writeFile, mkdir, readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { loadEnv, makeRedactor, fetchText, extractArticle, imageVerdict, extractJson } from './html.mjs';
-import { loadProfile, ProfileError, slotMinutes } from './profile.mjs';
+import { loadProfile, ProfileError, slotMinutes, inQuietRange } from './profile.mjs';
 import {
   loadState,
   saveState,
@@ -24,6 +24,56 @@ import { callWithRetry, MODEL_ERROR_FA } from './model.mjs';
 import { applyMechanicalFixes, qaPost, buildRepairMessage } from './qa.mjs';
 import { sendTelegram } from './telegram.mjs';
 import { alertForFailure, shouldAlert, recordAlert, tokenExpiryAlert, externalClockAlert, dailyCard, notifyOwner, formatAlert, appendAlertLinks } from './alerts.mjs';
+import { formatJalaliDate } from './jalali.mjs';
+import {
+  addStoryIndex,
+  clusterCandidates,
+  isDuplicateStory,
+  mergePending,
+  pickCore,
+  prunePending,
+  significantTokens,
+  urgencyOf,
+} from './urgent.mjs';
+import { syncChannelPosts } from './telegram-inbox.mjs';
+
+const pad2 = (value) => String(value).padStart(2, '0');
+
+// When a site blocks the article page (403 / anti-bot), the feed summary is often enough to write from.
+export function articleFromSummary(candidate, minChars = 120) {
+  const summary = String(candidate?.summary ?? '').trim();
+  if (summary.length < minChars) return null;
+  return {
+    title: candidate?.title || '',
+    description: summary.slice(0, 300),
+    content: summary,
+    published: candidate?.published || '',
+    imageUrl: '',
+    imageAlt: '',
+  };
+}
+
+export function alwaysOnGate(state, profile, now) {
+  const schedule = profile.schedule ?? {};
+  const nowMs = Date.parse(now);
+  const dateKey = zonedParts(now, profile.timezone).dateKey;
+  const hourlyCap = Number(schedule.hourly_cap ?? 2);
+  const published = state.published ?? [];
+  if (hourlyCap > 0) {
+    const lastHour = published.filter((item) => {
+      const at = Date.parse(item.at ?? '');
+      return Number.isFinite(at) && nowMs - at >= 0 && nowMs - at < 3600000;
+    }).length;
+    if (lastHour >= hourlyCap) return { ok: false, reason: 'hourly_cap' };
+  }
+  const rawDaily = schedule.daily_cap;
+  const dailyCap = rawDaily === null || rawDaily === undefined || rawDaily === '' ? 0 : Number(rawDaily);
+  if (dailyCap > 0 && publishedOnDate(state, dateKey).length >= dailyCap) return { ok: false, reason: 'daily_cap' };
+  const gapMinutes = Number(schedule.min_gap_minutes ?? 12);
+  const lastAt = Math.max(0, ...published.map((item) => Date.parse(item.at ?? '') || 0));
+  if (gapMinutes > 0 && lastAt && nowMs - lastAt < gapMinutes * 60000) return { ok: false, reason: 'min_gap' };
+  return { ok: true };
+}
 
 async function readOwner(path) {
   try {
@@ -48,6 +98,7 @@ export async function runSlot({
   outDir = 'results',
   trigger = 'manual',
   externalTick = false,
+  alwaysOn = false,
   ownerPath = 'data/owner.json',
   env: envOverride = null,
   log = (line) => console.log(line),
@@ -59,8 +110,14 @@ export async function runSlot({
   const label = rules.source_line?.label || profile.content.source_line || 'منبع:';
   const stateFile = statePath || (send ? 'data/state.json' : 'data/state.dry.json');
 
+  const alwaysMode = Boolean(alwaysOn || profile.schedule?.mode === 'always_on');
   let slot;
-  if (slotArg) {
+  if (alwaysMode) {
+    const local = zonedParts(now, profile.timezone);
+    const bucketMin = Math.floor(local.minute / 10) * 10;
+    const bucket = `${pad2(local.hour)}:${pad2(bucketMin)}`;
+    slot = { ready: true, date: local.dateKey, slot: bucket, key: slotKey(local.dateKey, bucket), startsAt: now, always: true };
+  } else if (slotArg) {
     const mins = slotMinutes(slotArg);
     if (mins == null || !profile.schedule.slots.includes(slotArg)) throw new Error(`UNKNOWN_SLOT ${slotArg}`);
     const date = dateArg || zonedParts(now, profile.timezone).dateKey;
@@ -113,6 +170,28 @@ export async function runSlot({
   await notify(externalClockAlert(state, { now, trigger }));
   await notify(tokenExpiryAlert(profile, now));
 
+  if (alwaysMode) {
+    const schedule = profile.schedule ?? {};
+    const localNow = zonedParts(now, profile.timezone);
+    if (Array.isArray(schedule.quiet_hours) && schedule.quiet_hours.length === 2 && inQuietRange(localNow.minutes, schedule.quiet_hours)) {
+      log(`QUIET_HOURS ${schedule.quiet_hours.join('-')}`);
+      markSlot(state, slot.key, { status: 'skipped', reason: 'quiet_hours', posts: 0 });
+      await saveState(stateFile, state);
+      return { status: 'quiet', slot: slot.key, posts: 0 };
+    }
+  }
+
+  // Read recent channel posts (manual posts by the owner) so the bot does not repeat them.
+  await syncChannelPosts({
+    state,
+    token,
+    chatId,
+    channelUsername: String(profile.brand?.channel || '').trim().startsWith('@') ? profile.brand.channel : '',
+    baseUrl: env.TELEGRAM_API_BASE || 'https://api.telegram.org',
+    now,
+    log,
+  });
+
   const { candidates, stats } = await collectCandidates({
     profile,
     sources,
@@ -128,24 +207,14 @@ export async function runSlot({
   for (const error of stats.errors.slice(0, 5)) log(`  SOURCE_ERROR ${error.source} ${redact(error.error)}`);
 
   const dailyCap = Number(profile.schedule.max_posts_per_day);
-  const alreadyToday = publishedOnDate(state, slot.date).length;
-  if (alreadyToday >= dailyCap) {
-    log(`DAILY_CAP_REACHED ${alreadyToday}/${dailyCap}`);
-    markSlot(state, slot.key, { status: 'skipped', reason: 'daily_cap', posts: 0 });
-    await saveState(stateFile, state);
-    return { status: 'daily_cap', slot: slot.key, posts: 0 };
-  }
-
-  const maxQueue = Math.max(1, Number(maxCandidates) || Number(profile.diversity?.max_candidates) || 6);
-  const plan = planSlotQueue({ candidates, profile, state, date: slot.date, maxCandidates: maxQueue });
-  log(`PLAN queue=${plan.queue.length} skipped=${plan.skipped.length} week=${plan.week}`);
-  for (const item of plan.skipped.slice(0, 6)) log(`  PLAN_SKIP ${item.reason} | ${item.candidate.sourceName} | ${item.candidate.title.slice(0, 80)}`);
-
-  if (!plan.queue.length) {
-    markSlot(state, slot.key, { status: 'skipped', reason: 'no_candidate', posts: 0 });
-    await saveState(stateFile, state);
-    log('RESULT EMPTY reason=no_candidate');
-    return { status: 'empty', slot: slot.key, posts: 0 };
+  if (!alwaysMode) {
+    const alreadyToday = publishedOnDate(state, slot.date).length;
+    if (alreadyToday >= dailyCap) {
+      log(`DAILY_CAP_REACHED ${alreadyToday}/${dailyCap}`);
+      markSlot(state, slot.key, { status: 'skipped', reason: 'daily_cap', posts: 0 });
+      await saveState(stateFile, state);
+      return { status: 'daily_cap', slot: slot.key, posts: 0 };
+    }
   }
 
   const systemPrompt = buildSystemPrompt({ profile, rules, prompt });
@@ -186,14 +255,262 @@ export async function runSlot({
     return last;
   };
 
-  const maxPerSlot = Number(profile.schedule.max_posts_per_slot ?? 1);
+  // Always-on mode, step 1: event-first urgent news. Hot candidates wait a short settle window
+  // so the core event is chosen over a consequence and one post covers the whole event.
+  let urgentPublished = false;
+  let usableCandidates = candidates;
+  if (alwaysMode) {
+    const nowMs = Date.parse(now);
+    const storyIndex = Array.isArray(state.storyIndex) ? state.storyIndex : [];
+    const duplicateOfStory = (candidate) => {
+      const text = `${candidate.title ?? ''} ${candidate.summary ?? ''}`;
+      const tokens = candidate.tokens ?? significantTokens(text);
+      const urgency = candidate.urgency ?? urgencyOf(text);
+      const hit = isDuplicateStory(tokens, storyIndex, { minOverlap: 2, minNovelty: 2, text });
+      if (hit) return hit;
+      // A consequence-only item that shares the story is never posted on its own.
+      if (urgency.consequence > 0) return isDuplicateStory(tokens, storyIndex, { minOverlap: 2, minNovelty: 999, text });
+      return null;
+    };
+    const prepared = candidates.map((candidate) => ({
+      ...candidate,
+      tokens: significantTokens(`${candidate.title ?? ''} ${candidate.summary ?? ''}`),
+      urgency: urgencyOf(`${candidate.title ?? ''} ${candidate.summary ?? ''}`),
+    }));
+    const fresh = prepared.filter((candidate) => !duplicateOfStory(candidate));
+    const clusters = clusterCandidates(fresh);
+    const hotClusters = clusters.filter((cluster) => cluster.candidates.some((candidate) => candidate.urgency.hot));
+    let pending = Array.isArray(state.urgentPending) ? state.urgentPending : [];
+    pending = prunePending(mergePending(pending, hotClusters, now), now, 6);
+    // Drop pending clusters that a manual channel post (or an earlier story) already covered.
+    pending = pending.filter((entry) => (entry.candidates ?? []).some((candidate) => !duplicateOfStory(candidate)));
+    const settleMs = Math.max(0, Number(profile.urgent?.settle_minutes ?? 8)) * 60000;
+    const urgentHourlyCap = Number(profile.urgent?.hourly_cap ?? 3);
+    const stillPending = [];
+
+    for (const entry of pending) {
+      const age = nowMs - (Date.parse(entry.firstSeenAt ?? '') || nowMs);
+      if (age < settleMs) {
+        stillPending.push(entry);
+        log(`URGENT_WAITING age=${Math.round(age / 60000)}m items=${entry.candidates.length}`);
+        continue;
+      }
+      const core = pickCore(entry);
+      if (!core) {
+        log(`URGENT_DROP no_core items=${entry.candidates.length}`);
+        continue;
+      }
+      const urgentLastHour = (state.published ?? []).filter((item) => item.urgent && nowMs - (Date.parse(item.at ?? '') || 0) < 3600000).length;
+      if (urgentHourlyCap > 0 && urgentLastHour >= urgentHourlyCap) {
+        log('URGENT_SKIP hourly_cap');
+        continue;
+      }
+      log(`URGENT_CANDIDATE | ${core.sourceName} | ${core.title.slice(0, 90)} | cluster=${entry.candidates.length}`);
+      let article;
+      try {
+        const page = await fetchText(core.link, { redact });
+        article = extractArticle(page.text, core.title, page.url || core.link);
+      } catch (error) {
+        const fallback = articleFromSummary(core);
+        if (!fallback) {
+          log(`  URGENT_SKIP fetch_failed ${redact(error?.message ?? error)}`);
+          continue;
+        }
+        log(`  URGENT_FALLBACK_SUMMARY ${redact(error?.message ?? error)} | ${fallback.content.length} chars`);
+        article = fallback;
+      }
+      if (!article.content || article.content.length < 150) {
+        const fallback = articleFromSummary(core);
+        if (fallback) {
+          log(`  URGENT_FALLBACK_SUMMARY thin page | ${fallback.content.length} chars`);
+          article = fallback;
+        } else {
+          log(`  URGENT_SKIP thin ${article.content?.length ?? 0} chars`);
+          continue;
+        }
+      }
+      const relevant = gate(`${article.title} ${article.content}`);
+      if (!relevant.ok) {
+        log(`  URGENT_SKIP off_topic ${relevant.reason}`);
+        continue;
+      }
+      const verdict = profile.content.image === 'lead' ? imageVerdict(article.imageUrl, article.imageAlt) : { ok: false, reason: 'disabled' };
+      const imageUrl = verdict.ok ? article.imageUrl : '';
+      const userMessage = buildUserMessage({
+        profile,
+        source: core,
+        item: core,
+        article,
+        url: core.link,
+        now,
+        imageUrl,
+        maxAgeHours: profile.content.freshness_hours,
+      });
+      const otherTitles = entry.candidates
+        .filter((item) => item.link !== core.link)
+        .slice(0, 5)
+        .map((item) => `- ${item.title}`);
+      const urgentUser = [
+        userMessage,
+        '',
+        'این خبر فوری است: post_type را breaking بگذار.',
+        'نسبت‌دهی را دقیق نگه دار (مثلاً «به گزارش ...» یا «فلان رسانه اعلام کرد»)؛ اگر منبع گفته خبر غیررسمی یا تاییدنشده است همان را بگو و از خودت برچسب اضافه نکن.',
+        otherTitles.length
+          ? `تیترهای دیگر همین رویداد برای زمینه (اگر لازم بود پیامدها را در همان پست بیاور؛ پست جدا نساز):\n${otherTitles.join('\n')}`
+          : '',
+      ].filter(Boolean).join('\n');
+      const response = await callWriter(urgentUser);
+      if (response.kind !== 'ok') {
+        log(`  URGENT_SKIP model_failed ${response.kind}`);
+        continue;
+      }
+      const parsed = extractJson(response.content);
+      if (!parsed || parsed.decision === 'skip') {
+        log('  URGENT_SKIP model_skip');
+        continue;
+      }
+      parsed.post_type = 'breaking';
+      const ctx = {
+        profile,
+        rules,
+        url: core.link,
+        sourceName: core.sourceName,
+        imageUrl,
+        publishedAt: article.published || core.published,
+        now,
+        article,
+      };
+      let post = applyMechanicalFixes(parsed, { ...ctx, skipTitleTrim: true });
+      let qa = qaPost(post, ctx);
+      if (!qa.pass) {
+        log(`  URGENT_QA_FAILED ${qa.problems.join(',')} | one repair retry`);
+        const repaired = await callWriter(buildRepairMessage({ user: urgentUser, parsed: post, qa }));
+        const parsedRepair = repaired.kind === 'ok' ? extractJson(repaired.content) : null;
+        if (parsedRepair) {
+          parsedRepair.post_type = 'breaking';
+          const candidatePost = applyMechanicalFixes(parsedRepair, ctx);
+          const candidateQa = qaPost(candidatePost, ctx);
+          if (candidateQa.problems.length < qa.problems.length) {
+            post = candidatePost;
+            qa = candidateQa;
+          }
+        }
+      }
+      if (!qa.pass) {
+        log(`  URGENT_QA_FAILED ${qa.problems.join(',')} | score ${qa.score}/${qa.possible}`);
+        continue;
+      }
+      const entryOut = {
+        title: post.title,
+        category: post.category,
+        post_type: post.post_type,
+        importance: post.importance,
+        image_url: post.image_url || '',
+        source_url: post.source_url,
+        sourceId: core.sourceId,
+        sourceName: core.sourceName,
+        origin: core.origin,
+        lang: core.lang,
+        dedupe_key: post.dedupe_key,
+        sourceTitle: core.title,
+        sourcePublished: core.published,
+        writer: response.writer,
+        qa: { score: qa.score, possible: qa.possible },
+        urgent: true,
+      };
+      if (send && !noTelegram) {
+        try {
+          const dateLabel = profile.content.date_line ? formatJalaliDate(ctx.publishedAt || now, { timeZone: profile.timezone || 'Asia/Tehran' }) : '';
+          const sent = await sendTelegram(
+            {
+              ...post,
+              layout: profile.layout,
+              tone: profile.tone,
+              signature: profile.brand?.signature || '',
+              date: dateLabel,
+              image_url: post.image_url || '',
+            },
+            {
+              token,
+              chatId,
+              label,
+              baseUrl: env.TELEGRAM_API_BASE || 'https://api.telegram.org',
+            }
+          );
+          entryOut.messageId = sent.messageId;
+          entryOut.method = sent.method;
+          log(`  URGENT_SENT ${sent.method} message=${sent.messageId}`);
+        } catch (error) {
+          log(`  URGENT_SEND_FAILED ${redact(error?.message ?? error)}`);
+          continue;
+        }
+      } else {
+        log(`  URGENT_READY category=${post.category} | QA ${qa.score}/${qa.possible} | ${post.title}`);
+      }
+      const dir = resolve(outDir, slot.date, `urgent-${slot.slot.replace(':', '-')}`);
+      await mkdir(dir, { recursive: true });
+      await writeFile(resolve(dir, 'post.json'), `${JSON.stringify({ post, qa, meta: entryOut, mode }, null, 2)}\n`, 'utf8');
+      recordPublished(state, { ...entryOut, slot: slot.key, at: new Date().toISOString() });
+      for (const item of entry.candidates) markSeen(state, item.keys ?? [], { sourceId: item.sourceId, title: item.title, at: now });
+      addStoryIndex(state, { tokens: significantTokens(`${post.title} ${core.title}`), at: new Date().toISOString(), title: post.title, text: `${post.title} ${core.title}`, slot: slot.key });
+      urgentPublished = true;
+      break;
+    }
+
+    state.urgentPending = stillPending;
+    if (urgentPublished) {
+      markSlot(state, slot.key, { status: 'sent', posts: 1, reason: 'urgent', at: new Date().toISOString() });
+      pruneState(state, now);
+      await saveState(stateFile, state);
+      log(`RESULT POSTS 1 | slot ${slot.key} | urgent`);
+      return { status: 'sent', slot: slot.key, posts: [{ urgent: true }], urgent: true };
+    }
+    if (stillPending.length) {
+      markSlot(state, slot.key, { status: 'skipped', reason: 'urgent_waiting', posts: 0 });
+      pruneState(state, now);
+      await saveState(stateFile, state);
+      log('RESULT EMPTY reason=urgent_waiting');
+      return { status: 'empty', slot: slot.key, posts: 0, failure: 'urgent_waiting' };
+    }
+    const gateResult = alwaysOnGate(state, profile, now);
+    if (!gateResult.ok) {
+      log(`ALWAYS_SKIP ${gateResult.reason}`);
+      markSlot(state, slot.key, { status: 'skipped', reason: gateResult.reason, posts: 0 });
+      await saveState(stateFile, state);
+      return { status: 'empty', slot: slot.key, posts: 0, failure: gateResult.reason };
+    }
+    usableCandidates = [];
+    for (const candidate of candidates) {
+      const tokens = significantTokens(`${candidate.title ?? ''} ${candidate.summary ?? ''}`);
+      if (duplicateOfStory({ ...candidate, tokens })) {
+        log(`  PLAN_SKIP story_duplicate | ${candidate.sourceName} | ${candidate.title.slice(0, 80)}`);
+        markSeen(state, candidate.keys ?? [], { sourceId: candidate.sourceId, title: candidate.title, at: now });
+        continue;
+      }
+      usableCandidates.push(candidate);
+    }
+  }
+
+  const maxQueue = Math.max(1, Number(maxCandidates) || Number(profile.diversity?.max_candidates) || 6);
+  const plan = planSlotQueue({ candidates: usableCandidates, profile, state, date: slot.date, maxCandidates: maxQueue, relaxed: alwaysMode });
+  log(`PLAN queue=${plan.queue.length} skipped=${plan.skipped.length} week=${plan.week}`);
+  for (const item of plan.skipped.slice(0, 6)) log(`  PLAN_SKIP ${item.reason} | ${item.candidate.sourceName} | ${item.candidate.title.slice(0, 80)}`);
+
+  if (!plan.queue.length) {
+    markSlot(state, slot.key, { status: 'skipped', reason: 'no_candidate', posts: 0 });
+    await saveState(stateFile, state);
+    log('RESULT EMPTY reason=no_candidate');
+    return { status: 'empty', slot: slot.key, posts: 0, failure: 'no_candidate' };
+  }
+
+  const maxPerSlot = alwaysMode ? 1 : Number(profile.schedule.max_posts_per_slot ?? 1);
   const posts = [];
   let attempts = 0;
   let lastFailure = '';
 
   for (const candidate of plan.queue) {
     if (posts.length >= maxPerSlot) break;
-    if (publishedOnDate(state, slot.date).length >= dailyCap) break;
+    if (!alwaysMode && publishedOnDate(state, slot.date).length >= dailyCap) break;
     attempts += 1;
     log(`ATTEMPT ${attempts} | ${candidate.sourceName} | ${candidate.title.slice(0, 90)}`);
 
@@ -212,14 +529,25 @@ export async function runSlot({
         const page = await fetchText(candidate.link, { redact });
         article = extractArticle(page.text, candidate.title, page.url || candidate.link);
       } catch (error) {
-        log(`  SKIP fetch_failed ${redact(error?.message ?? error)}`);
-        continue;
+        const fallback = articleFromSummary(candidate);
+        if (!fallback) {
+          log(`  SKIP fetch_failed ${redact(error?.message ?? error)}`);
+          continue;
+        }
+        log(`  FALLBACK_SUMMARY ${redact(error?.message ?? error)} | ${fallback.content.length} chars`);
+        article = fallback;
       }
     }
     if (!article.content || article.content.length < 150) {
-      log(`  SKIP thin ${article.content?.length ?? 0} chars`);
-      markSeen(state, candidate.keys, { sourceId: candidate.sourceId, title: candidate.title, at: now });
-      continue;
+      const fallback = article.inline ? null : articleFromSummary(candidate);
+      if (fallback) {
+        log(`  FALLBACK_SUMMARY thin page | ${fallback.content.length} chars`);
+        article = fallback;
+      } else {
+        log(`  SKIP thin ${article.content?.length ?? 0} chars`);
+        markSeen(state, candidate.keys, { sourceId: candidate.sourceId, title: candidate.title, at: now });
+        continue;
+      }
     }
 
     const relevant = gate(`${article.title} ${article.content}`);
@@ -316,8 +644,16 @@ export async function runSlot({
 
     if (send && !noTelegram) {
       try {
+        const dateLabel = profile.content.date_line ? formatJalaliDate(ctx.publishedAt || now, { timeZone: profile.timezone || 'Asia/Tehran' }) : '';
         const sent = await sendTelegram(
-          { ...post, layout: profile.layout, tone: profile.tone, image_url: post.image_url || '' },
+          {
+            ...post,
+            layout: profile.layout,
+            tone: profile.tone,
+            signature: profile.brand?.signature || '',
+            date: dateLabel,
+            image_url: post.image_url || '',
+          },
           {
             token,
             chatId,
@@ -343,6 +679,7 @@ export async function runSlot({
     log(`  OUTBOX ${dir}`);
 
     recordPublished(state, { ...entry, slot: slot.key, at: new Date().toISOString() });
+    addStoryIndex(state, { tokens: significantTokens(`${post.title} ${candidate.title}`), at: new Date().toISOString(), title: post.title, text: `${post.title} ${candidate.title}`, slot: slot.key });
     markSeen(state, candidate.keys, { sourceId: candidate.sourceId, title: candidate.title, at: now });
     posts.push(entry);
   }
@@ -396,6 +733,7 @@ function parseArgs(argv) {
     outDir: option('--out', 'results'),
     trigger: option('--trigger', process.env.GITHUB_EVENT_NAME === 'schedule' ? 'schedule' : process.env.GITHUB_EVENT_NAME === 'repository_dispatch' ? 'dispatch' : 'manual'),
     externalTick: flag('--external-tick') || process.env.EXTERNAL_TICK === 'true',
+    alwaysOn: flag('--always-on') || process.env.ALWAYS_ON === 'true',
     ownerPath: option('--owner', 'data/owner.json'),
   };
 }
