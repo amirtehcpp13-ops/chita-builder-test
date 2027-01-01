@@ -2,9 +2,22 @@ import { canonicalEqual, canonicalOrEmpty, contentHash, freshness } from './norm
 import { POST_TYPES, VERIFICATIONS, effectivePostTypes } from './profile.mjs';
 import { normalizeLayout } from './layouts.mjs';
 
-const TITLE_STOPWORDS = new Set(['و', 'یا', 'با', 'از', 'به', 'در', 'برای', 'که', 'تا', 'بر', 'این', 'آن', 'اما', 'ولی', 'هم', 'را', 'رو']);
+const TITLE_STOPWORDS = new Set([
+  'و', 'یا', 'با', 'از', 'به', 'در', 'برای', 'که', 'تا', 'بر', 'این', 'آن', 'اما', 'ولی', 'هم', 'را', 'رو',
+  'سال', 'ماه', 'هفته', 'روز', 'ساعت', 'دقیقه', 'ثانیه', 'نسبت', 'پی', 'حال', 'صورت', 'آستانه', 'میان',
+  'بین', 'برابر', 'طی', 'پس', 'پیش', 'درباره', 'باره', 'مورد', 'حین', 'جهت', 'دلیل', 'عنوان', 'میزان',
+  'حدود', 'بیشتر', 'کمتر', 'بسیار', 'خیلی', 'فقط', 'نیز', 'خبرساز', 'جنجال‌ساز', 'بحران‌ساز',
+]);
+const TITLE_DANGLING_PAIRS = new Set([
+  'در سال', 'در ماه', 'در هفته', 'در روز', 'در پی', 'پس از', 'پیش از', 'به دلیل', 'به دنبال', 'با هدف',
+  'در حال', 'در میان', 'در برابر', 'نسبت به', 'تا پایان', 'در آستانه', 'در مورد', 'در باره', 'به گزارش',
+  'به نقل', 'از جمله', 'در نتیجه', 'در پاسخ', 'در واکنش', 'در این', 'در آن', 'در طول', 'در مجموع',
+  'در نهایت', 'در ابتدا', 'در ادامه', 'در بخش', 'در سطح', 'در زمینه', 'در راستای', 'در قالب', 'در چارچوب',
+  'در حد', 'در حدود', 'به عنوان', 'به صورت', 'به شکل', 'به همراه', 'به علت', 'با وجود', 'با توجه',
+]);
 const TITLE_QUESTION_OPEN = /^(?:آیا|چرا|چطور|چگونه)(?:\s|$)/u;
-// A title that stops on a connector, a bare number or a plural/ezafe suffix («موشک‌های») is cut mid-phrase.
+// A title that stops on a connector, a bare number, a prepositional phrase («در سال») or a
+// plural/ezafe/predicate suffix («موشک‌های»، «خبرساز») is cut mid-phrase.
 function titleWordDangling(word) {
   const clean = String(word ?? '').replace(/[.,،؛:!؟?"'»«]/gu, '').trim();
   if (!clean) return true;
@@ -14,9 +27,19 @@ function titleWordDangling(word) {
   if (/(?:ها|های|هایی|هایم|هایت|هایش)$/.test(bare)) return true;
   return false;
 }
+function titleDangling(title) {
+  const words = String(title ?? '').trim().split(/\s+/).filter(Boolean);
+  if (!words.length) return true;
+  if (titleWordDangling(words.at(-1))) return true;
+  if (words.length >= 2) {
+    const pair = words.slice(-2).map((word) => word.replace(/[.,،؛:!؟?"'»«]/gu, '')).join(' ');
+    if (TITLE_DANGLING_PAIRS.has(pair)) return true;
+  }
+  return false;
+}
 const WHY_LABEL = /چرا[\s\u200c]+مهم(?:[\s\u200c]+است|[\s\u200c]*ه)?[ \t]*[:：]/u;
 // Fixed "importance" templates that make every post end the same way.
-const WHY_TEMPLATE = /(?:اهمیت این (?:خبر|موضوع|تحول|ماجرا|اتفاق|رویداد|تصمیم|توافق)|این (?:خبر|موضوع|تحول|توافق|تصمیم|اتحاد|رخداد) (?:به این دلیل|از این جهت|از این رو|بدین دلیل|به همین دلیل|برای (?:شما|مخاطب|ما|همه)) مهم|این [\u0600-\u06FF\u200c]+(?: [\u0600-\u06FF\u200c]+){0,2} برای (?:شما|مخاطب|ما|همه) مهم (?:است|ه) (?:چون|که|زیرا|چراکه|از این رو که|به این دلیل که))/u;
+const WHY_TEMPLATE = /(?:اهمیت این (?:خبر|موضوع|تحول|ماجرا|اتفاق|رویداد|تصمیم|توافق)|این (?:خبر|موضوع|تحول|توافق|تصمیم|اتحاد|رخداد) (?:به این دلیل|از این جهت|از این رو|بدین دلیل|به همین دلیل|به دلیل|برای (?:شما|مخاطب|ما|همه))|این (?:اتفاقات|تحولات|رویدادها|خبرها) به دلیل [^.!؟\n]{0,100}(?:اهمیت دارد|مهم (?:است|ه))|این (?:خبر|موضوع|تحول|ماجرا|اتفاق|رویداد)[^.!؟\n]{0,90}?برای (?:شما|مخاطب|ما|همه) مهم (?:است|ه)|این [\u0600-\u06FF\u200c]+(?: [\u0600-\u06FF\u200c]+){0,2} برای (?:شما|مخاطب|ما|همه) مهم (?:است|ه) (?:چون|که|زیرا|چراکه|از این رو که|به این دلیل که))/u;
 // Formal verb forms that break the fully colloquial energetic tone.
 const FORMAL_VERB = /(?:^|[\s،؛])(?:است|هستند|شده‌اند|می‌کنند|می‌دهند|می‌گویند|دارند|خواهد|می‌شود|نمی‌شود|می‌گیرد|بگیرد|کند|کنند)(?=[\s.!؟،؛:]|$)/u;
 const DEFAULT_WHY_CUES = /(مهمه|مهم است|مهم اینه|اهمیت|اهمیتش|نکته مهم|نکته اینجاست|از این جهت|به همین دلیل|به همین خاطر|به این ترتیب|از این رو|با این کار|این یعنی|در نتیجه|نشان می‌دهد|نشان می‌دهد که|نشان‌دهنده|اثرش|اثر این|تأثیر|تاثیر|پیامد|نتیجه‌اش|نتیجه اینه|برای مخاطب|در عمل|در واقع|یعنی|کاربرد|کاربردی|مناسب|کمک می‌کند|کمک می‌کنه|اجازه می‌دهد|اجازه می‌ده|می‌تواند|می‌توانند|می‌توانید|می‌تونید|می‌تونن|می‌تونه|می‌شود|برای جلوگیری|برای کاهش|به خطر|تهدید می‌کند|خطر جدی|پیامدهای)/u;
@@ -33,7 +56,8 @@ export const QA_HINTS = {
   verification_enum: 'verification باید یکی از official، reported، rumor یا unverified باشد.',
   title_words: 'تیتر را کوتاه‌تر کن تا از سقف کلمات پروفایل بیشتر نشود و فعل و بخش اصلی خبر بماند.',
   title_clean: 'تیتر بدون Markdown، بدون علامت سؤال یا نقطه انتهایی و بدون عبارت ممنوع باشد.',
-  title_complete: 'تیتر باید یک جمله کامل خبری باشد، نه سؤال و نه نیمه‌کاره؛ روی کلمه‌های اضافه‌دار یا ناقص مثل «موشک‌های» یا «برنامه‌های» تمام نشود و جمله را کامل کن.',
+  title_complete: 'تیتر باید یک جمله کامل خبری باشد، نه سؤال و نه نیمه‌کاره؛ روی کلمه‌های اضافه‌دار یا ناقص مثل «موشک‌های»، «برنامه‌های»، «در سال» یا «خبرساز» تمام نشود و جمله را با فعل و معنای کامل بازنویسی کن.',
+  retrospective_framing: 'این گزارش دربارهٔ رویداد گذشته است؛ تیتر باید با تصریح به گذشته و زاویهٔ تازه نوشته شود (مثلاً «روایت تازه از ...» یا «جزئیات تازه از ...») و خبر امروز جا نزند.',
   body_paragraphs: 'بدنه را به دو تا سه پاراگراف با یک خط خالی بین آن‌ها تقسیم کن.',
   why: 'اهمیت یا پیامد خبر را در دل پاراگراف آخر و با جمله‌بندی طبیعی بگو؛ از الگوی ثابت «اهمیت این خبر ...» یا «این خبر به این دلیل مهم است» استفاده نکن.',
   why_style: 'اهمیت خبر را در دل پاراگراف آخر و با جمله‌بندی طبیعی و متنوع بگو؛ الگوی ثابت «اهمیت این خبر در ... است» یا «این خبر به این دلیل مهم است» را کنار بگذار.',
@@ -175,9 +199,8 @@ export function trimTitle(value, max = 12) {
     count += weight;
   }
   if (!kept.length) kept.push(words[0]);
-  // Never end a trimmed title on a dangling connector, bare number or a cut plural/ezafe phrase.
-  const dangling = (word) => titleWordDangling(word);
-  while (kept.length > 1 && dangling(kept[kept.length - 1])) kept.pop();
+  // Never end a trimmed title on a dangling connector, bare number, prepositional phrase or cut plural.
+  while (kept.length > 1 && titleDangling(kept.join(' '))) kept.pop();
   return kept.join(' ').replace(/[.,،؛:!؟?]+$/u, '').trim();
 }
 
@@ -307,11 +330,26 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
     if (typeof next[key] === 'string') next[key] = next[key].trim();
   }
   if (next.decision !== 'publish') return next;
+  // A retrospective piece is never breaking news; keep it in the normal standard shape.
+  if (ctx.retrospective) {
+    next.post_type = 'standard';
+    if (typeof next.title === 'string') next.title = next.title.replace(/^🚨\s*/u, '');
+  }
+  // The source link is always the input URL, whatever the model wrote.
+  if (url) next.source_url = url;
+  // A permitted lead image is used mechanically; the model often forgets to copy the URL.
+  const layoutId = normalizeLayout(profile.layout);
+  if (imageUrl && content.image === 'lead') {
+    if (layoutId === 'deep') next.image_url = '';
+    else if (!next.image_url || next.image_url !== imageUrl) next.image_url = imageUrl;
+  }
 
   const maxTitle = Number(rules.title?.max_words || content.title_max_words || 12);
   // First draft keeps the model's title untouched so QA can send it back for a proper rewrite
   // instead of silently chopping the end of the sentence. The repair pass trims as a last resort.
-  const rawTitle = String(next.title ?? '').replace(/\*\*/g, ' ').replace(/\s+/g, ' ').trim();
+  const rawTitle = String(next.title ?? '').replace(/\*\*/g, ' ').replace(/\p{Extended_Pictographic}/gu, '').replace(/\s+/g, ' ').trim();
+  // First draft keeps the model's title untouched so QA can send it back for a proper rewrite
+  // instead of silently chopping the end of the sentence. The repair pass trims as a last resort.
   next.title = ctx.skipTitleTrim === true ? rawTitle : trimTitle(rawTitle, maxTitle);
   next.title = next.title.replace(/\p{Extended_Pictographic}/gu, '').replace(/[ \t]{2,}/g, ' ').trim();
   // Breaking posts always open with a siren so they stand out in the channel feed.
@@ -395,6 +433,9 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
       const bridge = profile.tone === 'casual' || profile.tone === 'energetic' ? 'یعنی ' : '';
       const rewritten = last
         .replace(/^\s*این [^.!؟\n]{1,45}?(?:برای (?:شما|مخاطب|ما|همه) )?مهم (?:است|ه) (?:چون|که|زیرا|چراکه|از این رو که|به این دلیل که)\s*/u, bridge)
+        .replace(/^\s*این (?:خبر|موضوع|تحول|ماجرا|اتفاق|رویداد) به دلیل ([^.!؟\n]+?) برای (?:شما|مخاطب|ما|همه) مهم (?:است|ه)\.?\s*/u, (_match, cause) => `${bridge}${cause.trim()}. `)
+        .replace(/^\s*این (?:خبر|موضوع|تحول|ماجرا|اتفاق|رویداد) به دلیل ([^.!؟\n]+?) مهم (?:است|ه)\.?\s*/u, (_match, cause) => `${bridge}${cause.trim()}. `)
+        .replace(/^\s*این (?:اتفاقات|تحولات|رویدادها|خبرها) به دلیل ([^.!؟\n]+?) (?:برای (?:شما|مخاطب|ما|همه) )?(?:اهمیت دارد|مهم (?:است|ه))\.?\s*/u, (_match, cause) => `${bridge}${cause.trim()}. `)
         .replace(/^\s*اهمیت این (?:خبر|موضوع|تحول|ماجرا|اتفاق|رویداد) (?:در این است که|در این است|در آن است که|در آن است|در|این است که|این است)\s*/u, bridge);
       if (rewritten !== last) {
         parts[parts.length - 1] = rewritten;
@@ -511,7 +552,7 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
 }
 
 export function qaPost(parsed, context = {}) {
-  const { profile = {}, rules = {}, url = '', imageUrl = '', article = {} } = context;
+  const { profile = {}, rules = {}, url = '', imageUrl = '', article = {}, retrospective = false } = context;
   const content = profile.content ?? {};
   const checks = [];
   const add = (name, ok, detail = '', hard = true) => checks.push({ name, ok: Boolean(ok), detail, hard });
@@ -580,13 +621,16 @@ export function qaPost(parsed, context = {}) {
   const bannedHit = (text) => banned.find((phrase) => String(text).includes(phrase)) || '';
   add('title_words', words > 0 && words <= maxWords, `${words}/${maxWords}`);
   add('title_clean', title.length > 0 && !/\*\*/.test(title) && !/[.?!؟]\s*$/.test(title) && !bannedHit(title));
-  const lastWord = title.split(/\s+/).filter(Boolean).at(-1)?.replace(/[.,،؛:!؟?"'»«]/gu, '') ?? '';
   add(
     'title_complete',
     title.length > 0 &&
       !(rules.title?.forbid_question !== false && TITLE_QUESTION_OPEN.test(title)) &&
-      !titleWordDangling(lastWord)
+      !titleDangling(title)
   );
+  if (retrospective) {
+    const framed = /(?:تازه|افشا|روایت|جزئیات|گزارش|اسناد|سند|چگونه|چرا|بررسی|تحلیل|گذشته|پیشین|سال|پس از|در جریان|پرده|پشت|مستند|مصاحبه|خاطرات|اعتراف|بازخوانی|نگاهی)/u.test(title);
+    add('retrospective_framing', framed);
+  }
 
   const persianLetters = (text) => (String(text).match(/[\u0600-\u06FF]/g) || []).length;
   const latinLetters = (text) => (String(text).match(/[A-Za-z]/g) || []).length;
@@ -726,7 +770,7 @@ export function buildRepairMessage({ user, parsed, qa }) {
     const detail = failedCheck(name)?.detail || '';
     if (name === 'title_words' && /^\d+\/\d+$/.test(detail)) {
       const [words, max] = detail.split('/');
-      return `- title_words (${detail}): تیتر الان ${words} کلمه است و سقف ${max} کلمه است؛ تیتر را کامل و کوتاه‌تر بازنویسی کن، نه با بریدن وسط جمله.`;
+      return `- title_words (${detail}): تیتر الان ${words} کلمه است و سقف ${max} کلمه است؛ تیتر را با جملهٔ کامل و با حفظ فعل بازنویسی کن، نه با حذف کلمهٔ آخر یا بریدن وسط جمله (مثلاً «خبرساز شد» یا «در سال» را ناقص رها نکن).`;
     }
     if (name === 'length' && /^\d+\/\d+$/.test(detail)) {
       const [size, max] = detail.split('/');
