@@ -248,12 +248,9 @@ export function coreScore(candidate) {
 }
 
 export function pickCore(cluster) {
-  const hot = (cluster.candidates ?? []).filter((candidate) => {
-    const urgency = candidate.urgency ?? urgencyOf(`${candidate.title ?? ''} ${candidate.summary ?? ''}`);
-    if (!urgency.hot) return false;
-    // The event must be in the headline, not only in the summary.
-    return urgencyOf(candidate.title ?? '').hot;
-  });
+  // Hotness is decided by the headline only: a minor-context word in the summary (like «says»)
+  // must not disqualify a confirmed core headline such as «U.S. and Israel launch major strikes on Iran».
+  const hot = (cluster.candidates ?? []).filter((candidate) => urgencyOf(candidate.title ?? '').hot);
   if (!hot.length) return null;
   return [...hot].sort((a, b) => coreScore(b) - coreScore(a))[0];
 }
