@@ -344,7 +344,9 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
     else if (!next.image_url || next.image_url !== imageUrl) next.image_url = imageUrl;
   }
 
-  const maxTitle = Number(rules.title?.max_words || content.title_max_words || 12);
+  const baseMaxTitle = Number(rules.title?.max_words || content.title_max_words || 12);
+  // Breaking headlines get one extra word so a final verb is never chopped off just to hit the limit.
+  const maxTitle = next.post_type === 'breaking' ? baseMaxTitle + 1 : baseMaxTitle;
   // First draft keeps the model's title untouched so QA can send it back for a proper rewrite
   // instead of silently chopping the end of the sentence. The repair pass trims as a last resort.
   const rawTitle = String(next.title ?? '').replace(/\*\*/g, ' ').replace(/\p{Extended_Pictographic}/gu, '').replace(/\s+/g, ' ').trim();
@@ -589,6 +591,7 @@ export function qaPost(parsed, context = {}) {
   const body = String(parsed.body ?? '').trim();
   const quote = String(parsed.quote ?? '').trim();
   const type = parsed.post_type;
+  const effectiveMaxWords = type === 'breaking' ? maxWords + 1 : maxWords;
   const bounds = effectivePostTypes(content, profile.layout)[type];
 
   add(
@@ -619,7 +622,7 @@ export function qaPost(parsed, context = {}) {
   const words = countTitleWords(type === 'breaking' ? title.replace(/^🚨\s*/u, '') : title);
   const banned = Array.isArray(rules.banned_phrases) ? rules.banned_phrases.filter(Boolean) : [];
   const bannedHit = (text) => banned.find((phrase) => String(text).includes(phrase)) || '';
-  add('title_words', words > 0 && words <= maxWords, `${words}/${maxWords}`);
+  add('title_words', words > 0 && words <= effectiveMaxWords, `${words}/${effectiveMaxWords}`);
   add('title_clean', title.length > 0 && !/\*\*/.test(title) && !/[.?!؟]\s*$/.test(title) && !bannedHit(title));
   add(
     'title_complete',
