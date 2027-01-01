@@ -30,6 +30,7 @@ import {
   clusterCandidates,
   coreScore,
   isDuplicateStory,
+  isPreEvent,
   isRetrospective,
   mergePending,
   pickCore,
@@ -301,9 +302,21 @@ export async function runSlot({
       }
       const titleUrgency = urgencyOf(candidate.title ?? '');
       const urgency = urgencyOf(text);
+      // Planning/meeting stories are pre-event details. If the event itself is already in the
+      // story index (e.g. the strikes on Iran were published), drop the old planning story.
+      const preEvent = isPreEvent(candidate.title ?? '');
+      if (preEvent) {
+        const tokensForPre = significantTokens(text);
+        const related = isDuplicateStory(tokensForPre, storyIndex, { minOverlap: 2, minNovelty: 999, text });
+        if (related) {
+          log(`  SKIP pre_event_old | ${candidate.sourceName} | ${candidate.title.slice(0, 80)}`);
+          markSeen(state, candidate.keys ?? [], { sourceId: candidate.sourceId, title: candidate.title, at: now });
+          continue;
+        }
+      }
       // Breaking news is decided by the headline: the event word must be in the title, and minor
       // contexts or retrospectives mentioned only in the summary must not cancel a real headline.
-      urgency.hot = retro.retrospective ? false : titleUrgency.hot;
+      urgency.hot = retro.retrospective || preEvent ? false : titleUrgency.hot;
       urgency.minor = titleUrgency.minor;
       urgency.retrospective = retro.retrospective;
       prepared.push({ ...candidate, tokens: significantTokens(text), urgency, retrospective: retro.retrospective });
