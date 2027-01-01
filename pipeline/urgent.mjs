@@ -138,6 +138,19 @@ export function isRetrospective(text) {
   return RETROSPECTIVE_PATTERNS.some((pattern) => pattern.test(value));
 }
 
+// Planning/meeting stories describe what happened BEFORE an event. Once the event itself has
+// been published (e.g. the strikes on Iran), such a pre-event detail is old news and must not
+// come out as a fresh breaking post.
+const PRE_EVENT_PATTERNS = [
+  /\b(?:planned|planning|plans|discussed|meeting|met|decided|agreed|ahead of|before the|prior to|prepared|preparation|weighed|considered)\b/i,
+  /(?:برنامه‌ریزی|برنامه ریزی|هماهنگ شده|در دیدار|در نشست|در جلسه|دیدار .* (?:برنامه|هماهنگ)|پیش از|قبل از|در آستانه|آماده‌سازی|بررسی کرد)/u,
+];
+
+export function isPreEvent(text) {
+  const value = String(text ?? '');
+  return PRE_EVENT_PATTERNS.some((pattern) => pattern.test(value));
+}
+
 // A retrospective piece is worth keeping only when it carries new reporting (documents, secrets,
 // interviews, a fresh explanation). Pure anniversary/commemoration pieces are dropped.
 const RETROSPECTIVE_NEWS_PATTERNS = [
@@ -167,9 +180,11 @@ export function urgencyOf(text) {
   for (const keyword of CONSEQUENCE_KEYWORDS) if (keywordHit(normalized, keyword)) consequence += 1;
   const minor = MINOR_PATTERNS.some((pattern) => pattern.test(normalized));
   const retrospective = isRetrospective(text);
-  // A headline that is explicitly a consequence («در پی حمله…»، «پس از…») is not the core event.
-  const hot = major > 0 && !minor && !retrospective && consequence === 0;
-  return { core, major, consequence, minor, retrospective, hot };
+  const preEvent = isPreEvent(text);
+  // A headline that is explicitly a consequence («در پی حمله…»، «پس از…») or a pre-event planning
+  // detail is not the core event.
+  const hot = major > 0 && !minor && !retrospective && !preEvent && consequence === 0;
+  return { core, major, consequence, minor, retrospective, preEvent, hot };
 }
 
 export function overlapCount(left, right) {
