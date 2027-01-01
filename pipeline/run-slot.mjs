@@ -28,10 +28,13 @@ import { formatJalaliDate } from './jalali.mjs';
 import {
   addStoryIndex,
   clusterCandidates,
+  coreScore,
   isDuplicateStory,
+  isRetrospective,
   mergePending,
   pickCore,
   prunePending,
+  retrospectiveValue,
   significantTokens,
   urgencyOf,
 } from './urgent.mjs';
@@ -143,6 +146,9 @@ export async function runSlot({
   }
 
   const state = await loadState(stateFile);
+  const previousTickAt = state.lastTickAt || '';
+  const tickGapMs = previousTickAt ? Date.parse(now) - Date.parse(previousTickAt) : Infinity;
+  state.lastTickAt = now;
   if (isSlotSettled(state, slot.key) && !force) {
     log(`SLOT_ALREADY_DONE ${slot.key}`);
     return { status: 'already_done', slot: slot.key };
@@ -255,8 +261,10 @@ export async function runSlot({
     return last;
   };
 
-  // Always-on mode, step 1: event-first urgent news. Hot candidates wait a short settle window
-  // so the core event is chosen over a consequence and one post covers the whole event.
+  // Always-on mode, step 1: event-first urgent news. When ticks are frequent (external clock),
+  // hot clusters wait a short settle window; when GitHub throttles ticks (gap > 15 min), the core
+  // event is published immediately so breaking news is not delayed by 45 minutes.
+  const posts = [];
   let urgentPublished = false;
   let usableCandidates = candidates;
   if (alwaysMode) {
@@ -272,26 +280,56 @@ export async function runSlot({
       if (urgency.consequence > 0) return isDuplicateStory(tokens, storyIndex, { minOverlap: 2, minNovelty: 999, text });
       return null;
     };
-    const prepared = candidates.map((candidate) => ({
-      ...candidate,
-      tokens: significantTokens(`${candidate.title ?? ''} ${candidate.summary ?? ''}`),
-      urgency: urgencyOf(`${candidate.title ?? ''} ${candidate.summary ?? ''}`),
-    }));
+    const prepared = [];
+    for (const candidate of candidates) {
+      const text = `${candidate.title ?? ''} ${candidate.summary ?? ''}`;
+      const retro = retrospectiveValue(candidate.title ?? '', candidate.summary ?? '');
+      if (retro.retrospective && !retro.keep) {
+        log(`  SKIP retrospective | ${candidate.sourceName} | ${candidate.title.slice(0, 80)}`);
+        markSeen(state, candidate.keys ?? [], { sourceId: candidate.sourceId, title: candidate.title, at: now });
+        continue;
+      }
+      if (retro.retrospective && retro.keep) {
+        log(`  KEEP retrospective (new angle) | ${candidate.sourceName} | ${candidate.title.slice(0, 80)}`);
+      }
+      const titleUrgency = urgencyOf(candidate.title ?? '');
+      const urgency = urgencyOf(text);
+      // Breaking news is decided by the headline: the event word must be in the title, and minor
+      // contexts or retrospectives mentioned only in the summary must not cancel a real headline.
+      urgency.hot = retro.retrospective ? false : titleUrgency.hot;
+      urgency.minor = titleUrgency.minor;
+      urgency.retrospective = retro.retrospective;
+      prepared.push({ ...candidate, tokens: significantTokens(text), urgency, retrospective: retro.retrospective });
+    }
     const fresh = prepared.filter((candidate) => !duplicateOfStory(candidate));
     const clusters = clusterCandidates(fresh);
-    const hotClusters = clusters.filter((cluster) => cluster.candidates.some((candidate) => candidate.urgency.hot));
+    const hotClusters = clusters
+      .map((cluster) => ({ cluster, core: pickCore(cluster) }))
+      .filter((item) => item.core);
     let pending = Array.isArray(state.urgentPending) ? state.urgentPending : [];
-    pending = prunePending(mergePending(pending, hotClusters, now), now, 6);
+    pending = prunePending(mergePending(pending, hotClusters.map((item) => item.cluster), now), now, 6);
     // Drop pending clusters that a manual channel post (or an earlier story) already covered.
     pending = pending.filter((entry) => (entry.candidates ?? []).some((candidate) => !duplicateOfStory(candidate)));
     const settleMs = Math.max(0, Number(profile.urgent?.settle_minutes ?? 8)) * 60000;
+    const effectiveSettleMs = tickGapMs <= 15 * 60000 ? settleMs : 0;
     const urgentHourlyCap = Number(profile.urgent?.hourly_cap ?? 3);
-    const stillPending = [];
+    const remainingPending = [];
+    // Publish the most important core event first (e.g. «آمریکا و اسرائیل حملات گسترده به ایران را آغاز کردند»
+    // before a single-source report about an assassination or explosions heard).
+    pending = [...pending].sort((a, b) => {
+      const coreA = pickCore(a);
+      const coreB = pickCore(b);
+      return (coreB ? coreScore(coreB) : -1) - (coreA ? coreScore(coreA) : -1);
+    });
 
     for (const entry of pending) {
+      if (urgentPublished) {
+        remainingPending.push(entry);
+        continue;
+      }
       const age = nowMs - (Date.parse(entry.firstSeenAt ?? '') || nowMs);
-      if (age < settleMs) {
-        stillPending.push(entry);
+      if (age < effectiveSettleMs) {
+        remainingPending.push(entry);
         log(`URGENT_WAITING age=${Math.round(age / 60000)}m items=${entry.candidates.length}`);
         continue;
       }
@@ -303,6 +341,7 @@ export async function runSlot({
       const urgentLastHour = (state.published ?? []).filter((item) => item.urgent && nowMs - (Date.parse(item.at ?? '') || 0) < 3600000).length;
       if (urgentHourlyCap > 0 && urgentLastHour >= urgentHourlyCap) {
         log('URGENT_SKIP hourly_cap');
+        remainingPending.push(entry);
         continue;
       }
       log(`URGENT_CANDIDATE | ${core.sourceName} | ${core.title.slice(0, 90)} | cluster=${entry.candidates.length}`);
@@ -354,10 +393,9 @@ export async function runSlot({
         userMessage,
         '',
         'این خبر فوری است: post_type را breaking بگذار.',
+        `تیتر اصلی منبع (تیتر پست باید دقیقاً همین خبر را به فارسی و کامل بگوید، نه یک جزئیات حاشیه‌ای): ${core.title}`,
+        'تیتر و بدنهٔ پست باید دقیقاً دربارهٔ همین خبر اصلی باشد؛ تیترهای زمینه یا جزئیات مثل «صدای انفجار» را موضوع اصلی پست نکن.',
         'نسبت‌دهی را دقیق نگه دار (مثلاً «به گزارش ...» یا «فلان رسانه اعلام کرد»)؛ اگر منبع گفته خبر غیررسمی یا تاییدنشده است همان را بگو و از خودت برچسب اضافه نکن.',
-        otherTitles.length
-          ? `تیترهای دیگر همین رویداد برای زمینه (اگر لازم بود پیامدها را در همان پست بیاور؛ پست جدا نساز):\n${otherTitles.join('\n')}`
-          : '',
       ].filter(Boolean).join('\n');
       const response = await callWriter(urgentUser);
       if (response.kind !== 'ok') {
@@ -453,42 +491,35 @@ export async function runSlot({
       recordPublished(state, { ...entryOut, slot: slot.key, at: new Date().toISOString() });
       for (const item of entry.candidates) markSeen(state, item.keys ?? [], { sourceId: item.sourceId, title: item.title, at: now });
       addStoryIndex(state, { tokens: significantTokens(`${post.title} ${core.title}`), at: new Date().toISOString(), title: post.title, text: `${post.title} ${core.title}`, slot: slot.key });
+      posts.push({ urgent: true, title: post.title, category: post.category, messageId: entryOut.messageId });
       urgentPublished = true;
-      break;
     }
 
-    state.urgentPending = stillPending;
-    if (urgentPublished) {
-      markSlot(state, slot.key, { status: 'sent', posts: 1, reason: 'urgent', at: new Date().toISOString() });
-      pruneState(state, now);
-      await saveState(stateFile, state);
-      log(`RESULT POSTS 1 | slot ${slot.key} | urgent`);
-      return { status: 'sent', slot: slot.key, posts: [{ urgent: true }], urgent: true };
-    }
-    if (stillPending.length) {
+    state.urgentPending = remainingPending;
+    // With a real 10-minute clock, keep the settle window: do not let a normal post jump ahead
+    // of a hot cluster that is still waiting for its core event.
+    if (effectiveSettleMs > 0 && remainingPending.length && !urgentPublished) {
       markSlot(state, slot.key, { status: 'skipped', reason: 'urgent_waiting', posts: 0 });
       pruneState(state, now);
       await saveState(stateFile, state);
       log('RESULT EMPTY reason=urgent_waiting');
       return { status: 'empty', slot: slot.key, posts: 0, failure: 'urgent_waiting' };
     }
-    const gateResult = alwaysOnGate(state, profile, now);
-    if (!gateResult.ok) {
-      log(`ALWAYS_SKIP ${gateResult.reason}`);
-      markSlot(state, slot.key, { status: 'skipped', reason: gateResult.reason, posts: 0 });
-      await saveState(stateFile, state);
-      return { status: 'empty', slot: slot.key, posts: 0, failure: gateResult.reason };
-    }
+
     usableCandidates = [];
-    for (const candidate of candidates) {
-      const tokens = significantTokens(`${candidate.title ?? ''} ${candidate.summary ?? ''}`);
-      if (duplicateOfStory({ ...candidate, tokens })) {
+    for (const candidate of prepared) {
+      if (duplicateOfStory(candidate)) {
         log(`  PLAN_SKIP story_duplicate | ${candidate.sourceName} | ${candidate.title.slice(0, 80)}`);
         markSeen(state, candidate.keys ?? [], { sourceId: candidate.sourceId, title: candidate.title, at: now });
         continue;
       }
       usableCandidates.push(candidate);
     }
+    // Rank by eventfulness, then recency, so a hot Iran story is not buried under softer news.
+    usableCandidates.sort((a, b) => {
+      const score = (c) => (c.urgency?.hot ? 20 : 0) + (c.urgency?.major ?? 0) * 3 + (Date.parse(c.published ?? '') || 0) / 1e13;
+      return score(b) - score(a);
+    });
   }
 
   const maxQueue = Math.max(1, Number(maxCandidates) || Number(profile.diversity?.max_candidates) || 6);
@@ -496,15 +527,37 @@ export async function runSlot({
   log(`PLAN queue=${plan.queue.length} skipped=${plan.skipped.length} week=${plan.week}`);
   for (const item of plan.skipped.slice(0, 6)) log(`  PLAN_SKIP ${item.reason} | ${item.candidate.sourceName} | ${item.candidate.title.slice(0, 80)}`);
 
-  if (!plan.queue.length) {
+  if (!plan.queue.length && !posts.length) {
     markSlot(state, slot.key, { status: 'skipped', reason: 'no_candidate', posts: 0 });
     await saveState(stateFile, state);
     log('RESULT EMPTY reason=no_candidate');
     return { status: 'empty', slot: slot.key, posts: 0, failure: 'no_candidate' };
   }
 
-  const maxPerSlot = alwaysMode ? 1 : Number(profile.schedule.max_posts_per_slot ?? 1);
-  const posts = [];
+  // In always-on mode, GitHub often fires the 10-minute cron only every ~45 minutes. Send up to
+  // three posts per tick (never more than the hourly and daily caps) so the channel catches up.
+  let maxPerSlot = Number(profile.schedule.max_posts_per_slot ?? 1);
+  if (alwaysMode) {
+    const nowMs = Date.parse(now);
+    const hourlyCap = Number(profile.schedule.hourly_cap ?? 4);
+    const lastHour = (state.published ?? []).filter((item) => {
+      const at = Date.parse(item.at ?? '');
+      return Number.isFinite(at) && nowMs - at >= 0 && nowMs - at < 3600000;
+    }).length;
+    const rawDaily = profile.schedule.daily_cap;
+    const dailyCapNum = rawDaily === null || rawDaily === undefined || rawDaily === '' ? 0 : Number(rawDaily);
+    const todayCount = publishedOnDate(state, slot.date).length;
+    const hourlyRoom = hourlyCap > 0 ? Math.max(0, hourlyCap - lastHour) : 4;
+    const dailyRoom = dailyCapNum > 0 ? Math.max(0, dailyCapNum - todayCount) : 4;
+    // posts already holds an urgent post sent in this tick; add it back so the tick budget is total.
+    const hourlyTotal = hourlyRoom + posts.length;
+    const dailyTotal = dailyRoom + posts.length;
+    // With a healthy clock (ticks <= 15 min apart) send one post per tick; when GitHub throttles
+    // the clock, batch up to four posts (never above the hourly/daily caps) so the channel catches up.
+    const denseClock = tickGapMs <= 15 * 60000;
+    maxPerSlot = Math.max(0, Math.min(denseClock ? 1 : 4, hourlyTotal, dailyTotal));
+    if (maxPerSlot <= 0) log(`ALWAYS_SKIP ${hourlyRoom <= 0 ? 'hourly_cap' : 'daily_cap'}`);
+  }
   let attempts = 0;
   let lastFailure = '';
 
@@ -559,7 +612,7 @@ export async function runSlot({
 
     const verdict = profile.content.image === 'lead' ? imageVerdict(article.imageUrl, article.imageAlt) : { ok: false, reason: 'disabled' };
     const imageUrl = verdict.ok ? article.imageUrl : '';
-    const userMessage = buildUserMessage({
+    const baseUserMessage = buildUserMessage({
       profile,
       source: candidate,
       item: candidate,
@@ -569,6 +622,15 @@ export async function runSlot({
       imageUrl,
       maxAgeHours: profile.content.freshness_hours,
     });
+    // A retrospective piece with new reporting must be framed as a past-event story, not as breaking news.
+    const userMessage = candidate.retrospective
+      ? [
+          baseUserMessage,
+          '',
+          'توجه: این گزارش دربارهٔ رویدادی است که در گذشته رخ داده، نه خبر امروز. آن را به‌عنوان خبر فوری یا اتفاق تازه ننویس و post_type را standard بگذار.',
+          'اگر گزارش حاوی جزئیات، اسناد یا افشای تازه است، تیتر و متن را با تصریح به گذشته و نسبت‌دهی به منبع بنویس (مثلاً «روایت تازهٔ ... از ...» یا «جزئیات تازه از ...»). اگر نکتهٔ تازه‌ای ندارد، decision را skip بگذار.',
+        ].join('\n')
+      : baseUserMessage;
 
     const response = await callWriter(userMessage);
     if (response.kind !== 'ok') {
@@ -599,6 +661,7 @@ export async function runSlot({
       publishedAt: article.published || candidate.published,
       now,
       article,
+      retrospective: Boolean(candidate.retrospective),
     };
     let post = applyMechanicalFixes(parsed, { ...ctx, skipTitleTrim: true });
     let qa = qaPost(post, ctx);
@@ -675,7 +738,8 @@ export async function runSlot({
 
     const dir = resolve(outDir, slot.date, slot.slot.replace(':', '-'));
     await mkdir(dir, { recursive: true });
-    await writeFile(resolve(dir, 'post.json'), `${JSON.stringify({ post, qa, meta: entry, mode }, null, 2)}\n`, 'utf8');
+    const outFile = posts.length === 0 ? 'post.json' : `post-${posts.length + 1}.json`;
+    await writeFile(resolve(dir, outFile), `${JSON.stringify({ post, qa, meta: entry, mode }, null, 2)}\n`, 'utf8');
     log(`  OUTBOX ${dir}`);
 
     recordPublished(state, { ...entry, slot: slot.key, at: new Date().toISOString() });
@@ -709,7 +773,7 @@ export async function runSlot({
   } else {
     log(`RESULT EMPTY attempts=${attempts} reason=${lastFailure || 'no_publish'} | slot ${slot.key}`);
   }
-  return { status: posts.length ? 'sent' : 'empty', slot: slot.key, posts, attempts, failure: lastFailure || '' };
+  return { status: posts.length ? 'sent' : 'empty', slot: slot.key, posts, attempts, failure: lastFailure || '', urgent: urgentPublished };
 }
 
 function parseArgs(argv) {
