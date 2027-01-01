@@ -383,6 +383,7 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
   // instead of silently chopping the end of the sentence. The repair pass trims as a last resort.
   next.title = ctx.skipTitleTrim === true ? rawTitle : trimTitle(rawTitle, maxTitle);
   next.title = next.title.replace(/\p{Extended_Pictographic}/gu, '').replace(/[ \t]{2,}/g, ' ').trim();
+  next.title = next.title.replace(/آماده[\s\u200c-]*باش کامل داد/g, 'آماده‌باش کامل اعلام کرد');
   // Breaking posts always open with a siren so they stand out in the channel feed.
   if (next.post_type === 'breaking' && next.title) next.title = `🚨 ${next.title}`;
   if (normalizeLayout(profile.layout) === 'card') next.quote = '';
@@ -390,6 +391,7 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
     .replace(/\r\n?/g, '\n')
     .replace(/^[ \t]*(?:\*\*)?[ \t]*چرا[\s\u200c]+مهم(?:[\s\u200c]+است|[\s\u200c]*ه)?[ \t]*[:：][ \t]*(?:\*\*)?[ \t]*/gmu, '')
     .replace(/\n{3,}/g, '\n\n')
+    .replace(/آماده[\s\u200c-]*باش کامل داد/g, 'آماده‌باش کامل اعلام کرد')
     .trim();
   next.quote = String(next.quote ?? '').replace(/\r\n?/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
   // A quote left in the source language would look broken in a Persian post; drop it rather than publish it.
