@@ -1,4 +1,18 @@
-import { addStoryIndex, significantTokens } from './urgent.mjs';
+import { addStoryIndex, significantTokens, urgencyOf } from './urgent.mjs';
+
+// Owner messages in the channel are not always news (feedback, questions, test notes). Those must
+// never enter the story index, otherwise words like «ایران» or «حمله» block real news later.
+const FEEDBACK_MARKERS = /(?:چیکار|فایده|عجیبه|باید بگم|باید بذارم|بذارم|به نظرم|میگم|نمی‌فهمم|نمیفهمم|یادت|درسته|این خبر برای|دریغ از|هیچ خبری|خبر داغ|پوشش داده|به روز نباشه|مجبور کنند|از داخلی|منظورم|چی میشه|کجاست|چرا این|چطوره)/u;
+
+export function looksLikeNews(text) {
+  const value = String(text ?? '').trim();
+  if (value.length < 25) return false;
+  if (FEEDBACK_MARKERS.test(value)) return false;
+  if (value.includes('؟') || value.includes('?')) return false;
+  // Short channel posts are accepted only when they read like a breaking headline.
+  if (value.length < 40 && !urgencyOf(value).hot) return false;
+  return true;
+}
 
 // Telegram sends channel_post updates to bots that are administrators of the channel, including
 // posts the owner writes by hand. We read them so a manual post also counts for anti-duplicate.
@@ -14,6 +28,7 @@ export function extractChannelPosts(updates = [], { chatId = '', channelUsername
     if (!idMatch && !usernameMatch) continue;
     const text = String(post.text ?? post.caption ?? '').trim();
     if (!text) continue;
+    if (!looksLikeNews(text)) continue;
     posts.push({ messageId: post.message_id, date: post.date, text, chatId: chat.id });
   }
   return posts;
@@ -56,7 +71,10 @@ export async function syncChannelPosts({
     const maxId = Math.max(...updates.map((update) => Number(update.update_id) || 0));
     state.telegramOffset = maxId + 1;
     const posts = extractChannelPosts(updates, { chatId, channelUsername });
-    const added = recordChannelPosts(state, posts, now);
+    // Posts the bot itself sent are already in the story index; do not double-count them as manual.
+    const publishedIds = new Set((state.published ?? []).map((item) => Number(item.messageId)).filter((id) => Number.isFinite(id)));
+    const manualOnly = posts.filter((post) => !publishedIds.has(Number(post.messageId)));
+    const added = recordChannelPosts(state, manualOnly, now);
     if (added) log(`MANUAL_POSTS ${added}`);
     return added;
   } catch (error) {
