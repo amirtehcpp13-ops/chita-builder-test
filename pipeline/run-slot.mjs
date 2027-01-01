@@ -317,8 +317,8 @@ export async function runSlot({
     // Publish the most important core event first (e.g. «آمریکا و اسرائیل حملات گسترده به ایران را آغاز کردند»
     // before a single-source report about an assassination or explosions heard).
     pending = [...pending].sort((a, b) => {
-      const coreA = pickCore(a);
-      const coreB = pickCore(b);
+      const coreA = pickCore({ ...a, candidates: (a.candidates ?? []).filter((c) => !duplicateOfStory(c)) });
+      const coreB = pickCore({ ...b, candidates: (b.candidates ?? []).filter((c) => !duplicateOfStory(c)) });
       return (coreB ? coreScore(coreB) : -1) - (coreA ? coreScore(coreA) : -1);
     });
 
@@ -333,7 +333,8 @@ export async function runSlot({
         log(`URGENT_WAITING age=${Math.round(age / 60000)}m items=${entry.candidates.length}`);
         continue;
       }
-      const core = pickCore(entry);
+      const freshEntryCandidates = (entry.candidates ?? []).filter((candidate) => !duplicateOfStory(candidate));
+      const core = pickCore({ ...entry, candidates: freshEntryCandidates });
       if (!core) {
         log(`URGENT_DROP no_core items=${entry.candidates.length}`);
         continue;
