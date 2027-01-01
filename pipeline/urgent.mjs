@@ -35,6 +35,7 @@ export const MINOR_PATTERNS = [
   /مستند|تصاویر تازه|فیلم|عکس|ویدیو|ویدئو/u,
   /امدادگران|عملیات نجات|جزئیات عملیات/u,
   /صدای انفجار|شنیده شدن صدای|شنیده شد/u,
+  /مدعی|ادعای|ادعا کرد|یک خبرنگار/u,
   /حمله سایبری|سایبری/u,
   /(?:trade|economic|price|culture) war|جنگ (?:اقتصادی|تجاری|قیمتی|فرهنگی|روانی|نرم)/iu,
   /\b(?:says|said|accuses|accused|weighs|investigate|investigates|probe|probes|warns|warned|denies|denied|considers|mulls|seeks|urges|calls for|condemns|slams|reacts|reaction)\b/i,
@@ -166,7 +167,8 @@ export function urgencyOf(text) {
   for (const keyword of CONSEQUENCE_KEYWORDS) if (keywordHit(normalized, keyword)) consequence += 1;
   const minor = MINOR_PATTERNS.some((pattern) => pattern.test(normalized));
   const retrospective = isRetrospective(text);
-  const hot = major > 0 && !minor && !retrospective;
+  // A headline that is explicitly a consequence («در پی حمله…»، «پس از…») is not the core event.
+  const hot = major > 0 && !minor && !retrospective && consequence === 0;
   return { core, major, consequence, minor, retrospective, hot };
 }
 
