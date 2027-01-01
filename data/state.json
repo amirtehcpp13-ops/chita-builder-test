@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T22:41:21.154Z",
+  "updatedAt": "2027-01-01T23:17:35.097Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -7905,6 +7905,12 @@
       "posts": 1,
       "reason": "urgent",
       "at": "2027-01-01T22:41:21.153Z"
+    },
+    "2027-01-02T02:40": {
+      "status": "skipped",
+      "reason": "urgent_waiting",
+      "posts": 0,
+      "at": "2027-01-01T23:17:35.096Z"
     }
   },
   "published": [
@@ -9306,7 +9312,1330 @@
       "at": "2027-01-01T22:41:21.152Z"
     }
   ],
-  "urgentPending": [],
+  "urgentPending": [
+    {
+      "id": "urgent-1c52414ae34b907c",
+      "tokens": [
+        "لحظاتی",
+        "انفجار",
+        "مشهد",
+        "مشاهده",
+        "نمایید",
+        "تصاویر",
+        "صداوسیما",
+        "محل",
+        "ویدیوی",
+        "منتشره",
+        "مربوط",
+        "خبرگزاری",
+        "صدا",
+        "سیما",
+        "بازتاب",
+        "داده",
+        "دقایقی",
+        "اولین",
+        "پتروشیمی",
+        "سنندج",
+        "لحظه",
+        "اول",
+        "لازم",
+        "ذکر",
+        "خبرآنلاین",
+        "نتوانست",
+        "اصالت",
+        "تأیید",
+        "کند",
+        "شنیده",
+        "شدن",
+        "صدای",
+        "نقاط",
+        "مختلف",
+        "استان",
+        "تهران",
+        "های",
+        "مردمی",
+        "حوالی",
+        "بامداد",
+        "حکایت",
+        "حال",
+        "تاکنون",
+        "منشأ",
+        "صداها",
+        "مشخص",
+        "نشده",
+        "فارس",
+        "برخی",
+        "منابع",
+        "ترورهای",
+        "هدفمند",
+        "دهند",
+        "تسنیم",
+        "مناطق",
+        "دادند",
+        "نوشت",
+        "تکمیل",
+        "آغاز",
+        "سومین",
+        "جنگ",
+        "آمریکا",
+        "اسرائیل",
+        "ایران",
+        "حملات",
+        "موشکی",
+        "پاسخ",
+        "حمله",
+        "امشب",
+        "صای",
+        "چندین",
+        "شهرهای",
+        "مناطقی",
+        "فوری",
+        "مهیب",
+        "پدافند",
+        "فعال",
+        "شهر",
+        "پایتخت",
+        "گوش",
+        "رسید",
+        "نقاطی",
+        "صداهایی",
+        "کرج",
+        "دود",
+        "غلیظ",
+        "نزدیک",
+        "حرم",
+        "مطهر",
+        "امام",
+        "رضا",
+        "هنوز",
+        "ماهیت",
+        "دقیق",
+        "انفجارها",
+        "اخبار",
+        "تکمیلی",
+        "متعاقبا",
+        "اعلام",
+        "شود",
+        "تجاوز",
+        "رژیم",
+        "صهیونیستی",
+        "جنوب",
+        "لبنان",
+        "ارتش",
+        "مدعی",
+        "تخریب",
+        "تأسیسات",
+        "متعلق",
+        "حزب",
+        "الله",
+        "تبنیت",
+        "حریم",
+        "هوایی",
+        "سرزمین",
+        "اشغالی",
+        "بسته",
+        "پروازهای",
+        "غیرنظامی",
+        "آژیرهای",
+        "خطر",
+        "سراسر",
+        "فلسطین",
+        "درآمد",
+        "ایرنا",
+        "شبکه",
+        "تلویزیون",
+        "گزارشی",
+        "درآمدن",
+        "وضعیت",
+        "اضطراری",
+        "داد",
+        "هواگرد",
+        "انتحاری",
+        "ساختمانی",
+        "میان",
+        "شهرک",
+        "شوکین",
+        "میفدون",
+        "منفجر",
+        "عضویت",
+        "هیأت",
+        "اجرایی",
+        "یونیسف",
+        "خیانت",
+        "کودکان",
+        "فلسطینی",
+        "معاون",
+        "حقوقی",
+        "المللی",
+        "وزیر",
+        "امور",
+        "خارجه",
+        "جمهوری",
+        "اسلامی",
+        "پیامی",
+        "واکنش",
+        "نشان",
+        "سمت",
+        "اهداف",
+        "آمریکایی",
+        "اسراییلی",
+        "اساس",
+        "گسترده",
+        "عراق",
+        "کویت",
+        "مبدأ",
+        "دشمن",
+        "امریکایی",
+        "قبل",
+        "باراک",
+        "راوید",
+        "تلاش",
+        "ترور",
+        "یکی",
+        "مقام",
+        "ارشد",
+        "خبرنگار",
+        "اکسیوس",
+        "انجام",
+        "مشترک",
+        "روزنامه",
+        "جروزالم",
+        "پست",
+        "نقل",
+        "ایالات",
+        "متحده",
+        "مشترکی",
+        "توسط",
+        "پایگاه",
+        "جوادیه",
+        "طبق",
+        "وقوع",
+        "پیوسته",
+        "تائید",
+        "زیرنویس",
+        "کاشت",
+        "ونیم",
+        "میلیون",
+        "گونه",
+        "گیاهی",
+        "فضای",
+        "سبز",
+        "بهار",
+        "۱۴۰۶",
+        "مدیرکل",
+        "بهبود",
+        "محیط",
+        "زیست",
+        "شهری",
+        "شهرداری",
+        "اجرای",
+        "برنامه",
+        "درخت",
+        "درختچه",
+        "استقبال",
+        "حدود",
+        "نیمی",
+        "بینی",
+        "سطح",
+        "کاشته",
+        "باران",
+        "ایستگاه",
+        "سیستان",
+        "بلوچستان",
+        "دلگان",
+        "رکورددار",
+        "بارندگی",
+        "زاهدان",
+        "هواشناسی",
+        "ثبت",
+        "چاه",
+        "کمال",
+        "شهرستان",
+        "میلی",
+        "متر",
+        "بارش",
+        "بیشترین",
+        "میزان",
+        "کرده",
+        "ضمن",
+        "اینکه",
+        "فعالیت",
+        "سامانه",
+        "بارشی",
+        "بعد",
+        "ظهر",
+        "رگبار",
+        "شدید",
+        "احتمال",
+        "تگرگ",
+        "سیلاب",
+        "وزش",
+        "باد",
+        "گاها",
+        "گرد",
+        "خاک",
+        "ستون",
+        "مقدس",
+        "مولدسازی",
+        "دارایی",
+        "ظرفیت",
+        "۱۱۰",
+        "همتی",
+        "طرح",
+        "نیمه",
+        "تمام",
+        "رییس",
+        "سازمان",
+        "مدیریت",
+        "ریزی",
+        "لایحه",
+        "بودجه",
+        "هزار",
+        "میلیارد",
+        "تومان",
+        "فرصتی",
+        "تأمین",
+        "اعتبار",
+        "فراهم",
+        "انفجارهای",
+        "کنید",
+        "صحن",
+        "رضوی",
+        "تصاویری",
+        "جنگنده",
+        "عربستان",
+        "یمن",
+        "خبری",
+        "نیروی",
+        "صنعا",
+        "بمباران",
+        "اند",
+        "سیل",
+        "اندونزی",
+        "پنج",
+        "کشته",
+        "مفقود",
+        "جای",
+        "گذاشت",
+        "اثر",
+        "جاری",
+        "ناگهانی",
+        "سولاوسی",
+        "مرکزی",
+        "نفر",
+        "جان",
+        "باخته"
+      ],
+      "firstSeenAt": "2027-01-01T23:17:15.097Z",
+      "lastSeenAt": "2027-01-01T23:17:15.097Z",
+      "candidates": [
+        {
+          "sourceId": "mehrnews",
+          "sourceName": "خبرگزاری مهر",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "لحظاتی پس از انفجار در مشهد",
+          "link": "https://www.mehrnews.com/news/7060904/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA%DB%8C-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%85%D8%B4%D9%87%D8%AF",
+          "canonical": "https://www.mehrnews.com/news/7060904/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA%DB%8C-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%85%D8%B4%D9%87%D8%AF",
+          "published": "Fri, 01 Jan 2027 23:15:09 GMT",
+          "summary": "لحظاتی پس از انفجار در مشهد را در این فیلم مشاهده نمایید.",
+          "keys": [
+            "url:1d7c8674cc1bc924",
+            "title:2a487c3a8cda2743"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "تصاویر صداوسیما از محل انفجار در مشهد",
+          "link": "https://www.khabaronline.ir/tiny/news-2321580",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321580",
+          "published": "Fri, 01 Jan 2027 23:06:45 +0000",
+          "summary": "ویدیوی منتشره، مربوط به لحظاتی پس از انفجار مشهد است که خبرگزاری صدا و سیما آن را بازتاب داده است.",
+          "keys": [
+            "url:9613b163135accb2",
+            "title:1be1c2fdeb90f5fd"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "دقایقی پیش؛ اولین تصویر از انفجار در پتروشیمی سنندج",
+          "link": "https://www.khabaronline.ir/tiny/news-2321582",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321582",
+          "published": "Fri, 01 Jan 2027 23:16:12 +0000",
+          "summary": "این تصویر مربوط به دقایقی پیش و انفجار در پتروشیمی سنندج است.",
+          "keys": [
+            "url:5ef1de48a8980ed9",
+            "title:8a818ad1e141a526"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "اولین فیلم از لحظه انفجار اول در مشهد",
+          "link": "https://www.khabaronline.ir/tiny/news-2321577",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321577",
+          "published": "Fri, 01 Jan 2027 22:45:49 +0000",
+          "summary": "این ویدیو مربوط به لحظاتی پس از انفجار اول در مشهد است. لازم به ذکر است که خبرآنلاین نتوانست اصالت این ویدیو را تأیید یا رد کند",
+          "keys": [
+            "url:7cd4dc6b1b42a1a0",
+            "title:fdebefce28675e37"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "mehrnews",
+          "sourceName": "خبرگزاری مهر",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "شنیده شدن صدای چند انفجار در نقاط مختلف استان تهران",
+          "link": "https://www.mehrnews.com/news/7060906/%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%B5%D8%AF%D8%A7%DB%8C-%DA%86%D9%86%D8%AF-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%86%D9%82%D8%A7%D8%B7-%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
+          "canonical": "https://www.mehrnews.com/news/7060906/%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%B5%D8%AF%D8%A7%DB%8C-%DA%86%D9%86%D8%AF-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%86%D9%82%D8%A7%D8%B7-%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
+          "published": "Fri, 01 Jan 2027 23:09:42 GMT",
+          "summary": "تهران- گزارش‌های مردمی از شنیده شدن چند صدای انفجار حوالی بامداد در نقاط مختلف استان تهران حکایت دارد؛ با این حال، تاکنون منشأ این صداها مشخص نشده است.",
+          "keys": [
+            "url:67ab666faa29a634",
+            "title:0685311cbb830e1c"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "فارس: برخی منابع ترورهای هدفمند در تهران و مشهد خبر می‌دهند",
+          "link": "https://www.khabaronline.ir/tiny/news-2321581",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321581",
+          "published": "Fri, 01 Jan 2027 23:05:52 +0000",
+          "summary": "خبرگزاری تسنیم از شنیده شدن صدای انفجار در مناطق مختلف کشور خبر دادند و خبرگزاری فارس هم نوشت که برخی منابع ترورهای هدفمند در تهران و مشهد خبر می‌دهند.",
+          "keys": [
+            "url:2d51c5cc2118b7b9",
+            "title:5460d4c321a6969e"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "در حال تکمیل/ آغاز سومین جنگ آمریکا و اسرائیل علیه ایران/ آغاز حملات موشکی ایران در پاسخ به حمله امشب",
+          "link": "https://www.khabaronline.ir/tiny/news-2321578",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321578",
+          "published": "Fri, 01 Jan 2027 22:53:34 +0000",
+          "summary": "صای چندین انفجار در تهران و شهرهای مختلف کشور شنیده شده است.",
+          "keys": [
+            "url:83f0335bbf3c1938",
+            "title:4e5b81edab896d6c"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "mehrnews",
+          "sourceName": "خبرگزاری مهر",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "شنیده شدن صدای انفجار در تهران و مناطقی از کشور",
+          "link": "https://www.mehrnews.com/news/7060892/%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%B5%D8%AF%D8%A7%DB%8C-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%B4%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
+          "canonical": "https://www.mehrnews.com/news/7060892/%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%B5%D8%AF%D8%A7%DB%8C-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%B4%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
+          "published": "Fri, 01 Jan 2027 22:41:31 GMT",
+          "summary": "صدای انفجار در تهران و برخی مناطق کشور شنیده شد.",
+          "keys": [
+            "url:18974015848dcd95",
+            "title:8a9292935dc32fbd"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "hamshahri",
+          "sourceName": "همشهری آنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "فوری/ شنیده شدن صدای انفجار در تهران",
+          "link": "https://www.hamshahrionline.ir/news/1099747/%D9%81%D9%88%D8%B1%DB%8C-%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%B5%D8%AF%D8%A7%DB%8C-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
+          "canonical": "https://www.hamshahrionline.ir/news/1099747/%D9%81%D9%88%D8%B1%DB%8C-%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%B5%D8%AF%D8%A7%DB%8C-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
+          "published": "Fri, 01 Jan 2027 22:38:55 GMT",
+          "summary": "دقایقی پیش چندین صدای انفجار مهیب در تهران نیز شنیده شد. پدافند تهران در برخی مناطق فعال شد",
+          "keys": [
+            "url:09b77f7b2acf1d49",
+            "title:57413513bfc452b8"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "isna",
+          "sourceName": "ایسنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "صدای انفجار در تهران و چند شهر دیگر کشور",
+          "link": "https://www.isna.ir/news/1405101206858/%D8%B5%D8%AF%D8%A7%DB%8C-%DA%86%D9%86%D8%AF-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%88-%DA%86%D9%86%D8%AF-%D8%B4%D9%87%D8%B1",
+          "canonical": "https://www.isna.ir/news/1405101206858/%D8%B5%D8%AF%D8%A7%DB%8C-%DA%86%D9%86%D8%AF-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%88-%DA%86%D9%86%D8%AF-%D8%B4%D9%87%D8%B1",
+          "published": "Fri, 01 Jan 2027 22:41:37 GMT",
+          "summary": "بامداد امروز شنبه 12 دی ماه صدای انفجار در پایتخت و چند شهر دیگر ایران به گوش رسید.",
+          "keys": [
+            "url:cc499578e57e80eb",
+            "title:026c86c7772042ed"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "ilna",
+          "sourceName": "ایلنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "شنیده شدن صدای چند انفجار در نقاطی از ایران",
+          "link": "https://www.ilna.ir/fa/tiny/news-1887689",
+          "canonical": "https://www.ilna.ir/fa/tiny/news-1887689",
+          "published": "Fri, 01 Jan 2027 22:33:40 +0000",
+          "summary": "دقایقی پیش صدای چند انفجار در مشهد شنیده شد و پس از آن صداهایی در تهران و کرج هم شنیده شده است.",
+          "keys": [
+            "url:120e5004de82bbf4",
+            "title:f6bad581e19d9e95"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "hamshahri",
+          "sourceName": "همشهری آنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "دود غلیظ در مشهد پس از انفجار، نزدیک حرم مطهر امام رضا(ع) + عکس",
+          "link": "https://www.hamshahrionline.ir/photo/1099743/%D8%AF%D9%88%D8%AF-%D8%BA%D9%84%DB%8C%D8%B8-%D8%AF%D8%B1-%D9%85%D8%B4%D9%87%D8%AF-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%86%D8%B2%D8%AF%DB%8C%DA%A9-%D8%AD%D8%B1%D9%85-%D9%85%D8%B7%D9%87%D8%B1-%D8%A7%D9%85%D8%A7%D9%85-%D8%B1%D8%B6%D8%A7-%D8%B9-%D8%B9%DA%A9%D8%B3",
+          "canonical": "https://www.hamshahrionline.ir/photo/1099743/%D8%AF%D9%88%D8%AF-%D8%BA%D9%84%DB%8C%D8%B8-%D8%AF%D8%B1-%D9%85%D8%B4%D9%87%D8%AF-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%86%D8%B2%D8%AF%DB%8C%DA%A9-%D8%AD%D8%B1%D9%85-%D9%85%D8%B7%D9%87%D8%B1-%D8%A7%D9%85%D8%A7%D9%85-%D8%B1%D8%B6%D8%A7-%D8%B9-%D8%B9%DA%A9%D8%B3",
+          "published": "Fri, 01 Jan 2027 22:26:33 GMT",
+          "summary": "دقایقی پیش صدای ۳ انفجار در مشهد شنیده شد. هنوز ماهیت و محل دقیق این انفجارها مشخص نیست. اخبار تکمیلی متعاقبا اعلام می‌شود.",
+          "keys": [
+            "url:d6061c02448d3545",
+            "title:f4d8019ca61677f0"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "isna",
+          "sourceName": "ایسنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "تجاوز تازه رژیم صهیونیستی به جنوب لبنان",
+          "link": "https://www.isna.ir/news/1405101206861/%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%AA%D8%A7%D8%B2%D9%87-%D8%B1%DA%98%DB%8C%D9%85-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D8%A8%D9%87-%D8%AC%D9%86%D9%88%D8%A8-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+          "canonical": "https://www.isna.ir/news/1405101206861/%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%AA%D8%A7%D8%B2%D9%87-%D8%B1%DA%98%DB%8C%D9%85-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D8%A8%D9%87-%D8%AC%D9%86%D9%88%D8%A8-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+          "published": "Fri, 01 Jan 2027 23:09:50 GMT",
+          "summary": "ارتش رژیم صهیونیستی بامداد شنبه با اعلام تجاوز جدید به جنوب لبنان مدعی تخریب یک تأسیسات متعلق به حزب‌الله در منطقه «تبنیت» شد.",
+          "keys": [
+            "url:097b8d4243f4b99e",
+            "title:a1d0ed643578f601"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "ilna",
+          "sourceName": "ایلنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "حریم هوایی سرزمین‌های اشغالی بسته شد",
+          "link": "https://www.ilna.ir/fa/tiny/news-1887697",
+          "canonical": "https://www.ilna.ir/fa/tiny/news-1887697",
+          "published": "Fri, 01 Jan 2027 23:13:22 +0000",
+          "summary": "منابع رژیم صهیونیستی اعلام کردند که حریم هوایی سرزمین‌های اشغالی به روی پروازهای غیرنظامی بسته شده است.",
+          "keys": [
+            "url:d47062e745002b0a",
+            "title:6f56d2584dd0b418"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "آژیرهای خطر در سراسر فلسطین اشغالی به صدا درآمد",
+          "link": "https://www.irna.ir/news/86365500/%D8%A2%DA%98%DB%8C%D8%B1%D9%87%D8%A7%DB%8C-%D8%AE%D8%B7%D8%B1-%D8%AF%D8%B1-%D8%B3%D8%B1%D8%A7%D8%B3%D8%B1-%D9%81%D9%84%D8%B3%D8%B7%DB%8C%D9%86-%D8%A7%D8%B4%D8%BA%D8%A7%D9%84%DB%8C-%D8%A8%D9%87-%D8%B5%D8%AF%D8%A7-%D8%AF%D8%B1%D8%A2%D9%85%D8%AF",
+          "canonical": "https://www.irna.ir/news/86365500/%D8%A2%DA%98%DB%8C%D8%B1%D9%87%D8%A7%DB%8C-%D8%AE%D8%B7%D8%B1-%D8%AF%D8%B1-%D8%B3%D8%B1%D8%A7%D8%B3%D8%B1-%D9%81%D9%84%D8%B3%D8%B7%DB%8C%D9%86-%D8%A7%D8%B4%D8%BA%D8%A7%D9%84%DB%8C-%D8%A8%D9%87-%D8%B5%D8%AF%D8%A7-%D8%AF%D8%B1%D8%A2%D9%85%D8%AF",
+          "published": "Fri, 01 Jan 2027 23:07:26 GMT",
+          "summary": "تهران- ایرنا- شبکه ۱۲ تلویزیون رژیم صهیونیستی در گزارشی از به صدا درآمدن آژیرهای خطر و اعلام وضعیت اضطراری در سرزمین‌های اشغالی فلسطین خبر داد.",
+          "keys": [
+            "url:ae3246c6353ff8f3",
+            "title:3024c78c95db3950"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "انفجار دو هواگرد انتحاری اسرائیل در جنوب لبنان",
+          "link": "https://www.khabaronline.ir/tiny/news-2321508",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321508",
+          "published": "Fri, 01 Jan 2027 23:00:00 +0000",
+          "summary": "اسرائیل دو هواگرد انتحاری را در ساختمانی میان شهرک‌های شوکین و میفدون در جنوب لبنان منفجر کرد.",
+          "keys": [
+            "url:ba28bfdb3cbf3035",
+            "title:1758d000596bd275"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "ilna",
+          "sourceName": "ایلنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "عضویت رژیم صهیونیستی در هیأت اجرایی یونیسف خیانت به کودکان فلسطینی است",
+          "link": "https://www.ilna.ir/fa/tiny/news-1887688",
+          "canonical": "https://www.ilna.ir/fa/tiny/news-1887688",
+          "published": "Fri, 01 Jan 2027 22:25:51 +0000",
+          "summary": "معاون حقوقی و بین‌المللی وزیر امور خارجه جمهوری اسلامی ایران در پیامی به عضویت رژیم صهیونیستی در هیأت اجرایی یونیسف واکنش نشان داد.",
+          "keys": [
+            "url:de5845390d1fb32b",
+            "title:79c126aa0d2dee16"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "hamshahri",
+          "sourceName": "همشهری آنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "فوری | حملات موشکی ایران به سمت اهداف آمریکایی و اسراییلی در منطقه آغاز شد",
+          "link": "https://www.hamshahrionline.ir/news/1099753/%D9%81%D9%88%D8%B1%DB%8C-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D9%85%D9%88%D8%B4%DA%A9%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D9%87-%D8%B3%D9%85%D8%AA-%D8%A7%D9%87%D8%AF%D8%A7%D9%81-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D9%88-%D8%A7%D8%B3%D8%B1%D8%A7%DB%8C%DB%8C%D9%84%DB%8C-%D8%AF%D8%B1",
+          "canonical": "https://www.hamshahrionline.ir/news/1099753/%D9%81%D9%88%D8%B1%DB%8C-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D9%85%D9%88%D8%B4%DA%A9%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D9%87-%D8%B3%D9%85%D8%AA-%D8%A7%D9%87%D8%AF%D8%A7%D9%81-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D9%88-%D8%A7%D8%B3%D8%B1%D8%A7%DB%8C%DB%8C%D9%84%DB%8C-%D8%AF%D8%B1",
+          "published": "Fri, 01 Jan 2027 23:08:15 GMT",
+          "summary": "صداوسیما: حملات موشکی ایران به سمت اهداف آمریکایی و اسراییلی در منطقه آغاز شد",
+          "keys": [
+            "url:1737cc2376563577",
+            "title:639b6398c4e501e7"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "hamshahri",
+          "sourceName": "همشهری آنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "آغاز حملات موشکی ایران به سمت اهداف آمریکایی و اسراییلی در منطقه",
+          "link": "https://www.hamshahrionline.ir/news/1099752/%D8%A2%D8%BA%D8%A7%D8%B2-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D9%85%D9%88%D8%B4%DA%A9%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D9%87-%D8%B3%D9%85%D8%AA-%D8%A7%D9%87%D8%AF%D8%A7%D9%81-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D9%88-%D8%A7%D8%B3%D8%B1%D8%A7%DB%8C%DB%8C%D9%84%DB%8C-%D8%AF%D8%B1-%D9%85%D9%86%D8%B7%D9%82%D9%87",
+          "canonical": "https://www.hamshahrionline.ir/news/1099752/%D8%A2%D8%BA%D8%A7%D8%B2-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D9%85%D9%88%D8%B4%DA%A9%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D9%87-%D8%B3%D9%85%D8%AA-%D8%A7%D9%87%D8%AF%D8%A7%D9%81-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D9%88-%D8%A7%D8%B3%D8%B1%D8%A7%DB%8C%DB%8C%D9%84%DB%8C-%D8%AF%D8%B1-%D9%85%D9%86%D8%B7%D9%82%D9%87",
+          "published": "Fri, 01 Jan 2027 23:07:37 GMT",
+          "summary": "بر اساس گزارش صدا و سیما، حملات موشکی ایران به سمت اهداف آمریکایی و اسراییلی در منطقه آغاز شده است.",
+          "keys": [
+            "url:0b415a692bf8f2e3",
+            "title:f69cf6ea35fc5b2c"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "hamshahri",
+          "sourceName": "همشهری آنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "حمله هوایی و موشکی گسترده آمریکا و اسرائیل به شهرهای ایران | ترورهای هدفمند در تهران و مشهد | صداوسیما: عراق و کویت، مبدأ برخی حملات بودند",
+          "link": "https://www.hamshahrionline.ir/news/1099751/%D8%AD%D9%85%D9%84%D9%87-%D9%87%D9%88%D8%A7%DB%8C%DB%8C-%D9%88-%D9%85%D9%88%D8%B4%DA%A9%DB%8C-%DA%AF%D8%B3%D8%AA%D8%B1%D8%AF%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%88-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%A8%D9%87-%D8%B4%D9%87%D8%B1%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+          "canonical": "https://www.hamshahrionline.ir/news/1099751/%D8%AD%D9%85%D9%84%D9%87-%D9%87%D9%88%D8%A7%DB%8C%DB%8C-%D9%88-%D9%85%D9%88%D8%B4%DA%A9%DB%8C-%DA%AF%D8%B3%D8%AA%D8%B1%D8%AF%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%88-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%A8%D9%87-%D8%B4%D9%87%D8%B1%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+          "published": "Fri, 01 Jan 2027 23:05:38 GMT",
+          "summary": "دشمن امریکایی صهیونیستی از دقایقی قبل حملات هوایی و موشکی گسترده‌ای علیه ایران را آغاز کرد.",
+          "keys": [
+            "url:132294e45a9eec03",
+            "title:9f0663519b0c3090"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "hamshahri",
+          "sourceName": "همشهری آنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "باراک راوید: حمله به مشهد تلاش اسرائیل برای ترور یکی از مقام‌های ارشد ایران بود",
+          "link": "https://www.hamshahrionline.ir/news/1099750/%D8%A8%D8%A7%D8%B1%D8%A7%DA%A9-%D8%B1%D8%A7%D9%88%DB%8C%D8%AF-%D8%AD%D9%85%D9%84%D9%87-%D8%A8%D9%87-%D9%85%D8%B4%D9%87%D8%AF-%D8%AA%D9%84%D8%A7%D8%B4-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B1%D9%88%D8%B1-%DB%8C%DA%A9%DB%8C-%D8%A7%D8%B2-%D9%85%D9%82%D8%A7%D9%85-%D9%87%D8%A7%DB%8C",
+          "canonical": "https://www.hamshahrionline.ir/news/1099750/%D8%A8%D8%A7%D8%B1%D8%A7%DA%A9-%D8%B1%D8%A7%D9%88%DB%8C%D8%AF-%D8%AD%D9%85%D9%84%D9%87-%D8%A8%D9%87-%D9%85%D8%B4%D9%87%D8%AF-%D8%AA%D9%84%D8%A7%D8%B4-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B1%D9%88%D8%B1-%DB%8C%DA%A9%DB%8C-%D8%A7%D8%B2-%D9%85%D9%82%D8%A7%D9%85-%D9%87%D8%A7%DB%8C",
+          "published": "Fri, 01 Jan 2027 23:05:14 GMT",
+          "summary": "باراک راوید خبرنگار اکسیوس: حمله به مشهد تلاش اسرائیل برای ترور یکی از مقام‌های ارشد ایران بود",
+          "keys": [
+            "url:9a158ba7fe9c9e2d",
+            "title:1c11ef683b81928f"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "ilna",
+          "sourceName": "ایلنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "آمریکا و اسرائیل در حال انجام حملات مشترک علیه ایران هستند",
+          "link": "https://www.ilna.ir/fa/tiny/news-1887693",
+          "canonical": "https://www.ilna.ir/fa/tiny/news-1887693",
+          "published": "Fri, 01 Jan 2027 22:58:32 +0000",
+          "summary": "روزنامه صهیونیستی جروزالم‌پست به نقل از یک مقام ارشد ایالات متحده گزارش داد که آمریکا و اسرائیل امشب در حال انجام حملات مشترکی علیه ایران هستند.",
+          "keys": [
+            "url:a26d8235f0a76ff0",
+            "title:c5adef4b136a889c"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "ilna",
+          "sourceName": "ایلنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "حمله به مشهد، ترور هدفمند یک مقام ارشد ایران توسط اسرائیل بود",
+          "link": "https://www.ilna.ir/fa/tiny/news-1887691",
+          "canonical": "https://www.ilna.ir/fa/tiny/news-1887691",
+          "published": "Fri, 01 Jan 2027 22:48:02 +0000",
+          "summary": "خبرنگار پایگاه اکسیوس مدعی شد که حمله به مشهد، ترور هدفمند یک مقام ارشد ایران بود.",
+          "keys": [
+            "url:c333c4566648fc66",
+            "title:aba71117f3c83cc5"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "گزارش صداوسیما از سه انفجار در منطقه جوادیه مشهد",
+          "link": "https://www.khabaronline.ir/tiny/news-2321579",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321579",
+          "published": "Fri, 01 Jan 2027 22:57:44 +0000",
+          "summary": "طبق خبر اعلام شده در خبرگزاری صدا و سیما، سه انفجار در منطقه جوادیه مشهد به وقوع پیوسته است",
+          "keys": [
+            "url:69c7dc49cd315f24",
+            "title:ee664937f1ffbd41"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "تائید خبر انفجار در مشهد در شبکه خبر",
+          "link": "https://www.khabaronline.ir/tiny/news-2321576",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321576",
+          "published": "Fri, 01 Jan 2027 22:39:22 +0000",
+          "summary": "زیرنویس شبکه خبر، خبر وقوع انفجار در مشهد را تائید کرد.",
+          "keys": [
+            "url:f724510166f0521b",
+            "title:e0ed6fa3e4ddee5d"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "isna",
+          "sourceName": "ایسنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "کاشت یک‌ونیم میلیون گونه گیاهی در فضای سبز مشهد تا بهار ۱۴۰۶",
+          "link": "https://www.isna.ir/news/1405101106820/%DA%A9%D8%A7%D8%B4%D8%AA-%DB%8C%DA%A9-%D9%88%D9%86%DB%8C%D9%85-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%DA%AF%D9%88%D9%86%D9%87-%DA%AF%DB%8C%D8%A7%D9%87%DB%8C-%D8%AF%D8%B1-%D9%81%D8%B6%D8%A7%DB%8C-%D8%B3%D8%A8%D8%B2-%D9%85%D8%B4%D9%87%D8%AF-%D8%AA%D8%A7-%D8%A8%D9%87%D8%A7%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B6",
+          "canonical": "https://www.isna.ir/news/1405101106820/%DA%A9%D8%A7%D8%B4%D8%AA-%DB%8C%DA%A9-%D9%88%D9%86%DB%8C%D9%85-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%DA%AF%D9%88%D9%86%D9%87-%DA%AF%DB%8C%D8%A7%D9%87%DB%8C-%D8%AF%D8%B1-%D9%81%D8%B6%D8%A7%DB%8C-%D8%B3%D8%A8%D8%B2-%D9%85%D8%B4%D9%87%D8%AF-%D8%AA%D8%A7-%D8%A8%D9%87%D8%A7%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B6",
+          "published": "Fri, 01 Jan 2027 23:00:00 GMT",
+          "summary": "مدیرکل بهبود محیط‌زیست شهری شهرداری مشهد از اجرای برنامه کاشت یک‌ونیم میلیون درخت، درختچه و گونه گیاهی تا استقبال از بهار ۱۴۰۶ خبر داد و گفت: تاکنون حدود نیمی از گونه‌های پیش‌بینی‌شده در سطح شهر کاشته شده است.",
+          "keys": [
+            "url:2efbaece1af87fbb",
+            "title:b6c883520e116e01"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "باران در ۷۲ ایستگاه سیستان و بلوچستان؛ دلگان رکورددار بارندگی شد",
+          "link": "https://www.irna.ir/news/86365493/%D8%A8%D8%A7%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%DB%B7%DB%B2-%D8%A7%DB%8C%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D8%B3%DB%8C%D8%B3%D8%AA%D8%A7%D9%86-%D9%88-%D8%A8%D9%84%D9%88%DA%86%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D9%84%DA%AF%D8%A7%D9%86-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7%D8%B1%D9%86%D8%AF%DA%AF%DB%8C",
+          "canonical": "https://www.irna.ir/news/86365493/%D8%A8%D8%A7%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%DB%B7%DB%B2-%D8%A7%DB%8C%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D8%B3%DB%8C%D8%B3%D8%AA%D8%A7%D9%86-%D9%88-%D8%A8%D9%84%D9%88%DA%86%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D9%84%DA%AF%D8%A7%D9%86-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7%D8%B1%D9%86%D8%AF%DA%AF%DB%8C",
+          "published": "Fri, 01 Jan 2027 22:28:48 GMT",
+          "summary": "زاهدان - ایرنا - مدیرکل هواشناسی سیستان و بلوچستان از ثبت بارندگی در ۷۲ ایستگاه استان خبر داد و گفت: چاه کمال در شهرستان دلگان با ۴۵ میلی‌متر بارش بیشترین میزان باران را ثبت کرده است ضمن اینکه فعالیت سامانه بارشی تا بعد از ظهر شنبه با رگبار شدید، احتمال تگرگ و سیلاب و وزش باد گاها گرد و خاک در مناطق مختلف استان ادامه دارد.",
+          "keys": [
+            "url:63376e557015025f",
+            "title:23d427164e128a1c"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "فوری؛ مشاهده ستون‌های دود در مشهد مقدس",
+          "link": "https://www.khabaronline.ir/tiny/news-2321575",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321575",
+          "published": "Fri, 01 Jan 2027 22:31:45 +0000",
+          "summary": "دقایقی پیش، ستون‌های دود در شهر مشهد مقدس مشاهده شد؛ خبرآنلاین نتوانست اصالت این عکس را تأیید یا رد کند.",
+          "keys": [
+            "url:d4db6854a3a83da9",
+            "title:f59b74c5506a97ad"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "مولدسازی دارایی‌ دولت؛ ظرفیت ۱۱۰ همتی برای تکمیل طرح‌های نیمه‌تمام سیستان و بلوچستان",
+          "link": "https://www.irna.ir/news/86365487/%D9%85%D9%88%D9%84%D8%AF%D8%B3%D8%A7%D8%B2%DB%8C-%D8%AF%D8%A7%D8%B1%D8%A7%DB%8C%DB%8C-%D8%AF%D9%88%D9%84%D8%AA-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%DB%B1%DB%B1%DB%B0-%D9%87%D9%85%D8%AA%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%DA%A9%D9%85%DB%8C%D9%84-%D8%B7%D8%B1%D8%AD-%D9%87%D8%A7%DB%8C-%D9%86%DB%8C%D9%85%D9%87-%D8%AA%D9%85%D8%A7%D9%85",
+          "canonical": "https://www.irna.ir/news/86365487/%D9%85%D9%88%D9%84%D8%AF%D8%B3%D8%A7%D8%B2%DB%8C-%D8%AF%D8%A7%D8%B1%D8%A7%DB%8C%DB%8C-%D8%AF%D9%88%D9%84%D8%AA-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%DB%B1%DB%B1%DB%B0-%D9%87%D9%85%D8%AA%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%DA%A9%D9%85%DB%8C%D9%84-%D8%B7%D8%B1%D8%AD-%D9%87%D8%A7%DB%8C-%D9%86%DB%8C%D9%85%D9%87-%D8%AA%D9%85%D8%A7%D9%85",
+          "published": "Fri, 01 Jan 2027 21:58:50 GMT",
+          "summary": "زاهدان - ایرنا- رییس سازمان مدیریت و برنامه‌ریزی سیستان و بلوچستان گفت: لایحه بودجه ۱۴۰۶ کشور با پیش‌بینی ۱۱۰ هزار میلیارد تومان منابع از محل مولدسازی دارایی‌های دولت، فرصتی برای تأمین اعتبار طرح‌های نیمه‌تمام استان فراهم کرده است.",
+          "keys": [
+            "url:b8f4030443c04f98",
+            "title:cd8d709e66a69dd0"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "hamshahri",
+          "sourceName": "همشهری آنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "گزارش خبرنگار صداوسیما از انفجارها در مشهد + ویدئو",
+          "link": "https://www.hamshahrionline.ir/news/1099748/%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%AE%D8%A8%D8%B1%D9%86%DA%AF%D8%A7%D8%B1-%D8%B5%D8%AF%D8%A7%D9%88%D8%B3%DB%8C%D9%85%D8%A7-%D8%A7%D8%B2-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D9%85%D8%B4%D9%87%D8%AF-%D9%88%DB%8C%D8%AF%D8%A6%D9%88",
+          "canonical": "https://www.hamshahrionline.ir/news/1099748/%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%AE%D8%A8%D8%B1%D9%86%DA%AF%D8%A7%D8%B1-%D8%B5%D8%AF%D8%A7%D9%88%D8%B3%DB%8C%D9%85%D8%A7-%D8%A7%D8%B2-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D9%85%D8%B4%D9%87%D8%AF-%D9%88%DB%8C%D8%AF%D8%A6%D9%88",
+          "published": "Fri, 01 Jan 2027 22:55:22 GMT",
+          "summary": "گزارش خبرنگار صداوسیما از انفجارهای امشب در مشهد را در این ویدئو مشاهده می‌کنید.",
+          "keys": [
+            "url:b26761b187638c69",
+            "title:f20cfd813d88db31"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "hamshahri",
+          "sourceName": "همشهری آنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "لحظه شنیده شدن انفجار امشب مشهد در صحن حرم رضوی + ویدئو",
+          "link": "https://www.hamshahrionline.ir/news/1099745/%D9%84%D8%AD%D8%B8%D9%87-%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%A7%D9%85%D8%B4%D8%A8-%D9%85%D8%B4%D9%87%D8%AF-%D8%AF%D8%B1-%D8%B5%D8%AD%D9%86-%D8%AD%D8%B1%D9%85-%D8%B1%D8%B6%D9%88%DB%8C-%D9%88%DB%8C%D8%AF%D8%A6%D9%88",
+          "canonical": "https://www.hamshahrionline.ir/news/1099745/%D9%84%D8%AD%D8%B8%D9%87-%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%A7%D9%85%D8%B4%D8%A8-%D9%85%D8%B4%D9%87%D8%AF-%D8%AF%D8%B1-%D8%B5%D8%AD%D9%86-%D8%AD%D8%B1%D9%85-%D8%B1%D8%B6%D9%88%DB%8C-%D9%88%DB%8C%D8%AF%D8%A6%D9%88",
+          "published": "Fri, 01 Jan 2027 22:34:57 GMT",
+          "summary": "لحظه شنیده شدن انفجار امشب مشهد در صحن حرم رضوی را در این ویدئو مشاهده می‌کنید.",
+          "keys": [
+            "url:7c39161867290524",
+            "title:2a114f55734a528c"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "hamshahri",
+          "sourceName": "همشهری آنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "تصاویری از منطقه‌ای که صدای انفجارها در شهر مشهد شنیده شد",
+          "link": "https://www.hamshahrionline.ir/photo/1099742/%D8%AA%D8%B5%D8%A7%D9%88%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D8%A7%DB%8C-%DA%A9%D9%87-%D8%B5%D8%AF%D8%A7%DB%8C-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D8%B4%D9%87%D8%B1-%D9%85%D8%B4%D9%87%D8%AF-%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF",
+          "canonical": "https://www.hamshahrionline.ir/photo/1099742/%D8%AA%D8%B5%D8%A7%D9%88%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D8%A7%DB%8C-%DA%A9%D9%87-%D8%B5%D8%AF%D8%A7%DB%8C-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D8%B4%D9%87%D8%B1-%D9%85%D8%B4%D9%87%D8%AF-%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF",
+          "published": "Fri, 01 Jan 2027 22:21:26 GMT",
+          "summary": "تصاویری از منطقه‌ای که صدای انفجارها در شهر مشهد شنیده شد را مشاهده می‌کنید.",
+          "keys": [
+            "url:27ab576003882203",
+            "title:812a58d95d192416"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "حمله جنگنده‌های عربستان به پایتخت یمن",
+          "link": "https://www.irna.ir/news/86365491/%D8%AD%D9%85%D9%84%D9%87-%D8%AC%D9%86%DA%AF%D9%86%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%87-%D9%BE%D8%A7%DB%8C%D8%AA%D8%AE%D8%AA-%DB%8C%D9%85%D9%86",
+          "canonical": "https://www.irna.ir/news/86365491/%D8%AD%D9%85%D9%84%D9%87-%D8%AC%D9%86%DA%AF%D9%86%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%87-%D9%BE%D8%A7%DB%8C%D8%AA%D8%AE%D8%AA-%DB%8C%D9%85%D9%86",
+          "published": "Fri, 01 Jan 2027 22:02:25 GMT",
+          "summary": "تهران- ایرنا- منابع خبری گزارش دادند که جنگنده‌های نیروی هوایی عربستان مناطقی از صنعا پایتخت یمن را بمباران کرده‌اند.",
+          "keys": [
+            "url:a320661a80de312b",
+            "title:db3952658b703f11"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "سیل در اندونزی پنج کشته و ۱۲ مفقود بر جای گذاشت + فیلم",
+          "link": "https://www.irna.ir/news/86365484/%D8%B3%DB%8C%D9%84-%D8%AF%D8%B1-%D8%A7%D9%86%D8%AF%D9%88%D9%86%D8%B2%DB%8C-%D9%BE%D9%86%D8%AC-%DA%A9%D8%B4%D8%AA%D9%87-%D9%88-%DB%B1%DB%B2-%D9%85%D9%81%D9%82%D9%88%D8%AF-%D8%A8%D8%B1-%D8%AC%D8%A7%DB%8C-%DA%AF%D8%B0%D8%A7%D8%B4%D8%AA-%D9%81%DB%8C%D9%84%D9%85",
+          "canonical": "https://www.irna.ir/news/86365484/%D8%B3%DB%8C%D9%84-%D8%AF%D8%B1-%D8%A7%D9%86%D8%AF%D9%88%D9%86%D8%B2%DB%8C-%D9%BE%D9%86%D8%AC-%DA%A9%D8%B4%D8%AA%D9%87-%D9%88-%DB%B1%DB%B2-%D9%85%D9%81%D9%82%D9%88%D8%AF-%D8%A8%D8%B1-%D8%AC%D8%A7%DB%8C-%DA%AF%D8%B0%D8%A7%D8%B4%D8%AA-%D9%81%DB%8C%D9%84%D9%85",
+          "published": "Fri, 01 Jan 2027 21:52:57 GMT",
+          "summary": "تهران- ایرنا- منابع خبری گزارش دادند که بر اثر جاری شدن سیلاب ناگهانی در استان سولاوسی مرکزی اندونزی، پنج نفر جان باخته و ۱۲ نفر دیگر مفقود شده‌اند.",
+          "keys": [
+            "url:a64ff3dc18b6d6f0",
+            "title:ba9524b986facbe8"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-2fdd70f1664e1bdf",
+      "tokens": [
+        "did",
+        "iran",
+        "supply",
+        "cuba",
+        "drones",
+        "know",
+        "claims",
+        "linking",
+        "cuban",
+        "drone",
+        "programme",
+        "date",
+        "back",
+        "july",
+        "state",
+        "department",
+        "targeted",
+        "strikes",
+        "defensive",
+        "use",
+        "head",
+        "military",
+        "complex",
+        "housed",
+        "aerial",
+        "naval",
+        "none",
+        "which",
+        "intended",
+        "offensive",
+        "inside",
+        "havana",
+        "shipyard",
+        "bbc",
+        "correspondent",
+        "grant",
+        "sees",
+        "destroyed",
+        "facility",
+        "days",
+        "strike"
+      ],
+      "firstSeenAt": "2027-01-01T23:17:15.097Z",
+      "lastSeenAt": "2027-01-01T23:17:15.097Z",
+      "candidates": [
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Did Iran supply Cuba with drones? What we know about US claims",
+          "link": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+          "published": "Fri, 01 Jan 2027 22:32:50 +0000",
+          "summary": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
+          "keys": [
+            "url:78f9c108b1070969",
+            "title:f8095d18a6a18642"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "bbc-world",
+          "sourceName": "BBC World",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+          "canonical": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_campaign=rss&at_medium=RSS",
+          "published": "Fri, 01 Jan 2027 18:18:02 GMT",
+          "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+          "keys": [
+            "url:4a3abc7386eb6212",
+            "title:c0e0da51952ca58c"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "bbc-world",
+          "sourceName": "BBC World",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Inside Havana shipyard targeted by US strikes",
+          "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+          "canonical": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_campaign=rss&at_medium=RSS",
+          "published": "Fri, 01 Jan 2027 17:12:38 GMT",
+          "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+          "keys": [
+            "url:30796dbe2e89a37d",
+            "title:cb62576cb68ce731"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-bc20d29370dba217",
+      "tokens": [
+        "several",
+        "injured",
+        "truck",
+        "explodes",
+        "york",
+        "least",
+        "eight",
+        "people",
+        "two",
+        "seriously",
+        "box",
+        "exploded",
+        "manhattan",
+        "french",
+        "police",
+        "investigate",
+        "explosion",
+        "dozens",
+        "examining",
+        "wreckage",
+        "eve",
+        "northern",
+        "france",
+        "left",
+        "celebratory",
+        "gunfire",
+        "during",
+        "texas",
+        "celebrations",
+        "leaves",
+        "one",
+        "dead",
+        "hurt",
+        "series",
+        "shootings",
+        "across",
+        "included",
+        "children",
+        "fell",
+        "sky",
+        "storm",
+        "hits",
+        "california",
+        "flood",
+        "alerts",
+        "remain",
+        "place",
+        "southern",
+        "due",
+        "winter",
+        "lasted",
+        "days"
+      ],
+      "firstSeenAt": "2027-01-01T23:17:15.097Z",
+      "lastSeenAt": "2027-01-01T23:17:15.097Z",
+      "candidates": [
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Several injured after truck explodes in New York",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+          "published": "Fri, 01 Jan 2027 21:49:52 +0000",
+          "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
+          "keys": [
+            "url:c4a2407994f45f3f",
+            "title:4b4de187301f2187"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "French police investigate new year explosion that injured dozens",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+          "published": "Fri, 01 Jan 2027 21:27:54 +0000",
+          "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
+          "keys": [
+            "url:fb1847bd7a889270",
+            "title:d8a04868cdd00d31"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "bbc-world",
+          "sourceName": "BBC World",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+          "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+          "canonical": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_campaign=rss&at_medium=RSS",
+          "published": "Fri, 01 Jan 2027 19:52:32 GMT",
+          "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+          "keys": [
+            "url:86542d63f3930114",
+            "title:dc045efb2ff5dfdf"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "New year storm hits California",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+          "published": "Fri, 01 Jan 2027 21:46:06 +0000",
+          "summary": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
+          "keys": [
+            "url:50fe0522a3884429",
+            "title:88df4cce2bd21999"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-b5e55970e81dd036",
+      "tokens": [
+        "carney",
+        "weighs",
+        "pushing",
+        "back",
+        "trump",
+        "escalates",
+        "trade",
+        "war",
+        "canada",
+        "decision",
+        "white",
+        "house",
+        "boost",
+        "tariffs",
+        "canadian",
+        "autos",
+        "comes",
+        "many",
+        "canadians",
+        "rather",
+        "stand",
+        "fast",
+        "give",
+        "coercion"
+      ],
+      "firstSeenAt": "2027-01-01T23:17:15.097Z",
+      "lastSeenAt": "2027-01-01T23:17:15.097Z",
+      "candidates": [
+        {
+          "sourceId": "nytimes-world",
+          "sourceName": "New York Times World",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+          "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+          "canonical": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+          "published": "Fri, 01 Jan 2027 21:28:26 +0000",
+          "summary": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
+          "keys": [
+            "url:4f51a8c201970f06",
+            "title:0fb9fd62bf32f3d3"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-2ef848bf8b60c0f3",
+      "tokens": [
+        "ethiopia",
+        "accuses",
+        "unnamed",
+        "external",
+        "parties",
+        "exploiting",
+        "sudan",
+        "war",
+        "khartoum",
+        "accused",
+        "attacking",
+        "through",
+        "paramilitary",
+        "rsf",
+        "accusation",
+        "addis",
+        "ababa",
+        "rejects"
+      ],
+      "firstSeenAt": "2027-01-01T23:17:15.097Z",
+      "lastSeenAt": "2027-01-01T23:17:15.097Z",
+      "candidates": [
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+          "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+          "published": "Fri, 01 Jan 2027 19:59:05 +0000",
+          "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+          "keys": [
+            "url:0f5644c8a894b093",
+            "title:c717386877c6be80"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    }
+  ],
   "storyIndex": [
     {
       "tokens": [
