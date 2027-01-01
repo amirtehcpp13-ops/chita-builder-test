@@ -270,8 +270,15 @@ export async function runSlot({
   if (alwaysMode) {
     const nowMs = Date.parse(now);
     const storyIndex = Array.isArray(state.storyIndex) ? state.storyIndex : [];
+    const publishedLinks = new Set(
+      (state.published ?? []).map((item) => String(item.source_url ?? '').trim()).filter(Boolean)
+    );
     const duplicateOfStory = (candidate) => {
       const text = `${candidate.title ?? ''} ${candidate.summary ?? ''}`;
+      // The same article URL was already published: never post it again, even from a pending cluster.
+      if ([candidate.link, candidate.canonical].some((link) => link && publishedLinks.has(String(link).trim()))) {
+        return { title: 'published_url' };
+      }
       const tokens = candidate.tokens ?? significantTokens(text);
       const urgency = candidate.urgency ?? urgencyOf(text);
       const hit = isDuplicateStory(tokens, storyIndex, { minOverlap: 2, minNovelty: 2, text });
