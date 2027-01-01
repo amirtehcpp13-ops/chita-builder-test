@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T17:13:13.605Z",
+  "updatedAt": "2027-01-01T17:52:15.865Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -7647,6 +7647,12 @@
       "posts": 1,
       "reason": "urgent",
       "at": "2027-01-01T17:13:13.604Z"
+    },
+    "2027-01-01T21:20": {
+      "status": "skipped",
+      "reason": "urgent_waiting",
+      "posts": 0,
+      "at": "2027-01-01T17:52:15.864Z"
     }
   },
   "published": [
@@ -8948,7 +8954,546 @@
       "at": "2027-01-01T17:13:13.604Z"
     }
   ],
-  "urgentPending": [],
+  "urgentPending": [
+    {
+      "id": "urgent-d592011c8b0a9cf4",
+      "tokens": [
+        "cuba",
+        "relying",
+        "china",
+        "develop",
+        "drones",
+        "intel",
+        "assessment",
+        "claims",
+        "reveals",
+        "havana",
+        "growing",
+        "military",
+        "ties",
+        "beijing",
+        "questions",
+        "attack",
+        "castro",
+        "makes",
+        "first",
+        "address",
+        "since",
+        "stepped",
+        "communist",
+        "party",
+        "leader",
+        "remains",
+        "influential",
+        "political",
+        "sphere",
+        "floods",
+        "landslides",
+        "hit",
+        "indonesia",
+        "affected",
+        "least",
+        "six",
+        "provinces",
+        "five",
+        "people",
+        "killed",
+        "russia",
+        "ukraine",
+        "accuse",
+        "each",
+        "other",
+        "ceasefire",
+        "violations",
+        "accused",
+        "violating",
+        "mediated",
+        "casting",
+        "further",
+        "doubt",
+        "fragile",
+        "truce",
+        "kyiv",
+        "russian",
+        "attacks",
+        "civilians",
+        "hour",
+        "came",
+        "effect",
+        "while",
+        "moscow",
+        "committed",
+        "temporary",
+        "due",
+        "expire",
+        "later",
+        "friday",
+        "evening",
+        "france",
+        "correspondent",
+        "emmanuelle",
+        "chaze",
+        "latest"
+      ],
+      "firstSeenAt": "2027-01-01T17:52:01.469Z",
+      "lastSeenAt": "2027-01-01T17:52:01.469Z",
+      "candidates": [
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Cuba relying on China to develop drones, US intel assessment claims: Report",
+          "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+          "published": "Fri, 01 Jan 2027 17:42:13 +0000",
+          "summary": "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
+          "keys": [
+            "url:061a3d3d66ad5527",
+            "title:46a1a0c44628d812"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Cuba’s Castro makes first address since US attack",
+          "link": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+          "published": "Fri, 01 Jan 2027 15:30:23 +0000",
+          "summary": "Castro stepped down as Communist Party leader in 2021 but remains influential in Cuba's political sphere.",
+          "keys": [
+            "url:5d86e8cea02cdaef",
+            "title:19a085922c36cbc8"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "New Year floods and landslides hit Indonesia",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+          "published": "Fri, 01 Jan 2027 17:11:11 +0000",
+          "summary": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
+          "keys": [
+            "url:e639e2410d01c29a",
+            "title:4b02c107f83e1733"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "france24",
+          "sourceName": "France 24",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Russia, Ukraine accuse each other of ceasefire violations",
+          "link": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+          "canonical": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+          "published": "Fri, 01 Jan 2027 16:50:24 GMT",
+          "summary": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48-hour ceasefire came into effect, while Moscow claims Ukraine has committed more than 4,000 violations. The temporary truce is due to expire later this Friday evening. France 24 correspondent Emmanuelle Chaze reports the latest.",
+          "keys": [
+            "url:3b395ee17ebd190d",
+            "title:f12e9e3c6dd7da8a"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-14dbd9ac1324f091",
+      "tokens": [
+        "rescues",
+        "continue",
+        "die",
+        "two",
+        "avalanches",
+        "indian",
+        "administered",
+        "kashmir",
+        "many",
+        "people",
+        "remain",
+        "missing",
+        "left",
+        "gund",
+        "gul",
+        "sheikh",
+        "abdulahan",
+        "villages",
+        "cut",
+        "deadly",
+        "avalanche",
+        "villagers",
+        "warned",
+        "danger",
+        "above",
+        "rescuers",
+        "found",
+        "five",
+        "survivors",
+        "bodies",
+        "far",
+        "some",
+        "residents",
+        "area",
+        "local",
+        "government",
+        "ignored",
+        "pleas",
+        "build",
+        "barriers",
+        "nearby",
+        "ridge",
+        "kashmiri",
+        "man",
+        "mourns",
+        "family",
+        "members",
+        "killed",
+        "least",
+        "feared",
+        "dead",
+        "hit",
+        "gurez",
+        "valley",
+        "every",
+        "step",
+        "take",
+        "victory",
+        "one",
+        "swiss",
+        "ski",
+        "resort",
+        "fire",
+        "crans",
+        "montana",
+        "remembers",
+        "those",
+        "life",
+        "changing",
+        "injuries",
+        "still",
+        "rebuilding",
+        "lives",
+        "palestinian",
+        "children",
+        "injured",
+        "during",
+        "israeli",
+        "settler",
+        "attack",
+        "west",
+        "bank",
+        "palestine",
+        "red",
+        "crescent",
+        "society",
+        "small",
+        "sustained",
+        "pepper",
+        "sprayed",
+        "settlers"
+      ],
+      "firstSeenAt": "2027-01-01T17:52:01.469Z",
+      "lastSeenAt": "2027-01-01T17:52:01.469Z",
+      "candidates": [
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+          "link": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+          "published": "Fri, 01 Jan 2027 17:33:51 +0000",
+          "summary": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
+          "keys": [
+            "url:308f02e8e58e9c78",
+            "title:2d6ed485b3121eb6"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "nytimes-world",
+          "sourceName": "New York Times World",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+          "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+          "canonical": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+          "published": "Fri, 01 Jan 2027 16:06:53 +0000",
+          "summary": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
+          "keys": [
+            "url:92e190d20009faac",
+            "title:44fe5ac3e6ee073d"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Kashmiri man mourns 28 family members killed in avalanche",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+          "published": "Fri, 01 Jan 2027 15:42:13 +0000",
+          "summary": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
+          "keys": [
+            "url:046a186def553f0d",
+            "title:f872f12aa3d165aa"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "bbc-world",
+          "sourceName": "BBC World",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+          "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+          "canonical": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_campaign=rss&at_medium=RSS",
+          "published": "Fri, 01 Jan 2027 15:21:46 GMT",
+          "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+          "keys": [
+            "url:3fe50a8c652da3ce",
+            "title:a756a85e1a4e1b9a"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+          "link": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+          "published": "Fri, 01 Jan 2027 17:06:40 +0000",
+          "summary": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
+          "keys": [
+            "url:e8ccc699ae1f77e8",
+            "title:7fdd855f24c88dd8"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-4df4c7b9dd559529",
+      "tokens": [
+        "جنبش",
+        "جهاد",
+        "اسلامی",
+        "آتش",
+        "پوششی",
+        "ادامه",
+        "نسل",
+        "کشی",
+        "غزه",
+        "فلسطین",
+        "انتقاد",
+        "تداوم",
+        "حملات",
+        "آویو",
+        "کشتار",
+        "فلسطینیان",
+        "دانست",
+        "میانجی",
+        "ضامنین",
+        "خواست",
+        "توقف",
+        "فوری",
+        "تجاوزات",
+        "اقدام",
+        "کنند"
+      ],
+      "firstSeenAt": "2027-01-01T17:52:01.469Z",
+      "lastSeenAt": "2027-01-01T17:52:01.469Z",
+      "candidates": [
+        {
+          "sourceId": "mehrnews",
+          "sourceName": "خبرگزاری مهر",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "جنبش جهاد اسلامی: آتش‌بس پوششی برای ادامه نسل‌کشی در غزه است",
+          "link": "https://www.mehrnews.com/news/7060732/%D8%AC%D9%86%D8%A8%D8%B4-%D8%AC%D9%87%D8%A7%D8%AF-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D8%A2%D8%AA%D8%B4-%D8%A8%D8%B3-%D9%BE%D9%88%D8%B4%D8%B4%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%AF%D8%A7%D9%85%D9%87-%D9%86%D8%B3%D9%84-%DA%A9%D8%B4%DB%8C-%D8%AF%D8%B1-%D8%BA%D8%B2%D9%87-%D8%A7%D8%B3%D8%AA",
+          "canonical": "https://www.mehrnews.com/news/7060732/%D8%AC%D9%86%D8%A8%D8%B4-%D8%AC%D9%87%D8%A7%D8%AF-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D8%A2%D8%AA%D8%B4-%D8%A8%D8%B3-%D9%BE%D9%88%D8%B4%D8%B4%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%AF%D8%A7%D9%85%D9%87-%D9%86%D8%B3%D9%84-%DA%A9%D8%B4%DB%8C-%D8%AF%D8%B1-%D8%BA%D8%B2%D9%87-%D8%A7%D8%B3%D8%AA",
+          "published": "Fri, 01 Jan 2027 17:23:27 GMT",
+          "summary": "جهاد اسلامی فلسطین با انتقاد از تداوم حملات تل آویو به غزه، آتش‌بس را پوششی برای ادامه کشتار فلسطینیان دانست و از میانجی‌ها و ضامنین خواست برای توقف فوری تجاوزات اقدام کنند.",
+          "keys": [
+            "url:cb7f5543c9b13877",
+            "title:a6c23276b02de836"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-c71be4d3cea2a6ff",
+      "tokens": [
+        "macron",
+        "delivers",
+        "final",
+        "address",
+        "ahead",
+        "departure",
+        "spring",
+        "french",
+        "president",
+        "emmanuel",
+        "delivered",
+        "annual",
+        "eve",
+        "thursday",
+        "night",
+        "marking",
+        "such",
+        "speech",
+        "leaving",
+        "office",
+        "simon",
+        "moritz",
+        "looks",
+        "back",
+        "key",
+        "moments",
+        "messages",
+        "lame",
+        "duck",
+        "trump",
+        "democrat",
+        "congress",
+        "watch",
+        "politics",
+        "jazeera",
+        "examines",
+        "expect",
+        "girds",
+        "era",
+        "escalates",
+        "trade",
+        "war",
+        "canada",
+        "vehicle",
+        "tariffs",
+        "ringing",
+        "fresh",
+        "escalation",
+        "ongoing",
+        "donald",
+        "ordered",
+        "round",
+        "duties",
+        "canadian",
+        "vehicles",
+        "prime",
+        "minister",
+        "mark",
+        "carney",
+        "firing",
+        "caitlin",
+        "brown"
+      ],
+      "firstSeenAt": "2027-01-01T17:52:01.469Z",
+      "lastSeenAt": "2027-01-01T17:52:01.469Z",
+      "candidates": [
+        {
+          "sourceId": "france24",
+          "sourceName": "France 24",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Macron delivers his final New Year's address ahead of departure this spring",
+          "link": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
+          "canonical": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
+          "published": "Fri, 01 Jan 2027 16:41:20 GMT",
+          "summary": "French President Emmanuel Macron delivered his annual New Year's Eve address on Thursday night, marking his final such speech before leaving office this spring. Simon Moritz looks back at the key moments and messages from his address.",
+          "keys": [
+            "url:4b11aae7eeeaa24b",
+            "title:723b6cea0d1f212c"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
+          "link": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
+          "published": "Fri, 01 Jan 2027 15:48:31 +0000",
+          "summary": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.",
+          "keys": [
+            "url:26783d1c9b729e13",
+            "title:307599e9ea6e7b6f"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "france24",
+          "sourceName": "France 24",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Trump escalates trade war with Canada over vehicle tariffs",
+          "link": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
+          "canonical": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
+          "published": "Fri, 01 Jan 2027 15:07:29 GMT",
+          "summary": "The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump has ordered a new round of duties on Canadian vehicles, and Prime Minister Mark Carney is firing back. Caitlin Brown reports.",
+          "keys": [
+            "url:da9e01c6ea45281f",
+            "title:b113c3bf7fc6523b"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    }
+  ],
   "storyIndex": [
     {
       "tokens": [
