@@ -161,6 +161,68 @@
       ],
       "type": "news",
       "enabled": true
+    },
+    {
+      "id": "jpost",
+      "name": "Jerusalem Post",
+      "feed_url": "https://www.jpost.com/rss/rssfeedsfrontpage.aspx",
+      "origin": "foreign",
+      "lang": "en",
+      "categories": [
+        "world",
+        "iran"
+      ],
+      "type": "news",
+      "enabled": true
+    },
+    {
+      "id": "axios",
+      "name": "Axios",
+      "feed_url": "https://api.axios.com/feed/",
+      "origin": "foreign",
+      "lang": "en",
+      "categories": [
+        "world"
+      ],
+      "type": "news",
+      "enabled": true
+    },
+    {
+      "id": "wapo",
+      "name": "Washington Post",
+      "feed_url": "https://feeds.washingtonpost.com/rss/world",
+      "origin": "foreign",
+      "lang": "en",
+      "categories": [
+        "world"
+      ],
+      "type": "news",
+      "enabled": true
+    },
+    {
+      "id": "fox-news",
+      "name": "Fox News World",
+      "feed_url": "https://moxie.foxnews.com/google-publisher/world.xml",
+      "origin": "foreign",
+      "lang": "en",
+      "categories": [
+        "world"
+      ],
+      "type": "news",
+      "enabled": true
+    },
+    {
+      "id": "jns",
+      "name": "Jewish News Syndicate",
+      "feed_url": "https://www.jns.org/feed/",
+      "origin": "foreign",
+      "lang": "en",
+      "categories": [
+        "world",
+        "iran"
+      ],
+      "type": "news",
+      "enabled": true
     }
   ]
 }
