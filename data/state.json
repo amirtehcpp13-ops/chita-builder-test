@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T02:14:23.161Z",
+  "updatedAt": "2027-01-01T03:08:02.506Z",
   "seen": {
     "url:8ef3e235725db59e": {
       "at": "2026-12-23T22:13:01.886Z",
@@ -4691,6 +4691,86 @@
       "at": "2027-01-01T01:08:32.587Z",
       "sourceId": "mehrnews",
       "title": "فرودگاه بندرعباس هیچ‌گونه اصابتی نداشته است"
+    },
+    "url:c704687356288281": {
+      "at": "2027-01-01T03:07:34.269Z",
+      "sourceId": "bbc-world",
+      "title": "At least 60 dead after avalanche buries Kashmir village"
+    },
+    "title:b81424b6441c84e1": {
+      "at": "2027-01-01T03:07:34.269Z",
+      "sourceId": "bbc-world",
+      "title": "At least 60 dead after avalanche buries Kashmir village"
+    },
+    "url:6afeedd23f923b94": {
+      "at": "2027-01-01T03:07:34.269Z",
+      "sourceId": "france24",
+      "title": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65"
+    },
+    "title:314ca776ebdaaa65": {
+      "at": "2027-01-01T03:07:34.269Z",
+      "sourceId": "france24",
+      "title": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65"
+    },
+    "url:89d0d71b1d145a2a": {
+      "at": "2027-01-01T03:07:34.269Z",
+      "sourceId": "aljazeera",
+      "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps"
+    },
+    "title:36e541ad38033862": {
+      "at": "2027-01-01T03:07:34.269Z",
+      "sourceId": "aljazeera",
+      "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps"
+    },
+    "url:29d8dd37c4977d3b": {
+      "at": "2027-01-01T03:07:34.269Z",
+      "sourceId": "aljazeera",
+      "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes"
+    },
+    "title:c22d570c1bb8b6c5": {
+      "at": "2027-01-01T03:07:34.269Z",
+      "sourceId": "aljazeera",
+      "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes"
+    },
+    "url:917fbf6f107520a2": {
+      "at": "2027-01-01T03:07:34.269Z",
+      "sourceId": "bbc-world",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation"
+    },
+    "title:834655a5d6066d2f": {
+      "at": "2027-01-01T03:07:34.269Z",
+      "sourceId": "bbc-world",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation"
+    },
+    "url:f947cb4054a2aec1": {
+      "at": "2027-01-01T03:07:34.269Z",
+      "sourceId": "aljazeera",
+      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba"
+    },
+    "title:467862bdd479e9a4": {
+      "at": "2027-01-01T03:07:34.269Z",
+      "sourceId": "aljazeera",
+      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba"
+    },
+    "url:9fd483965572d118": {
+      "at": "2027-01-01T03:07:34.269Z",
+      "sourceId": "aljazeera",
+      "title": "Betting on the Cuba strike: What we know"
+    },
+    "title:56bb9b0e18e13490": {
+      "at": "2027-01-01T03:07:34.269Z",
+      "sourceId": "aljazeera",
+      "title": "Betting on the Cuba strike: What we know"
+    },
+    "url:237bb2dd7560fcda": {
+      "at": "2027-01-01T03:07:34.269Z",
+      "sourceId": "bbc-world",
+      "title": "Trump says US working to get stranded Americans out of Cuba"
+    },
+    "title:afcf68cf7c92ae9e": {
+      "at": "2027-01-01T03:07:34.269Z",
+      "sourceId": "bbc-world",
+      "title": "Trump says US working to get stranded Americans out of Cuba"
     }
   },
   "slots": {
@@ -5025,6 +5105,12 @@
       "reason": "urgent_waiting",
       "posts": 0,
       "at": "2027-01-01T02:14:23.160Z"
+    },
+    "2027-01-01T06:30": {
+      "status": "sent",
+      "posts": 1,
+      "reason": "urgent",
+      "at": "2027-01-01T03:08:02.505Z"
     }
   },
   "published": [
@@ -6099,1060 +6185,34 @@
       "method": "sendPhoto",
       "slot": "2027-01-01T04:30",
       "at": "2027-01-01T01:08:49.533Z"
+    },
+    {
+      "title": "🚨 ترامپ شرط‌بندی روی جنگ را ممنوع کرد و حمله به کوبا خبرساز",
+      "category": "world",
+      "post_type": "breaking",
+      "importance": 5,
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33d4fea986-1798558974.jpg?resize=1920%2C1440",
+      "source_url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+      "sourceId": "aljazeera",
+      "sourceName": "Al Jazeera",
+      "origin": "foreign",
+      "lang": "en",
+      "dedupe_key": "cuba-strike-betting-ban",
+      "sourceTitle": "Betting on the Cuba strike: What we know",
+      "sourcePublished": "Fri, 01 Jan 2027 00:58:06 +0000",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "urgent": true,
+      "messageId": 131,
+      "method": "sendPhoto",
+      "slot": "2027-01-01T06:30",
+      "at": "2027-01-01T03:08:02.505Z"
     }
   ],
-  "urgentPending": [
-    {
-      "id": "urgent-a733b4726bbb5378",
-      "tokens": [
-        "فوری",
-        "ادعای",
-        "ترامپ",
-        "مورد",
-        "برنامه",
-        "ایران",
-        "رئیس",
-        "جمهور",
-        "تروریست",
-        "آمریکا",
-        "بیان",
-        "نظرات",
-        "کذب",
-        "نقیض",
-        "شهرت",
-        "شکل",
-        "ضمنی",
-        "ادعا",
-        "قصد",
-        "حمله",
-        "نظامی",
-        "ندارد",
-        "اطلاعیه",
-        "سپاه",
-        "احتمال",
-        "شنیده",
-        "شدن",
-        "صدای",
-        "انفجار",
-        "کرمانشاه",
-        "جای",
-        "هیچ",
-        "گونه",
-        "نگرانی",
-        "وجود",
-        "معاون",
-        "روابط",
-        "عمومی",
-        "حضرت",
-        "نبی",
-        "اکرم",
-        "استان",
-        "اجرای",
-        "عملیات",
-        "فنی",
-        "انهدام",
-        "مهمات",
-        "عمل",
-        "نکرده",
-        "جنگ",
-        "تحمیلی",
-        "داد",
-        "صداهای",
-        "احتمالی",
-        "ناشی",
-        "کنترل",
-        "ریزی",
-        "کاهش",
-        "درصدی",
-        "خطر",
-        "سقوط",
-        "سالمندان",
-        "تغییرات",
-        "ساده",
-        "خانه",
-        "راهکارها",
-        "انجمن",
-        "علمی",
-        "تأکید",
-        "ضرورت",
-        "توجه",
-        "محیط",
-        "زندگی",
-        "دوران",
-        "سالمندی",
-        "شناسایی",
-        "عوامل",
-        "منزل",
-        "تواند",
-        "میزان",
-        "وقوع",
-        "حدود",
-        "درصد",
-        "دهد",
-        "نتانیاهو",
-        "متقاعد",
-        "کرده",
-        "بودم",
-        "اقدام",
-        "صورت",
-        "نگیرد",
-        "نخست",
-        "وزیر",
-        "سابق",
-        "رژیم",
-        "صهیونیستی",
-        "مدعی",
-        "توانسته",
-        "دونالد",
-        "جمهوری",
-        "تحریک",
-        "کند",
-        "فعالیت",
-        "۱۹۰۰۰۰",
-        "پرستار",
-        "نظام",
-        "سلامت",
-        "سهم",
-        "پرستاران",
-        "منابع",
-        "برسد",
-        "نایب",
-        "اول",
-        "شورای",
-        "عالی",
-        "پرستاری",
-        "اینکه",
-        "۱۴۰۴حدود",
-        "حداقل",
-        "انتظار",
-        "جامعه",
-        "گروه",
-        "هدف",
-        "توقف",
-        "سفر",
-        "مقامات",
-        "تهران",
-        "آکسیوس",
-        "وزرای",
-        "خارجه",
-        "قطر",
-        "ترکیه",
-        "عربستان",
-        "سعودی",
-        "مصر",
-        "پاکستان",
-        "قرار",
-        "کنند",
-        "کیم",
-        "جونگ",
-        "اون",
-        "موفقیت",
-        "پدافند",
-        "هوایی",
-        "کره",
-        "شمالی",
-        "رهگیری",
-        "موشک",
-        "های",
-        "بالستیک",
-        "رهبر",
-        "سامانه",
-        "بومی",
-        "شکار",
-        "آسمان",
-        "رونمایی",
-        "فوق",
-        "پیشرفته",
-        "سطح",
-        "بالایی",
-        "فناوری",
-        "رسیده",
-        "ایم",
-        "بازدید",
-        "کارخانه",
-        "تسلیحاتی",
-        "دست",
-        "یافته",
-        "ایرنا",
-        "بزرگ",
-        "ترین",
-        "آرزوی",
-        "آوارگان",
-        "غزه",
-        "۲۰۲۷",
-        "آغاز",
-        "میلادی",
-        "آرزوهای",
-        "نوار",
-        "سایه",
-        "تداوم",
-        "بحران",
-        "انسانی",
-        "وخامت",
-        "شرایط",
-        "معیشتی",
-        "ابتدایی",
-        "نیازها",
-        "محدود",
-        "خواسته",
-        "یافتن",
-        "سرپناهی",
-        "امن",
-        "محافظت",
-        "برابر",
-        "سرما",
-        "باران",
-        "شدید",
-        "سیلاب",
-        "گردان",
-        "سیدالشهدا",
-        "عراق",
-        "بدون",
-        "حضور",
-        "دبیر",
-        "سیدالشهدای",
-        "اشاره",
-        "پایان",
-        "ابراز",
-        "امیدواری",
-        "تکمیل",
-        "روند",
-        "بازیابی",
-        "حاکمیت",
-        "ملی",
-        "تقویت",
-        "توان",
-        "دفاعی",
-        "نیروهای",
-        "مسلح",
-        "تبدیل",
-        "شود",
-        "آتش",
-        "بازی",
-        "صلح",
-        "استقبال",
-        "رود",
-        "سیدنی",
-        "توکیو",
-        "دوبی",
-        "لندن",
-        "برگزاری",
-        "جشن",
-        "نمایش",
-        "آیین",
-        "سنتی",
-        "رفته",
-        "اند",
-        "امید",
-        "رفاه",
-        "همراه",
-        "باشد",
-        "برق",
-        "اروپا",
-        "گران",
-        "قیمت",
-        "انرژی",
-        "۲۰۲۲",
-        "رسید",
-        "۲۰۲۶",
-        "حالی",
-        "رساند",
-        "بالاترین",
-        "تولید",
-        "خورشیدی",
-        "بادی",
-        "رکوردهای",
-        "جدیدی",
-        "یافت",
-        "نتوانست",
-        "وابستگی",
-        "دیرینه",
-        "گاز",
-        "ببرد",
-        "صمت",
-        "متخصصان",
-        "ایرانی",
-        "تأسیسات",
-        "آسیب",
-        "دیده",
-        "پارس",
-        "جنوبی",
-        "بازسازی",
-        "بوشهر",
-        "صنعت",
-        "معدن",
-        "تجارت",
-        "مهندسی",
-        "تخصص",
-        "داخلی",
-        "همکاری",
-        "شرکت",
-        "بازگشت",
-        "مدار",
-        "کیفیت",
-        "مطلوب",
-        "امکان",
-        "پذیر",
-        "بمب",
-        "آمریکایی",
-        "نابودی",
-        "کوه",
-        "کلنگ",
-        "واشنگتن",
-        "پست",
-        "اذعان",
-        "قدرتمندترین",
-        "غیر",
-        "هسته",
-        "نهفته",
-        "گزلا",
-        "ندارند",
-        "مسئول",
-        "اینترنت",
-        "کسی",
-        "کندی",
-        "مسئله",
-        "چندوجهی",
-        "ریشه",
-        "باید",
-        "مجموعه",
-        "خارجی",
-        "محدودیت",
-        "دسترسی",
-        "خدمات",
-        "المللی",
-        "تحریم",
-        "ضعف",
-        "زیرساخت",
-        "ارتباطی",
-        "عقب",
-        "ماندگی",
-        "شبکه",
-        "عملکرد",
-        "اپراتورها",
-        "چالش",
-        "ارتباطات",
-        "جست",
-        "وجو",
-        "عواملی",
-        "کنار",
-        "ابهام",
-        "مسئولیت",
-        "نهادهای",
-        "دخیل"
-      ],
-      "firstSeenAt": "2027-01-01T02:13:55.434Z",
-      "lastSeenAt": "2027-01-01T02:13:55.434Z",
-      "candidates": [
-        {
-          "sourceId": "hamshahri",
-          "sourceName": "همشهری آنلاین",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "فوری | ادعای ترامپ در مورد برنامه فوری‌ برای ایران",
-          "link": "https://www.hamshahrionline.ir/news/1099571/%D9%81%D9%88%D8%B1%DB%8C-%D8%A7%D8%AF%D8%B9%D8%A7%DB%8C-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%AF%D8%B1-%D9%85%D9%88%D8%B1%D8%AF-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%81%D9%88%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
-          "canonical": "https://www.hamshahrionline.ir/news/1099571/%D9%81%D9%88%D8%B1%DB%8C-%D8%A7%D8%AF%D8%B9%D8%A7%DB%8C-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%AF%D8%B1-%D9%85%D9%88%D8%B1%D8%AF-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%81%D9%88%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
-          "published": "Fri, 01 Jan 2027 02:07:15 GMT",
-          "summary": "رئیس‌جمهور تروریست آمریکا که به بیان نظرات کذب و ضد و نقیض شهرت دارد، به شکل ضمنی ادعا کرد که قصد حمله نظامی به ایران را ندارد",
-          "keys": [
-            "url:00e6ea86407ce6fb",
-            "title:779e712c7eebaee6"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran"
-          ]
-        },
-        {
-          "sourceId": "hamshahri",
-          "sourceName": "همشهری آنلاین",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "اطلاعیه سپاه درباره احتمال شنیده شدن صدای انفجار در کرمانشاه؛ جای هیچ‌گونه نگرانی برای مردم وجود ندارد",
-          "link": "https://www.hamshahrionline.ir/news/1099570/%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%DB%8C%D9%87-%D8%B3%D9%BE%D8%A7%D9%87-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84-%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%B5%D8%AF%D8%A7%DB%8C-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%DA%A9%D8%B1%D9%85%D8%A7%D9%86%D8%B4%D8%A7%D9%87",
-          "canonical": "https://www.hamshahrionline.ir/news/1099570/%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%DB%8C%D9%87-%D8%B3%D9%BE%D8%A7%D9%87-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84-%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%B5%D8%AF%D8%A7%DB%8C-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%DA%A9%D8%B1%D9%85%D8%A7%D9%86%D8%B4%D8%A7%D9%87",
-          "published": "Fri, 01 Jan 2027 02:00:59 GMT",
-          "summary": "معاون روابط عمومی سپاه حضرت نبی‌اکرم (ص) استان کرمانشاه از اجرای عملیات فنی انهدام مهمات عمل‌نکرده جنگ تحمیلی خبر داد و گفت: صداهای احتمالی ناشی از این عملیات، کنترل‌شده و برنامه‌ریزی‌شده است و جای هیچ‌گونه نگرانی برای مردم وجود ندارد.",
-          "keys": [
-            "url:330632681c14dd44",
-            "title:06d0783f6f54ef85"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran"
-          ]
-        },
-        {
-          "sourceId": "isna",
-          "sourceName": "ایسنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "کاهش ۳۸ درصدی خطر سقوط سالمندان با تغییرات ساده در خانه + راهکارها",
-          "link": "https://www.isna.ir/news/1405101006285/%DA%A9%D8%A7%D9%87%D8%B4-%DB%B3%DB%B8-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D8%AE%D8%B7%D8%B1-%D8%B3%D9%82%D9%88%D8%B7-%D8%B3%D8%A7%D9%84%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D8%A8%D8%A7-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA-%D8%B3%D8%A7%D8%AF%D9%87-%D8%AF%D8%B1-%D8%AE%D8%A7%D9%86%D9%87-%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1%D9%87%D8%A7",
-          "canonical": "https://www.isna.ir/news/1405101006285/%DA%A9%D8%A7%D9%87%D8%B4-%DB%B3%DB%B8-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D8%AE%D8%B7%D8%B1-%D8%B3%D9%82%D9%88%D8%B7-%D8%B3%D8%A7%D9%84%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D8%A8%D8%A7-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA-%D8%B3%D8%A7%D8%AF%D9%87-%D8%AF%D8%B1-%D8%AE%D8%A7%D9%86%D9%87-%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1%D9%87%D8%A7",
-          "published": "Fri, 01 Jan 2027 01:55:00 GMT",
-          "summary": "رئیس انجمن علمی سالمندان ایران با تأکید بر ضرورت توجه به محیط زندگی در دوران سالمندی گفت: شناسایی و کاهش عوامل خطر سقوط در محیط منزل می تواند میزان وقوع سقوط را در سالمندان پر خطر تا حدود ۳۸ درصد کاهش دهد.",
-          "keys": [
-            "url:0c8a2db7c737b797",
-            "title:2de5ad3d20699b8b"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "hamshahri",
-          "sourceName": "همشهری آنلاین",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "نتانیاهو: ترامپ را برای حمله علیه ایران متقاعد کرده بودم | اگر اقدام نظامی صورت نگیرد...",
-          "link": "https://www.hamshahrionline.ir/news/1099566/%D9%86%D8%AA%D8%A7%D9%86%DB%8C%D8%A7%D9%87%D9%88-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D9%85%D9%84%D9%87-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%85%D8%AA%D9%82%D8%A7%D8%B9%D8%AF-%DA%A9%D8%B1%D8%AF%D9%87-%D8%A8%D9%88%D8%AF%D9%85-%D8%A7%DA%AF%D8%B1",
-          "canonical": "https://www.hamshahrionline.ir/news/1099566/%D9%86%D8%AA%D8%A7%D9%86%DB%8C%D8%A7%D9%87%D9%88-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D9%85%D9%84%D9%87-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%85%D8%AA%D9%82%D8%A7%D8%B9%D8%AF-%DA%A9%D8%B1%D8%AF%D9%87-%D8%A8%D9%88%D8%AF%D9%85-%D8%A7%DA%AF%D8%B1",
-          "published": "Fri, 01 Jan 2027 01:39:43 GMT",
-          "summary": "نخست‌ وزیر سابق رژیم صهیونیستی مدعی شد که توانسته است دونالد ترامپ رئیس جمهوری آمریکا را برای اقدام نظامی علیه ایران تحریک کند.",
-          "keys": [
-            "url:ff02f478c2b3d8c8",
-            "title:84e58401775cba6d"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran"
-          ]
-        },
-        {
-          "sourceId": "isna",
-          "sourceName": "ایسنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "فعالیت ۱۹۰۰۰۰ پرستار در نظام سلامت / سهم پرستاران از منابع سلامت به ۱۵ درصد برسد",
-          "link": "https://www.isna.ir/news/1405100905444/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%DB%B1%DB%B9%DB%B0%DB%B0%DB%B0%DB%B0-%D9%BE%D8%B1%D8%B3%D8%AA%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%86%D8%B8%D8%A7%D9%85-%D8%B3%D9%84%D8%A7%D9%85%D8%AA-%D8%B3%D9%87%D9%85-%D9%BE%D8%B1%D8%B3%D8%AA%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B2-%D9%85%D9%86%D8%A7%D8%A8%D8%B9-%D8%B3%D9%84%D8%A7%D9%85%D8%AA",
-          "canonical": "https://www.isna.ir/news/1405100905444/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%DB%B1%DB%B9%DB%B0%DB%B0%DB%B0%DB%B0-%D9%BE%D8%B1%D8%B3%D8%AA%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%86%D8%B8%D8%A7%D9%85-%D8%B3%D9%84%D8%A7%D9%85%D8%AA-%D8%B3%D9%87%D9%85-%D9%BE%D8%B1%D8%B3%D8%AA%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B2-%D9%85%D9%86%D8%A7%D8%A8%D8%B9-%D8%B3%D9%84%D8%A7%D9%85%D8%AA",
-          "published": "Fri, 01 Jan 2027 01:22:00 GMT",
-          "summary": "نایب‌رئیس اول شورای عالی نظام پرستاری با بیان اینکه سهم پرستاران از منابع نظام سلامت در سال ۱۴۰۴حدود ۹ درصد بود، گفت: حداقل انتظار جامعه پرستاری این است که سهم این گروه از منابع نظام سلامت به ۱۵ درصد برسد.",
-          "keys": [
-            "url:3f84382760c692f4",
-            "title:0ca9ec27c731f32d"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "hamshahri",
-          "sourceName": "همشهری آنلاین",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "با هدف توقف جنگ ؛ سفر مقامات ۵ کشور به تهران",
-          "link": "https://www.hamshahrionline.ir/news/1099569/%D8%A8%D8%A7-%D9%87%D8%AF%D9%81-%D8%AA%D9%88%D9%82%D9%81-%D8%AC%D9%86%DA%AF-%D8%B3%D9%81%D8%B1-%D9%85%D9%82%D8%A7%D9%85%D8%A7%D8%AA-%DB%B5-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A8%D9%87-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
-          "canonical": "https://www.hamshahrionline.ir/news/1099569/%D8%A8%D8%A7-%D9%87%D8%AF%D9%81-%D8%AA%D9%88%D9%82%D9%81-%D8%AC%D9%86%DA%AF-%D8%B3%D9%81%D8%B1-%D9%85%D9%82%D8%A7%D9%85%D8%A7%D8%AA-%DB%B5-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A8%D9%87-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
-          "published": "Fri, 01 Jan 2027 01:56:50 GMT",
-          "summary": "آکسیوس مدعی شد که وزرای خارجه قطر، ترکیه، عربستان سعودی، مصر و پاکستان قرار است روز یکشنبه به تهران سفر کنند.",
-          "keys": [
-            "url:27658ba1cde3bf68",
-            "title:9253e41655d84b5a"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran"
-          ]
-        },
-        {
-          "sourceId": "isna",
-          "sourceName": "ایسنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "کیم جونگ اون از موفقیت پدافند هوایی کره شمالی در رهگیری موشک‌های بالستیک خبر داد",
-          "link": "https://www.isna.ir/news/1405101106507/%DA%A9%DB%8C%D9%85-%D8%AC%D9%88%D9%86%DA%AF-%D8%A7%D9%88%D9%86-%D8%A7%D8%B2-%D9%85%D9%88%D9%81%D9%82%DB%8C%D8%AA-%D9%BE%D8%AF%D8%A7%D9%81%D9%86%D8%AF-%D9%87%D9%88%D8%A7%DB%8C%DB%8C-%DA%A9%D8%B1%D9%87-%D8%B4%D9%85%D8%A7%D9%84%DB%8C-%D8%AF%D8%B1-%D8%B1%D9%87%DA%AF%DB%8C%D8%B1%DB%8C-%D9%85%D9%88%D8%B4%DA%A9-%D9%87%D8%A7%DB%8C",
-          "canonical": "https://www.isna.ir/news/1405101106507/%DA%A9%DB%8C%D9%85-%D8%AC%D9%88%D9%86%DA%AF-%D8%A7%D9%88%D9%86-%D8%A7%D8%B2-%D9%85%D9%88%D9%81%D9%82%DB%8C%D8%AA-%D9%BE%D8%AF%D8%A7%D9%81%D9%86%D8%AF-%D9%87%D9%88%D8%A7%DB%8C%DB%8C-%DA%A9%D8%B1%D9%87-%D8%B4%D9%85%D8%A7%D9%84%DB%8C-%D8%AF%D8%B1-%D8%B1%D9%87%DA%AF%DB%8C%D8%B1%DB%8C-%D9%85%D9%88%D8%B4%DA%A9-%D9%87%D8%A7%DB%8C",
-          "published": "Fri, 01 Jan 2027 01:57:22 GMT",
-          "summary": "رهبر کره شمالی از موفقیت یک سامانه پدافند هوایی بومی این کشور در انهدام موشک‌های بالستیک خبر داد.",
-          "keys": [
-            "url:a8540eadfeb2a00c",
-            "title:f81136357ba8a850"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "hamshahri",
-          "sourceName": "همشهری آنلاین",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "شکار موشک‌های بالستیک در آسمان؛ رونمایی کیم جونگ اون از پدافند هوایی جدید و فوق‌پیشرفته | به سطح بسیار بالایی از فناوری نظامی رسیده ایم",
-          "link": "https://www.hamshahrionline.ir/news/1099567/%D8%B4%DA%A9%D8%A7%D8%B1-%D9%85%D9%88%D8%B4%DA%A9-%D9%87%D8%A7%DB%8C-%D8%A8%D8%A7%D9%84%D8%B3%D8%AA%DB%8C%DA%A9-%D8%AF%D8%B1-%D8%A2%D8%B3%D9%85%D8%A7%D9%86-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%DA%A9%DB%8C%D9%85-%D8%AC%D9%88%D9%86%DA%AF-%D8%A7%D9%88%D9%86-%D8%A7%D8%B2-%D9%BE%D8%AF%D8%A7%D9%81%D9%86%D8%AF",
-          "canonical": "https://www.hamshahrionline.ir/news/1099567/%D8%B4%DA%A9%D8%A7%D8%B1-%D9%85%D9%88%D8%B4%DA%A9-%D9%87%D8%A7%DB%8C-%D8%A8%D8%A7%D9%84%D8%B3%D8%AA%DB%8C%DA%A9-%D8%AF%D8%B1-%D8%A2%D8%B3%D9%85%D8%A7%D9%86-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%DA%A9%DB%8C%D9%85-%D8%AC%D9%88%D9%86%DA%AF-%D8%A7%D9%88%D9%86-%D8%A7%D8%B2-%D9%BE%D8%AF%D8%A7%D9%81%D9%86%D8%AF",
-          "published": "Fri, 01 Jan 2027 01:45:02 GMT",
-          "summary": "کیم جونگ اون رهبر کره شمالی در بازدید از یک کارخانه تسلیحاتی گفت که این کشور به «سطح بسیار بالایی از فناوری‌های پیشرفته نظامی» دست یافته است.",
-          "keys": [
-            "url:6f4ce4ca8458415e",
-            "title:ee2e21302be9c6aa"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran"
-          ]
-        },
-        {
-          "sourceId": "irna",
-          "sourceName": "ایرنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "کیم: کره شمالی به سطح بسیار بالایی از فناوری نظامی رسیده است",
-          "link": "https://www.irna.ir/news/86364957/%DA%A9%DB%8C%D9%85-%DA%A9%D8%B1%D9%87-%D8%B4%D9%85%D8%A7%D9%84%DB%8C-%D8%A8%D9%87-%D8%B3%D8%B7%D8%AD-%D8%A8%D8%B3%DB%8C%D8%A7%D8%B1-%D8%A8%D8%A7%D9%84%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%D9%81%D9%86%D8%A7%D9%88%D8%B1%DB%8C-%D9%86%D8%B8%D8%A7%D9%85%DB%8C-%D8%B1%D8%B3%DB%8C%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
-          "canonical": "https://www.irna.ir/news/86364957/%DA%A9%DB%8C%D9%85-%DA%A9%D8%B1%D9%87-%D8%B4%D9%85%D8%A7%D9%84%DB%8C-%D8%A8%D9%87-%D8%B3%D8%B7%D8%AD-%D8%A8%D8%B3%DB%8C%D8%A7%D8%B1-%D8%A8%D8%A7%D9%84%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%D9%81%D9%86%D8%A7%D9%88%D8%B1%DB%8C-%D9%86%D8%B8%D8%A7%D9%85%DB%8C-%D8%B1%D8%B3%DB%8C%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
-          "published": "Fri, 01 Jan 2027 01:30:00 GMT",
-          "summary": "تهران- ایرنا- کیم جونگ اون رهبر کره شمالی در بازدید از یک کارخانه تسلیحاتی گفت که این کشور به «سطح بسیار بالایی از فناوری‌های پیشرفته نظامی» دست یافته است.",
-          "keys": [
-            "url:445c5c25a0d7e837",
-            "title:4c675bfc2f699540"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "isna",
-          "sourceName": "ایسنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "بزرگ‌ترین آرزوی آوارگان غزه در سال ۲۰۲۷",
-          "link": "https://www.isna.ir/news/1405101106505/%D8%A8%D8%B2%D8%B1%DA%AF-%D8%AA%D8%B1%DB%8C%D9%86-%D8%A2%D8%B1%D8%B2%D9%88%DB%8C-%D8%A2%D9%88%D8%A7%D8%B1%DA%AF%D8%A7%D9%86-%D8%BA%D8%B2%D9%87-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-%DB%B2%DB%B0%DB%B2%DB%B7",
-          "canonical": "https://www.isna.ir/news/1405101106505/%D8%A8%D8%B2%D8%B1%DA%AF-%D8%AA%D8%B1%DB%8C%D9%86-%D8%A2%D8%B1%D8%B2%D9%88%DB%8C-%D8%A2%D9%88%D8%A7%D8%B1%DA%AF%D8%A7%D9%86-%D8%BA%D8%B2%D9%87-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-%DB%B2%DB%B0%DB%B2%DB%B7",
-          "published": "Fri, 01 Jan 2027 01:50:14 GMT",
-          "summary": "با آغاز سال ۲۰۲۷ میلادی، آرزوهای آوارگان نوار غزه در سایه تداوم بحران انسانی و وخامت شرایط معیشتی، به ابتدایی‌ترین نیازها محدود شده است؛ به‌ گونه‌ای که اکنون مهم‌ترین خواسته آنها، یافتن سرپناهی امن برای محافظت از خود در برابر سرما، باران‌های شدید و سیلاب است.",
-          "keys": [
-            "url:a7b52978b29d2b28",
-            "title:f317047fffa6250e"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "isna",
-          "sourceName": "ایسنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "گردان‌های سیدالشهدا: عراق سال جدید را بدون حضور نظامی آمریکا آغاز می‌کند",
-          "link": "https://www.isna.ir/news/1405101106504/%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%B3%DB%8C%D8%AF%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D8%A7-%D8%B9%D8%B1%D8%A7%D9%82-%D8%B3%D8%A7%D9%84-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B1%D8%A7-%D8%A8%D8%AF%D9%88%D9%86-%D8%AD%D8%B6%D9%88%D8%B1-%D9%86%D8%B8%D8%A7%D9%85%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7",
-          "canonical": "https://www.isna.ir/news/1405101106504/%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%B3%DB%8C%D8%AF%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D8%A7-%D8%B9%D8%B1%D8%A7%D9%82-%D8%B3%D8%A7%D9%84-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B1%D8%A7-%D8%A8%D8%AF%D9%88%D9%86-%D8%AD%D8%B6%D9%88%D8%B1-%D9%86%D8%B8%D8%A7%D9%85%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7",
-          "published": "Fri, 01 Jan 2027 01:45:44 GMT",
-          "summary": "دبیر کل گردان‌های سیدالشهدای عراق با اشاره به پایان حضور نظامی آمریکا در این کشور ابراز امیدواری کرد سال ۲۰۲۷ میلادی به سال تکمیل روند بازیابی حاکمیت ملی عراق و تقویت توان دفاعی نیروهای مسلح تبدیل شود.",
-          "keys": [
-            "url:fcac8b12ec9ca6bc",
-            "title:d2830fd19488e93b"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "bbc-persian",
-          "sourceName": "بی‌بی‌سی فارسی",
-          "origin": "foreign",
-          "lang": "fa",
-          "title": "جهان با آتش‌بازی و آرزوی صلح به استقبال سال ۲۰۲۷ می‌رود",
-          "link": "https://www.bbc.com/persian/articles/cv1jjx14g6k3o?at_medium=RSS&at_campaign=rss",
-          "canonical": "https://www.bbc.com/persian/articles/cv1jjx14g6k3o?at_campaign=rss&at_medium=RSS",
-          "published": "Fri, 01 Jan 2027 00:33:14 GMT",
-          "summary": "از سیدنی و توکیو تا دوبی و لندن، مردم با برگزاری جشن‌ها، نمایش‌های آتش‌بازی و آیین‌های سنتی به استقبال سال ۲۰۲۷ میلادی رفته‌اند، به این امید که سال جدید با صلح و رفاه همراه باشد.",
-          "keys": [
-            "url:461c43576c52e054",
-            "title:bcf0b8cd675da704"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world",
-            "iran"
-          ]
-        },
-        {
-          "sourceId": "isna",
-          "sourceName": "ایسنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "برق اروپا به گران‌ترین قیمت از زمان بحران انرژی ۲۰۲۲ رسید",
-          "link": "https://www.isna.ir/news/1405101006393/%D8%A8%D8%B1%D9%82-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%A8%D9%87-%DA%AF%D8%B1%D8%A7%D9%86-%D8%AA%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D8%A7%D8%B2-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%DB%B2%DB%B0%DB%B2%DB%B2-%D8%B1%D8%B3%DB%8C%D8%AF",
-          "canonical": "https://www.isna.ir/news/1405101006393/%D8%A8%D8%B1%D9%82-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%A8%D9%87-%DA%AF%D8%B1%D8%A7%D9%86-%D8%AA%D8%B1%DB%8C%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D8%A7%D8%B2-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%DB%B2%DB%B0%DB%B2%DB%B2-%D8%B1%D8%B3%DB%8C%D8%AF",
-          "published": "Fri, 01 Jan 2027 00:34:00 GMT",
-          "summary": "اروپا سال ۲۰۲۶ را در حالی به پایان رساند که قیمت برق در آن به بالاترین سطح از زمان بحران انرژی سال ۲۰۲۲ رسیده بود؛ این در حالی است که تولید برق از منابع خورشیدی و بادی به رکوردهای جدیدی دست یافت، اما نتوانست وابستگی دیرینه این منطقه به گاز را از بین ببرد.",
-          "keys": [
-            "url:107bace9aaed9324",
-            "title:f9d103cb4e9f3c6a"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "mehrnews",
-          "sourceName": "خبرگزاری مهر",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "وزیر صمت: متخصصان ایرانی تأسیسات آسیب‌دیده پارس جنوبی را بازسازی کردند",
-          "link": "https://www.mehrnews.com/news/7060177/%D9%88%D8%B2%DB%8C%D8%B1-%D8%B5%D9%85%D8%AA-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A7%D9%86-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%AA%D8%A3%D8%B3%DB%8C%D8%B3%D8%A7%D8%AA-%D8%A2%D8%B3%DB%8C%D8%A8-%D8%AF%DB%8C%D8%AF%D9%87-%D9%BE%D8%A7%D8%B1%D8%B3-%D8%AC%D9%86%D9%88%D8%A8%DB%8C-%D8%B1%D8%A7-%D8%A8%D8%A7%D8%B2%D8%B3%D8%A7%D8%B2%DB%8C",
-          "canonical": "https://www.mehrnews.com/news/7060177/%D9%88%D8%B2%DB%8C%D8%B1-%D8%B5%D9%85%D8%AA-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A7%D9%86-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%AA%D8%A3%D8%B3%DB%8C%D8%B3%D8%A7%D8%AA-%D8%A2%D8%B3%DB%8C%D8%A8-%D8%AF%DB%8C%D8%AF%D9%87-%D9%BE%D8%A7%D8%B1%D8%B3-%D8%AC%D9%86%D9%88%D8%A8%DB%8C-%D8%B1%D8%A7-%D8%A8%D8%A7%D8%B2%D8%B3%D8%A7%D8%B2%DB%8C",
-          "published": "Fri, 01 Jan 2027 01:38:30 GMT",
-          "summary": "بوشهر- وزیر صنعت، معدن و تجارت گفت: توان مهندسی، تخصص نیروهای داخلی و همکاری شرکت‌های ایرانی، بازگشت تأسیسات پارس جنوبی به مدار تولید را با کیفیت مطلوب امکان‌پذیر کرد.",
-          "keys": [
-            "url:c007ecff485b9628",
-            "title:6564a4a00b458c6d"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "hamshahri",
-          "sourceName": "همشهری آنلاین",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "هیچ بمب آمریکایی توان نابودی کوه کلنگ‌ را ندارد",
-          "link": "https://www.hamshahrionline.ir/news/1099565/%D9%87%DB%8C%DA%86-%D8%A8%D9%85%D8%A8-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%AA%D9%88%D8%A7%D9%86-%D9%86%D8%A7%D8%A8%D9%88%D8%AF%DB%8C-%DA%A9%D9%88%D9%87-%DA%A9%D9%84%D9%86%DA%AF-%D8%B1%D8%A7-%D9%86%D8%AF%D8%A7%D8%B1%D8%AF",
-          "canonical": "https://www.hamshahrionline.ir/news/1099565/%D9%87%DB%8C%DA%86-%D8%A8%D9%85%D8%A8-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%AA%D9%88%D8%A7%D9%86-%D9%86%D8%A7%D8%A8%D9%88%D8%AF%DB%8C-%DA%A9%D9%88%D9%87-%DA%A9%D9%84%D9%86%DA%AF-%D8%B1%D8%A7-%D9%86%D8%AF%D8%A7%D8%B1%D8%AF",
-          "published": "Fri, 01 Jan 2027 01:37:27 GMT",
-          "summary": "واشنگتن‌پست اذعان کرد که قدرتمندترین بمب‌های غیر هسته‌ای آمریکا نیز توان نابودی تأسیسات نهفته در کوه کلنگ‌گزلا را ندارند.",
-          "keys": [
-            "url:d085ff5ccf082a13",
-            "title:a9ffe4f469f9d656"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran"
-          ]
-        },
-        {
-          "sourceId": "isna",
-          "sourceName": "ایسنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "مسئول کیفیت اینترنت چه کسی است؟",
-          "link": "https://www.isna.ir/news/1405100804638/%D9%85%D8%B3%D8%A6%D9%88%D9%84-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D8%A7%DB%8C%D9%86%D8%AA%D8%B1%D9%86%D8%AA-%DA%86%D9%87-%DA%A9%D8%B3%DB%8C-%D8%A7%D8%B3%D8%AA",
-          "canonical": "https://www.isna.ir/news/1405100804638/%D9%85%D8%B3%D8%A6%D9%88%D9%84-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D8%A7%DB%8C%D9%86%D8%AA%D8%B1%D9%86%D8%AA-%DA%86%D9%87-%DA%A9%D8%B3%DB%8C-%D8%A7%D8%B3%D8%AA",
-          "published": "Fri, 01 Jan 2027 01:34:00 GMT",
-          "summary": "کندی اینترنت در ایران، مسئله‌ای چندوجهی است که ریشه‌های آن را باید در مجموعه‌ای از عوامل داخلی و خارجی، از محدودیت‌های دسترسی به خدمات بین‌المللی و تحریم‌ها تا ضعف زیرساخت‌های ارتباطی، عقب‌ماندگی شبکه، عملکرد اپراتورها و چالش‌های صنعت ارتباطات جست‌وجو کرد؛ عواملی که در کنار ابهام درباره سهم و مسئولیت هر یک از نهادهای دخیل، این سوال را پررنگ‌تر کرده‌ چه نهادی باید پاسخگوی مطالبه کاربران باشد؟",
-          "keys": [
-            "url:3f1b7ea50112379e",
-            "title:a25f3b468619092c"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "urgent-182a62201c94f33e",
-      "tokens": [
-        "استقبال",
-        "چینی",
-        "میلادی",
-        "نمایش",
-        "پهپادی",
-        "آسمان",
-        "رفتند"
-      ],
-      "firstSeenAt": "2027-01-01T02:13:55.434Z",
-      "lastSeenAt": "2027-01-01T02:13:55.434Z",
-      "candidates": [
-        {
-          "sourceId": "khabaronline",
-          "sourceName": "خبرآنلاین",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "استقبال چینی‌ها از سال جدید میلادی با نمایش پهپادی در آسمان",
-          "link": "https://www.khabaronline.ir/tiny/news-2321285",
-          "canonical": "https://www.khabaronline.ir/tiny/news-2321285",
-          "published": "Fri, 01 Jan 2027 02:00:00 +0000",
-          "summary": "چینی‌ها با نمایش پهپادی در آسمان به استقبال سال نو میلادی رفتند.",
-          "keys": [
-            "url:6725fe6883550e28",
-            "title:e6962fd3aa7daefe"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "urgent-1d003631fee13670",
-      "tokens": [
-        "least",
-        "dead",
-        "avalanche",
-        "buries",
-        "kashmir",
-        "village",
-        "recovery",
-        "bodies",
-        "proving",
-        "difficult",
-        "because",
-        "extreme",
-        "weather",
-        "conditions",
-        "minister",
-        "indian",
-        "protesters",
-        "demand",
-        "evacuation",
-        "kills",
-        "residents",
-        "remote",
-        "gurez",
-        "valley",
-        "staged",
-        "protest",
-        "srinagar",
-        "thursday",
-        "urging",
-        "authorities",
-        "speed",
-        "rescue",
-        "efforts",
-        "buried",
-        "mountainous",
-        "region",
-        "killing",
-        "people",
-        "leaving",
-        "others",
-        "feared",
-        "trapped",
-        "beneath",
-        "deep",
-        "snow",
-        "iranian",
-        "foreign",
-        "tehran",
-        "ready",
-        "war",
-        "mulls",
-        "next",
-        "steps",
-        "regional",
-        "diplomatic",
-        "intensifying",
-        "fears",
-        "renewed",
-        "hostilities",
-        "between",
-        "iran",
-        "immediate",
-        "response",
-        "trump",
-        "strikes",
-        "unlimited",
-        "any",
-        "aggression",
-        "rejecting",
-        "idea",
-        "limited",
-        "raises",
-        "auto",
-        "tariffs",
-        "canada",
-        "trade",
-        "escalation",
-        "experts",
-        "levies",
-        "disrupt",
-        "north",
-        "america",
-        "automotive",
-        "sector",
-        "second",
-        "largest",
-        "behind",
-        "china"
-      ],
-      "firstSeenAt": "2027-01-01T02:13:55.434Z",
-      "lastSeenAt": "2027-01-01T02:13:55.434Z",
-      "candidates": [
-        {
-          "sourceId": "bbc-world",
-          "sourceName": "BBC World",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "At least 60 dead after avalanche buries Kashmir village",
-          "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-          "canonical": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_campaign=rss&at_medium=RSS",
-          "published": "Fri, 01 Jan 2027 01:43:18 GMT",
-          "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-          "keys": [
-            "url:c704687356288281",
-            "title:b81424b6441c84e1"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        },
-        {
-          "sourceId": "france24",
-          "sourceName": "France 24",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65",
-          "link": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
-          "canonical": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
-          "published": "Thu, 31 Dec 2026 16:41:17 GMT",
-          "summary": "Residents of the remote Gurez Valley staged a protest in Srinagar on Thursday, urging authorities to speed up rescue efforts after an avalanche buried a village in the mountainous region, killing at least 65 people and leaving others feared trapped beneath deep snow.",
-          "keys": [
-            "url:6afeedd23f923b94",
-            "title:314ca776ebdaaa65"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        },
-        {
-          "sourceId": "aljazeera",
-          "sourceName": "Al Jazeera",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-          "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-          "canonical": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-          "published": "Fri, 01 Jan 2027 00:16:17 +0000",
-          "summary": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
-          "keys": [
-            "url:89d0d71b1d145a2a",
-            "title:36e541ad38033862"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        },
-        {
-          "sourceId": "aljazeera",
-          "sourceName": "Al Jazeera",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
-          "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-          "canonical": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-          "published": "Fri, 01 Jan 2027 00:00:00 +0000",
-          "summary": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.",
-          "keys": [
-            "url:29d8dd37c4977d3b",
-            "title:c22d570c1bb8b6c5"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        },
-        {
-          "sourceId": "bbc-world",
-          "sourceName": "BBC World",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-          "canonical": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_campaign=rss&at_medium=RSS",
-          "published": "Thu, 31 Dec 2026 23:49:15 GMT",
-          "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-          "keys": [
-            "url:917fbf6f107520a2",
-            "title:834655a5d6066d2f"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "urgent-0ee46316757ac38d",
-      "tokens": [
-        "nigeria",
-        "recalls",
-        "ambassador",
-        "cuba",
-        "remarks",
-        "abuja",
-        "distances",
-        "itself",
-        "comments",
-        "attributed",
-        "jimoh",
-        "ibrahim",
-        "condemning",
-        "attacks"
-      ],
-      "firstSeenAt": "2027-01-01T02:13:55.434Z",
-      "lastSeenAt": "2027-01-01T02:13:55.434Z",
-      "candidates": [
-        {
-          "sourceId": "aljazeera",
-          "sourceName": "Al Jazeera",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Nigeria recalls UN ambassador over Cuba remarks",
-          "link": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
-          "canonical": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
-          "published": "Fri, 01 Jan 2027 01:34:18 +0000",
-          "summary": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
-          "keys": [
-            "url:842ff9aa4fb603b6",
-            "title:17bba0acd77667d8"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "urgent-03582e75448f8d63",
-      "tokens": [
-        "european",
-        "leaders",
-        "address",
-        "war",
-        "economic",
-        "challenges",
-        "messages",
-        "ukraine",
-        "italy",
-        "call",
-        "greater",
-        "security",
-        "reflect",
-        "financial",
-        "pressures",
-        "facing",
-        "households",
-        "china",
-        "urges",
-        "taiwanese",
-        "support",
-        "reunification",
-        "comes",
-        "days",
-        "trump",
-        "suggested",
-        "taiwan",
-        "part",
-        "raising",
-        "concerns",
-        "taipei",
-        "policy"
-      ],
-      "firstSeenAt": "2027-01-01T02:13:55.434Z",
-      "lastSeenAt": "2027-01-01T02:13:55.434Z",
-      "candidates": [
-        {
-          "sourceId": "aljazeera",
-          "sourceName": "Al Jazeera",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "European leaders address war, economic challenges in New Year messages",
-          "link": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-          "canonical": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-          "published": "Fri, 01 Jan 2027 01:05:39 +0000",
-          "summary": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
-          "keys": [
-            "url:2d19e942093a1908",
-            "title:d43d740c0def2a03"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        },
-        {
-          "sourceId": "aljazeera",
-          "sourceName": "Al Jazeera",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-          "link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
-          "canonical": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
-          "published": "Thu, 31 Dec 2026 23:47:25 +0000",
-          "summary": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
-          "keys": [
-            "url:99f3a7bbe714147f",
-            "title:268b8f8caeb840bd"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "urgent-4db0d103ff73b2f4",
-      "tokens": [
-        "betting",
-        "cuba",
-        "strike",
-        "know",
-        "enacts",
-        "law",
-        "banning",
-        "bets",
-        "wars",
-        "polymarket",
-        "traders",
-        "again",
-        "reap",
-        "profits",
-        "minutes",
-        "attack"
-      ],
-      "firstSeenAt": "2027-01-01T02:13:55.434Z",
-      "lastSeenAt": "2027-01-01T02:13:55.434Z",
-      "candidates": [
-        {
-          "sourceId": "aljazeera",
-          "sourceName": "Al Jazeera",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Betting on the Cuba strike: What we know",
-          "link": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-          "canonical": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-          "published": "Fri, 01 Jan 2027 00:58:06 +0000",
-          "summary": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
-          "keys": [
-            "url:9fd483965572d118",
-            "title:56bb9b0e18e13490"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        }
-      ]
-    }
-  ],
+  "urgentPending": [],
   "storyIndex": [
     {
       "tokens": [
@@ -7599,6 +6659,26 @@
       "title": "🚨 سنتکام حمله به ایران را تکذیب کرد",
       "text": "🚨 سنتکام حمله به ایران را تکذیب کرد سنتکام: ما حمله انجام ندادیم | پای امارات در میان است؟",
       "slot": "2027-01-01T04:30"
+    },
+    {
+      "tokens": [
+        "ترامپ",
+        "شرط",
+        "بندی",
+        "جنگ",
+        "ممنوع",
+        "حمله",
+        "کوبا",
+        "خبرساز",
+        "betting",
+        "cuba",
+        "strike",
+        "know"
+      ],
+      "at": "2027-01-01T03:08:02.505Z",
+      "title": "🚨 ترامپ شرط‌بندی روی جنگ را ممنوع کرد و حمله به کوبا خبرساز",
+      "text": "🚨 ترامپ شرط‌بندی روی جنگ را ممنوع کرد و حمله به کوبا خبرساز Betting on the Cuba strike: What we know",
+      "slot": "2027-01-01T06:30"
     }
   ],
   "lastCardDate": "2026-12-30",
