@@ -7,6 +7,7 @@ const TITLE_STOPWORDS = new Set([
   'سال', 'ماه', 'هفته', 'روز', 'ساعت', 'دقیقه', 'ثانیه', 'نسبت', 'پی', 'حال', 'صورت', 'آستانه', 'میان',
   'بین', 'برابر', 'طی', 'پس', 'پیش', 'درباره', 'باره', 'مورد', 'حین', 'جهت', 'دلیل', 'عنوان', 'میزان',
   'حدود', 'بیشتر', 'کمتر', 'بسیار', 'خیلی', 'فقط', 'نیز', 'خبرساز', 'جنجال‌ساز', 'بحران‌ساز',
+  'آغاز', 'شروع', 'پایان', 'ادامه',
 ]);
 const TITLE_DANGLING_PAIRS = new Set([
   'در سال', 'در ماه', 'در هفته', 'در روز', 'در پی', 'پس از', 'پیش از', 'به دلیل', 'به دنبال', 'با هدف',
@@ -39,7 +40,7 @@ function titleDangling(title) {
 }
 const WHY_LABEL = /چرا[\s\u200c]+مهم(?:[\s\u200c]+است|[\s\u200c]*ه)?[ \t]*[:：]/u;
 // Fixed "importance" templates that make every post end the same way.
-const WHY_TEMPLATE = /(?:اهمیت این (?:خبر|موضوع|تحول|ماجرا|اتفاق|رویداد|تصمیم|توافق)|این (?:خبر|موضوع|تحول|توافق|تصمیم|اتحاد|رخداد) (?:به این دلیل|از این جهت|از این رو|بدین دلیل|به همین دلیل|به دلیل|برای (?:شما|مخاطب|ما|همه))|این (?:اتفاقات|تحولات|رویدادها|خبرها) به دلیل [^.!؟\n]{0,100}(?:اهمیت دارد|مهم (?:است|ه))|این (?:خبر|موضوع|تحول|ماجرا|اتفاق|رویداد)[^.!؟\n]{0,90}?برای (?:شما|مخاطب|ما|همه) مهم (?:است|ه)|این [\u0600-\u06FF\u200c]+(?: [\u0600-\u06FF\u200c]+){0,2} برای (?:شما|مخاطب|ما|همه) مهم (?:است|ه) (?:چون|که|زیرا|چراکه|از این رو که|به این دلیل که))/u;
+const WHY_TEMPLATE = /(?:اهمیت این (?:خبر|موضوع|تحول|ماجرا|اتفاق|رویداد|تصمیم|توافق)|این (?:خبر|موضوع|تحول|توافق|تصمیم|اتحاد|رخداد) (?:به این دلیل|از این جهت|از این رو|بدین دلیل|به همین دلیل|به دلیل|برای (?:شما|مخاطب|ما|همه))|این (?:خبر|موضوع|تحول|ماجرا|اتفاق|رویداد)[^.!؟\n]{0,120}?(?:از این جهت|به این دلیل|به همین دلیل|به دلیل|برای (?:شما|مخاطب|ما|همه))[^.!؟\n]{0,60}?(?:اهمیت دارد|مهم (?:است|ه))|این (?:اتفاقات|تحولات|رویدادها|خبرها) به دلیل [^.!؟\n]{0,100}(?:اهمیت دارد|مهم (?:است|ه))|این (?:خبر|موضوع|تحول|ماجرا|اتفاق|رویداد)[^.!؟\n]{0,90}?برای (?:شما|مخاطب|ما|همه) مهم (?:است|ه)|این [\u0600-\u06FF\u200c]+(?: [\u0600-\u06FF\u200c]+){0,2} برای (?:شما|مخاطب|ما|همه) مهم (?:است|ه) (?:چون|که|زیرا|چراکه|از این رو که|به این دلیل که))/u;
 // Formal verb forms that break the fully colloquial energetic tone.
 const FORMAL_VERB = /(?:^|[\s،؛])(?:است|هستند|شده‌اند|می‌کنند|می‌دهند|می‌گویند|دارند|خواهد|می‌شود|نمی‌شود|می‌گیرد|بگیرد|کند|کنند)(?=[\s.!؟،؛:]|$)/u;
 const DEFAULT_WHY_CUES = /(مهمه|مهم است|مهم اینه|اهمیت|اهمیتش|نکته مهم|نکته اینجاست|از این جهت|به همین دلیل|به همین خاطر|به این ترتیب|از این رو|با این کار|این یعنی|در نتیجه|نشان می‌دهد|نشان می‌دهد که|نشان‌دهنده|اثرش|اثر این|تأثیر|تاثیر|پیامد|نتیجه‌اش|نتیجه اینه|برای مخاطب|در عمل|در واقع|یعنی|کاربرد|کاربردی|مناسب|کمک می‌کند|کمک می‌کنه|اجازه می‌دهد|اجازه می‌ده|می‌تواند|می‌توانند|می‌توانید|می‌تونید|می‌تونن|می‌تونه|می‌شود|برای جلوگیری|برای کاهش|به خطر|تهدید می‌کند|خطر جدی|پیامدهای)/u;
@@ -286,6 +287,34 @@ function splitSentences(paragraph) {
   return out;
 }
 
+// The model sometimes repeats the same fact twice (once as a report and once as a translated quote).
+// Drop a sentence that is nearly a duplicate of an earlier sentence in the same paragraph.
+function dedupeBodySentences(body, label = 'منبع:') {
+  const { content, source } = splitSourceLine(body, label);
+  if (!content) return String(body ?? '');
+  const tokensOf = (sentence) => new Set((String(sentence).match(/[\p{L}\p{N}]{3,}/gu) || []).map((t) => t.toLowerCase()));
+  const paragraphs = content.split(/\n{2,}/).map((paragraph) => {
+    const sentences = splitSentences(paragraph);
+    const kept = [];
+    const keptSets = [];
+    for (const sentence of sentences) {
+      const set = tokensOf(sentence);
+      const duplicate = keptSets.some((prev) => {
+        if (!prev.size || !set.size) return false;
+        let shared = 0;
+        for (const token of set) if (prev.has(token)) shared += 1;
+        return shared / Math.min(prev.size, set.size) >= 0.5;
+      });
+      if (!duplicate) {
+        kept.push(sentence);
+        keptSets.push(set);
+      }
+    }
+    return kept.join(' ');
+  });
+  return `${paragraphs.join('\n\n')}${source ? `\n\n${source}` : ''}`.trim();
+}
+
 // Short tones (casual, energetic) must stay short. When the model still writes too much,
 // drop whole sentences from the end of the longest paragraph (never cut mid-sentence).
 function trimShortToneBody(body, maxVisible, label, { keepEmoji = false } = {}) {
@@ -438,6 +467,7 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
         .replace(/^\s*این (?:خبر|موضوع|تحول|ماجرا|اتفاق|رویداد) به دلیل ([^.!؟\n]+?) برای (?:شما|مخاطب|ما|همه) مهم (?:است|ه)\.?\s*/u, (_match, cause) => `${bridge}${cause.trim()}. `)
         .replace(/^\s*این (?:خبر|موضوع|تحول|ماجرا|اتفاق|رویداد) به دلیل ([^.!؟\n]+?) مهم (?:است|ه)\.?\s*/u, (_match, cause) => `${bridge}${cause.trim()}. `)
         .replace(/^\s*این (?:اتفاقات|تحولات|رویدادها|خبرها) به دلیل ([^.!؟\n]+?) (?:برای (?:شما|مخاطب|ما|همه) )?(?:اهمیت دارد|مهم (?:است|ه))\.?\s*/u, (_match, cause) => `${bridge}${cause.trim()}. `)
+        .replace(/^\s*این (?:خبر|موضوع|تحول|ماجرا|اتفاق|رویداد) به دلیل [^.!؟\n]+? (?:برای (?:شما|مخاطب|ما|همه) )?(?:از این جهت|به این دلیل|به همین دلیل) اهمیت دارد(?: که)?\s*/u, bridge)
         .replace(/^\s*اهمیت این (?:خبر|موضوع|تحول|ماجرا|اتفاق|رویداد) (?:در این است که|در این است|در آن است که|در آن است|در|این است که|این است)\s*/u, bridge);
       if (rewritten !== last) {
         parts[parts.length - 1] = rewritten;
@@ -458,6 +488,9 @@ export function applyMechanicalFixes(parsed, ctx = {}) {
       next.body = `${kept.join('\n\n')}${src ? `\n\n${src}` : ''}`.trim();
     }
   }
+
+  // Remove near-duplicate sentences inside a paragraph (e.g. a report followed by its translated quote).
+  next.body = dedupeBodySentences(next.body, bodyLabel);
 
   // Keep the short tones short even when the model ignores the length hint.
   const shortTone = profile.tone === 'casual' || profile.tone === 'energetic';
