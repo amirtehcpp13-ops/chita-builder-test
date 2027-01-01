@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T23:34:46.845Z",
+  "updatedAt": "2027-01-01T23:52:35.902Z",
   "seen": {
     "url:8b597615cac09df4": {
       "at": "2027-01-01T23:26:51.703Z",
@@ -291,6 +291,146 @@
       "at": "2027-01-01T23:34:01.294Z",
       "sourceId": "khabaronline",
       "title": "تصاویر تازه از محل انفجار در مشهد"
+    },
+    "url:34339f3d4673b7f0": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "aljazeera",
+      "title": "Celebration and fear collide on Cuba’s revolutionary anniversary"
+    },
+    "title:f4728ad8b72923c4": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "aljazeera",
+      "title": "Celebration and fear collide on Cuba’s revolutionary anniversary"
+    },
+    "url:54e29a5204ca6e27": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "bbc-world",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say"
+    },
+    "title:7562694fa40cf2ba": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "bbc-world",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say"
+    },
+    "url:4f8db7a1a3c2c003": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "nytimes-world",
+      "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say"
+    },
+    "title:e8aa9558d4749598": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "nytimes-world",
+      "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say"
+    },
+    "url:45445a20ddb0dccd": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "aljazeera",
+      "title": "Trump says US and Israel have resumed strikes on Iran"
+    },
+    "title:137e5b5500df3a23": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "aljazeera",
+      "title": "Trump says US and Israel have resumed strikes on Iran"
+    },
+    "url:789cf364c02eb041": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "jpost",
+      "title": "US-Israeli strikes on Iran planned during Trump-Eisenkot Mar-a-Lago meeting, sources say"
+    },
+    "title:eaea517924e1ef1f": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "jpost",
+      "title": "US-Israeli strikes on Iran planned during Trump-Eisenkot Mar-a-Lago meeting, sources say"
+    },
+    "url:00b8f0fdb2275487": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "jpost",
+      "title": "Israel cannot strike Iran alone if US opts out, senior defense officials tell 'Post'"
+    },
+    "title:db8b8525b564d19f": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "jpost",
+      "title": "Israel cannot strike Iran alone if US opts out, senior defense officials tell 'Post'"
+    },
+    "url:9510a4f564c6745c": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "mehrnews",
+      "title": "حریم هوایی سرزمین‌های اشغالی به طور کامل بسته شد"
+    },
+    "title:46ccb161ba8f7507": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "mehrnews",
+      "title": "حریم هوایی سرزمین‌های اشغالی به طور کامل بسته شد"
+    },
+    "url:a97277af8cffa17f": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "ilna",
+      "title": "وقوع انفجار در سرزمین‌های اشغالی به دنبال حمله موشکی ایران"
+    },
+    "title:0246bb39fb282b06": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "ilna",
+      "title": "وقوع انفجار در سرزمین‌های اشغالی به دنبال حمله موشکی ایران"
+    },
+    "url:33b31f5ad2426089": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "bbc-world",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says"
+    },
+    "title:69ccf07e1631dfea": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "bbc-world",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says"
+    },
+    "url:3a728a5dde5773fe": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "isna",
+      "title": "حریم هوایی رژیم صهیونیستی بسته شد"
+    },
+    "title:1187488806c683b7": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "isna",
+      "title": "حریم هوایی رژیم صهیونیستی بسته شد"
+    },
+    "url:096fe4139aa022f8": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "france24",
+      "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends"
+    },
+    "title:15b5b6c0b2a87651": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "france24",
+      "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends"
+    },
+    "url:27afbf4ee7c19e06": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "bbc-world",
+      "title": "Truck explosion in New York City injures eight people"
+    },
+    "title:78728c212f69ba6c": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "bbc-world",
+      "title": "Truck explosion in New York City injures eight people"
+    },
+    "url:3b395ee17ebd190d": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "france24",
+      "title": "Russia, Ukraine accuse each other of ceasefire violations"
+    },
+    "title:f12e9e3c6dd7da8a": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "france24",
+      "title": "Russia, Ukraine accuse each other of ceasefire violations"
+    },
+    "url:9d6566c1a32e5619": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "france24",
+      "title": "France hit with travel disruptions as Storm Eric leaves half a million without power"
+    },
+    "title:a28b5222c46bef1a": {
+      "at": "2027-01-01T23:51:52.779Z",
+      "sourceId": "france24",
+      "title": "France hit with travel disruptions as Storm Eric leaves half a million without power"
     }
   },
   "slots": {
@@ -304,6 +444,11 @@
       "reason": "urgent_waiting",
       "posts": 1,
       "at": "2027-01-01T23:34:46.844Z"
+    },
+    "2027-01-02T03:20": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2027-01-01T23:52:35.902Z"
     }
   },
   "published": [
@@ -1825,6 +1970,31 @@
       "method": "sendMessage",
       "slot": "2027-01-02T03:00",
       "at": "2027-01-01T23:34:46.830Z"
+    },
+    {
+      "title": "🚨 ترامپ و آیزنکوت برای حمله به ایران برنامه‌ریزی کردند",
+      "category": "world",
+      "post_type": "breaking",
+      "importance": 5,
+      "image_url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751917",
+      "source_url": "https://www.jpost.com/middle-east/iran-news/article-920069",
+      "sourceId": "jpost",
+      "sourceName": "Jerusalem Post",
+      "origin": "foreign",
+      "lang": "en",
+      "dedupe_key": "usa-israel-iran-military-strike",
+      "sourceTitle": "US-Israeli strikes on Iran planned during Trump-Eisenkot Mar-a-Lago meeting, sources say",
+      "sourcePublished": "Fri, 01 Jan 2027 23:39:41 GMT",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "urgent": true,
+      "messageId": 149,
+      "method": "sendPhoto",
+      "slot": "2027-01-02T03:20",
+      "at": "2027-01-01T23:52:35.890Z"
     }
   ],
   "urgentPending": [
@@ -1911,10 +2081,76 @@
         "considers",
         "renewing",
         "months",
-        "stalemate"
+        "stalemate",
+        "threatens",
+        "obliteration",
+        "reignites",
+        "href",
+        "https",
+        "www",
+        "axios",
+        "com",
+        "politics",
+        "policy",
+        "target",
+        "blank",
+        "confirmed",
+        "truth",
+        "social",
+        "post",
+        "major",
+        "combat",
+        "struck",
+        "aerial",
+        "attack",
+        "obliterate",
+        "energy",
+        "infrastructure",
+        "retaliates",
+        "strong",
+        "big",
+        "picture",
+        "telling",
+        "thursday",
+        "decision",
+        "rezaei",
+        "unprecedented",
+        "global",
+        "economic",
+        "crisis",
+        "attacked",
+        "img",
+        "align",
+        "right",
+        "src",
+        "images",
+        "jpost",
+        "image",
+        "upload",
+        "auto",
+        "lossy",
+        "fill",
+        "faces",
+        "center",
+        "alt",
+        "supreme",
+        "national",
+        "security",
+        "council",
+        "secretary",
+        "mohsen",
+        "interview",
+        "cnn",
+        "broadcast",
+        "november",
+        "photo",
+        "credit",
+        "screenshot",
+        "title",
+        "friday"
       ],
       "firstSeenAt": "2027-01-01T23:26:51.703Z",
-      "lastSeenAt": "2027-01-01T23:31:21.489Z",
+      "lastSeenAt": "2027-01-01T23:51:52.779Z",
       "candidates": [
         {
           "sourceId": "nytimes-world",
@@ -1972,6 +2208,45 @@
           "sourceCategories": [
             "world"
           ]
+        },
+        {
+          "sourceId": "axios",
+          "sourceName": "Axios",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Trump threatens Iran obliteration as war reignites",
+          "link": "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
+          "canonical": "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
+          "published": "Fri, 01 Jan 2027 23:47:16 +0000",
+          "summary": "<p>President <a href=\"https://www.axios.com/politics-policy/donald-trump\" target=\"_blank\">Trump</a> confirmed in a Truth Social post that the <a href=\"https://www.axios.com/2027/01/01/us-strikes-iran-major-combat\" target=\"_blank\">U.S. struck Iran</a> in a New Year's Day \"missile, aerial, and drone attack,\" warning that the U.S. will obliterate energy and infrastructure if Tehran retaliates.</p><p><strong>The big picture: </strong>After telling Axios Thursday that he <a href=\"https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision\" target=\"_blank\">wasn't sure</a> if he'd relaunch major strikes against Iran, Trump now seems set on ramping up U.S. firepower to eradicate what he called the \"cancer\" of the Islamic Revolutionary Guard Corps.</p><hr><p><strong>Driving the news: </strong>\"Diplomacy was given a chance, MANY TIMES over,\" he <a href=\"https://truthsocial.com/%40realDonaldTrump/posts/117889134011222781\" target=\"_blank\">wrote</a>. \"The 'Supreme Leader' and IRGC squandered the many attempts at negotiating a fair and equitable agreement, in addition to breaking numerous commitments along the way.\"</p><p><em>Editor's note: This is a breaking news story and will be updated.</em></p>",
+          "keys": [
+            "url:e93500732302cb4a",
+            "title:59d73162b3fee616"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "jpost",
+          "sourceName": "Jerusalem Post",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Iran's Rezaei threatens 'unprecedented global economic crisis' if attacked",
+          "link": "https://www.jpost.com/middle-east/iran-news/article-920065",
+          "canonical": "https://www.jpost.com/middle-east/iran-news/article-920065",
+          "published": "Fri, 01 Jan 2027 21:47:00 GMT",
+          "summary": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_484,w_860/748519' alt='Iranian Supreme National Security Council Secretary Mohsen Rezaei in an interview with CNN, broadcast November 30, 2026. (photo credit: Screenshot/CNN)' title='Iranian Supreme National Security Council Secretary Mohsen Rezaei in an interview with CNN, broadcast November 30, 2026. (photo credit: Screenshot/CNN)' /><br />Also on Friday, reports from Iraq said that US military jets were seen in Iraqi airspace, according to KAN News, while Syrian media reported Israeli warplanes in the the country's skies.<br />",
+          "keys": [
+            "url:8b6409cd28f6b573",
+            "title:c9d0338be330a445"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world",
+            "iran"
+          ]
         }
       ]
     },
@@ -2011,10 +2286,24 @@
         "نقاطی",
         "خوزستان",
         "انتظامی",
-        "استان"
+        "استان",
+        "همدان",
+        "مورد",
+        "هجوم",
+        "قرار",
+        "گرفت",
+        "ایرنا",
+        "استاندار",
+        "متجاوزکارانه",
+        "بامداد",
+        "واقع",
+        "شهرستان",
+        "های",
+        "ملایر",
+        "کبودرآهنگ"
       ],
       "firstSeenAt": "2027-01-01T23:26:51.703Z",
-      "lastSeenAt": "2027-01-01T23:34:01.294Z",
+      "lastSeenAt": "2027-01-01T23:51:52.779Z",
       "candidates": [
         {
           "sourceId": "mehrnews",
@@ -2055,192 +2344,141 @@
             "iran",
             "economy"
           ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "نقاطی از استان همدان مورد هجوم دشمن آمریکایی-صهیونیستی قرار گرفت",
+          "link": "https://www.irna.ir/news/86365506/%D9%86%D9%82%D8%A7%D8%B7%DB%8C-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D9%85%D8%AF%D8%A7%D9%86-%D9%85%D9%88%D8%B1%D8%AF-%D9%87%D8%AC%D9%88%D9%85-%D8%AF%D8%B4%D9%85%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D9%82%D8%B1%D8%A7%D8%B1-%DA%AF%D8%B1%D9%81%D8%AA",
+          "canonical": "https://www.irna.ir/news/86365506/%D9%86%D9%82%D8%A7%D8%B7%DB%8C-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D9%85%D8%AF%D8%A7%D9%86-%D9%85%D9%88%D8%B1%D8%AF-%D9%87%D8%AC%D9%88%D9%85-%D8%AF%D8%B4%D9%85%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D9%82%D8%B1%D8%A7%D8%B1-%DA%AF%D8%B1%D9%81%D8%AA",
+          "published": "Fri, 01 Jan 2027 23:50:57 GMT",
+          "summary": "همدان-ایرنا- معاون سیاسی امنیتی استاندار همدان از حمله متجاوزکارانه دشمن آمریکایی-صهیونیستی بامداد امروز شنبه به نقاطی در استان همدان واقع در شهرستان های ملایر و کبودرآهنگ خبر داد.",
+          "keys": [
+            "url:64ff85b7b5fa9842",
+            "title:23cbfa328d315813"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
         }
       ]
     },
     {
-      "id": "urgent-718d1ad86a96edd2",
+      "id": "urgent-66bdd2ee2f5e72b8",
       "seed": [
-        "آماده",
-        "باش",
+        "صداوسیما",
+        "آغاز",
+        "شلیک",
+        "سوی",
         "نیروهای",
-        "اورژانس",
-        "سراسر",
-        "تمهیدات",
-        "پاسخگویی",
-        "سریع",
-        "حوادث",
-        "احتمالی",
-        "رئیس",
-        "سازمان"
+        "مسلح",
+        "ایران",
+        "سمت",
+        "اهداف",
+        "دشمن",
+        "طبق",
+        "صدا"
       ],
       "tokens": [
-        "آماده",
-        "باش",
+        "صداوسیما",
+        "آغاز",
+        "شلیک",
+        "سوی",
         "نیروهای",
-        "اورژانس",
-        "سراسر",
-        "تمهیدات",
-        "پاسخگویی",
-        "سریع",
-        "حوادث",
-        "احتمالی",
-        "رئیس",
-        "سازمان",
-        "اشاره",
-        "حملات",
-        "صورت",
-        "گرفته",
-        "کامل",
-        "۱۱۵",
-        "داد",
-        "خواست",
-        "ضمن",
-        "حفظ",
-        "آرامش",
-        "نیاز",
-        "خدمات",
-        "فوریت",
-        "های",
-        "پزشکی",
-        "شماره",
-        "تماس",
-        "بگیرند",
-        "وزارت",
-        "بهداشت",
-        "تمام",
-        "بیمارستان",
-        "مراکز",
-        "درمانی",
-        "قرار",
-        "تهران",
-        "ایرنا",
-        "مرکز",
-        "روابط",
-        "عمومی",
-        "اطلاع",
-        "رسانی",
-        "درمان",
-        "آموزش",
-        "اعلام",
-        "خبرداد",
-        "عملیاتی",
-        "امدادی",
-        "هلال",
-        "احمر",
-        "هوایی",
-        "جمعیت",
-        "اطلاعیه",
-        "درپی",
-        "وقوع",
-        "نقاط",
-        "مختلف",
-        "تمامی",
-        "تیم",
-        "واکنش",
-        "گرفتند"
+        "مسلح",
+        "ایران",
+        "سمت",
+        "اهداف",
+        "دشمن",
+        "طبق",
+        "صدا",
+        "سیما",
+        "دقایقی",
+        "کشورمان",
+        "کرده",
+        "اند"
       ],
-      "firstSeenAt": "2027-01-01T23:26:51.703Z",
-      "lastSeenAt": "2027-01-01T23:26:51.703Z",
+      "firstSeenAt": "2027-01-01T23:51:52.779Z",
+      "lastSeenAt": "2027-01-01T23:51:52.779Z",
       "candidates": [
         {
-          "sourceId": "isna",
-          "sourceName": "ایسنا",
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
           "origin": "domestic",
           "lang": "fa",
-          "title": "آماده‌باش نیروهای اورژانس در سراسر کشور/ تمهیدات برای پاسخگویی سریع به حوادث احتمالی",
-          "link": "https://www.isna.ir/news/1405101206864/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%D9%86%DB%8C%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%A7%D9%88%D8%B1%DA%98%D8%A7%D9%86%D8%B3-%DB%B1%DB%B1%DB%B5-%D8%AF%D8%B1-%D8%B3%D8%B1%D8%A7%D8%B3%D8%B1-%DA%A9%D8%B4%D9%88%D8%B1-%D8%AA%D9%85%D9%87%DB%8C%D8%AF%D8%A7%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%A7%D8%B3%D8%AE%DA%AF%D9%88%DB%8C%DB%8C",
-          "canonical": "https://www.isna.ir/news/1405101206864/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%D9%86%DB%8C%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%A7%D9%88%D8%B1%DA%98%D8%A7%D9%86%D8%B3-%DB%B1%DB%B1%DB%B5-%D8%AF%D8%B1-%D8%B3%D8%B1%D8%A7%D8%B3%D8%B1-%DA%A9%D8%B4%D9%88%D8%B1-%D8%AA%D9%85%D9%87%DB%8C%D8%AF%D8%A7%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%A7%D8%B3%D8%AE%DA%AF%D9%88%DB%8C%DB%8C",
-          "published": "Fri, 01 Jan 2027 23:24:48 GMT",
-          "summary": "رئیس سازمان اورژانس کشور با اشاره به حملات صورت‌گرفته، از آماده‌باش کامل نیروهای اورژانس ۱۱۵ در سراسر کشور خبر داد و از مردم خواست ضمن حفظ آرامش، در صورت نیاز به خدمات فوریت‌های پزشکی با شماره ۱۱۵ تماس بگیرند.",
+          "title": "گزارش صداوسیما از آغاز شلیک از سوی نیروهای مسلح ایران به سمت اهداف دشمن",
+          "link": "https://www.khabaronline.ir/tiny/news-2321592",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321592",
+          "published": "Fri, 01 Jan 2027 23:47:31 +0000",
+          "summary": "طبق گزارش صدا و سیما، از دقایقی پیش، نیروهای مسلح کشورمان، شلیک به سوی اهداف دشمن را آغاز کرده‌اند.",
           "keys": [
-            "url:8ef23a9b9b4cdfb6",
-            "title:27ca084f8a6b3204"
+            "url:0f5e3a06834b7bcc",
+            "title:ea14f4e10517aa2a"
           ],
           "categoryHint": "iran",
           "sourceCategories": [
-            "iran",
-            "economy"
+            "iran"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "urgent-29eb6d5babce86bc",
+      "seed": [
+        "missile",
+        "alerts",
+        "issued",
+        "across",
+        "ukraine",
+        "ceasefire",
+        "ends",
+        "both",
+        "russia",
+        "accused",
+        "each",
+        "other"
+      ],
+      "tokens": [
+        "missile",
+        "alerts",
+        "issued",
+        "across",
+        "ukraine",
+        "ceasefire",
+        "ends",
+        "both",
+        "russia",
+        "accused",
+        "each",
+        "other",
+        "thousands",
+        "violations",
+        "brokered"
+      ],
+      "firstSeenAt": "2027-01-01T23:51:52.779Z",
+      "lastSeenAt": "2027-01-01T23:51:52.779Z",
+      "candidates": [
         {
-          "sourceId": "irna",
-          "sourceName": "ایرنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "وزارت بهداشت: تمام بیمارستان‌ها و مراکز درمانی در آماده‌باش قرار دارند",
-          "link": "https://www.irna.ir/news/86365502/%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D8%AA%D9%85%D8%A7%D9%85-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7-%D9%88-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%D9%82%D8%B1%D8%A7%D8%B1",
-          "canonical": "https://www.irna.ir/news/86365502/%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D8%AA%D9%85%D8%A7%D9%85-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7-%D9%88-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%D9%82%D8%B1%D8%A7%D8%B1",
-          "published": "Fri, 01 Jan 2027 23:14:44 GMT",
-          "summary": "تهران- ایرنا- رئیس مرکز روابط عمومی و اطلاع رسانی وزارت بهداشت، درمان و آموزش پزشکی اعلام کرد که تمام بیمارستان‌ها و مراکز درمانی کشور در آماده‌باش قرار دارند.",
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+          "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+          "published": "Fri, 01 Jan 2027 23:37:25 +0000",
+          "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
           "keys": [
-            "url:8d3e674dc23191a1",
-            "title:ec83cb37417f2ad4"
+            "url:44e80630de199c7f",
+            "title:10008eb7f3c5af6b"
           ],
-          "categoryHint": "iran",
+          "categoryHint": "world",
           "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "isna",
-          "sourceName": "ایسنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "آماده باش تمام بیمارستان‌ها و مراکز درمانی کشور",
-          "link": "https://www.isna.ir/news/1405101206862/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%D8%AA%D9%85%D8%A7%D9%85-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7-%D9%88-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1",
-          "canonical": "https://www.isna.ir/news/1405101206862/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%D8%AA%D9%85%D8%A7%D9%85-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7-%D9%88-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1",
-          "published": "Fri, 01 Jan 2027 23:16:53 GMT",
-          "summary": "رئیس روابط عمومی وزارت بهداشت، از آماده باش تمام بیمارستان‌ها و مراکز درمانی کشور خبر داد.",
-          "keys": [
-            "url:30f2cf846beae6e2",
-            "title:7dab1e9bab1a3287"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "ilna",
-          "sourceName": "ایلنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "آماده باش تمام بیمارستان‌ها و مراکز درمانی کشور",
-          "link": "https://www.ilna.ir/fa/tiny/news-1887696",
-          "canonical": "https://www.ilna.ir/fa/tiny/news-1887696",
-          "published": "Fri, 01 Jan 2027 23:11:58 +0000",
-          "summary": "رئیس مرکز روابط عمومی و اطلاع‌رسانی وزارت بهداشت، درمان و آموزش پزشکی از آماده باش تمام بیمارستان‌ها و مراکز درمانی کشور خبرداد.",
-          "keys": [
-            "url:56029b1d3f12bbbe",
-            "title:7dab1e9bab1a3287"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "irna",
-          "sourceName": "ایرنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "آماده‌باش کامل نیروهای عملیاتی و امدادی هلال‌احمر در پی حملات هوایی به کشور",
-          "link": "https://www.irna.ir/news/86365497/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%DA%A9%D8%A7%D9%85%D9%84-%D9%86%DB%8C%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA%DB%8C-%D9%88-%D8%A7%D9%85%D8%AF%D8%A7%D8%AF%DB%8C-%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D8%AD%D9%85%D8%B1-%D8%AF%D8%B1-%D9%BE%DB%8C-%D8%AD%D9%85%D9%84%D8%A7%D8%AA",
-          "canonical": "https://www.irna.ir/news/86365497/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%DA%A9%D8%A7%D9%85%D9%84-%D9%86%DB%8C%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA%DB%8C-%D9%88-%D8%A7%D9%85%D8%AF%D8%A7%D8%AF%DB%8C-%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D8%AD%D9%85%D8%B1-%D8%AF%D8%B1-%D9%BE%DB%8C-%D8%AD%D9%85%D9%84%D8%A7%D8%AA",
-          "published": "Fri, 01 Jan 2027 22:54:35 GMT",
-          "summary": "تهران- ایرنا- جمعیت هلال احمر در اطلاعیه‌ای اعلام کرد که درپی وقوع حملات هوایی در نقاط مختلف کشور، تمامی نیروهای عملیاتی، امدادی و تیم‌های واکنش سریع جمعیت هلال‌احمر در آماده‌باش کامل قرار گرفتند.",
-          "keys": [
-            "url:e03bca4e18273d03",
-            "title:76e80e51053899f6"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
+            "world"
           ]
         }
       ]
@@ -2343,7 +2581,7 @@
         "کرج"
       ],
       "firstSeenAt": "2027-01-01T23:26:51.703Z",
-      "lastSeenAt": "2027-01-01T23:34:01.294Z",
+      "lastSeenAt": "2027-01-01T23:51:52.779Z",
       "candidates": [
         {
           "sourceId": "mehrnews",
@@ -2544,98 +2782,251 @@
       ]
     },
     {
-      "id": "urgent-3bcdb4112b85c717",
+      "id": "urgent-ac3b7eb64f0cc7d4",
       "seed": [
-        "israeli",
-        "attacks",
-        "kill",
-        "palestinians",
-        "gaza",
-        "medics",
-        "witnesses",
-        "there",
-        "near",
-        "daily",
-        "since",
-        "prime"
+        "despite",
+        "strike",
+        "many",
+        "cubans",
+        "doubt",
+        "leaders",
+        "give",
+        "trump",
+        "whether",
+        "love",
+        "fear",
+        "believe"
       ],
       "tokens": [
-        "israeli",
-        "attacks",
-        "kill",
-        "palestinians",
-        "gaza",
-        "medics",
-        "witnesses",
-        "there",
-        "near",
-        "daily",
-        "since",
-        "prime",
-        "minister",
-        "gadi",
-        "eisenkot",
-        "took",
-        "office",
-        "vowing",
-        "end",
-        "hamas",
-        "rule",
-        "strikes",
-        "people",
-        "health",
-        "officials",
-        "death",
-        "toll",
-        "among",
-        "highest",
-        "assumed",
-        "last",
-        "military",
-        "killed",
-        "number",
-        "palestinian",
-        "militants"
+        "despite",
+        "strike",
+        "many",
+        "cubans",
+        "doubt",
+        "leaders",
+        "give",
+        "trump",
+        "whether",
+        "love",
+        "fear",
+        "believe",
+        "communist",
+        "government",
+        "collapse",
+        "cuba",
+        "doesn",
+        "bow",
+        "much",
+        "anything",
+        "one"
       ],
       "firstSeenAt": "2027-01-01T23:26:51.703Z",
-      "lastSeenAt": "2027-01-01T23:34:01.294Z",
+      "lastSeenAt": "2027-01-01T23:51:52.779Z",
       "candidates": [
-        {
-          "sourceId": "bbc-world",
-          "sourceName": "BBC World",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-          "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-          "canonical": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_campaign=rss&at_medium=RSS",
-          "published": "Fri, 01 Jan 2027 22:20:53 GMT",
-          "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-          "keys": [
-            "url:54e29a5204ca6e27",
-            "title:7562694fa40cf2ba"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        },
         {
           "sourceId": "nytimes-world",
           "sourceName": "New York Times World",
           "origin": "foreign",
           "lang": "en",
-          "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
-          "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
-          "canonical": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
-          "published": "Fri, 01 Jan 2027 20:00:17 +0000",
-          "summary": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.",
+          "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+          "link": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+          "canonical": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+          "published": "Fri, 01 Jan 2027 10:02:06 +0000",
+          "summary": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
           "keys": [
-            "url:4f8db7a1a3c2c003",
-            "title:e8aa9558d4749598"
+            "url:4f340b1eec75268e",
+            "title:5c9b7f1dfd4f38f5"
           ],
           "categoryHint": "world",
           "sourceCategories": [
             "world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-718d1ad86a96edd2",
+      "seed": [
+        "آماده",
+        "باش",
+        "نیروهای",
+        "اورژانس",
+        "سراسر",
+        "تمهیدات",
+        "پاسخگویی",
+        "سریع",
+        "حوادث",
+        "احتمالی",
+        "رئیس",
+        "سازمان"
+      ],
+      "tokens": [
+        "آماده",
+        "باش",
+        "نیروهای",
+        "اورژانس",
+        "سراسر",
+        "تمهیدات",
+        "پاسخگویی",
+        "سریع",
+        "حوادث",
+        "احتمالی",
+        "رئیس",
+        "سازمان",
+        "اشاره",
+        "حملات",
+        "صورت",
+        "گرفته",
+        "کامل",
+        "۱۱۵",
+        "داد",
+        "خواست",
+        "ضمن",
+        "حفظ",
+        "آرامش",
+        "نیاز",
+        "خدمات",
+        "فوریت",
+        "های",
+        "پزشکی",
+        "شماره",
+        "تماس",
+        "بگیرند",
+        "وزارت",
+        "بهداشت",
+        "تمام",
+        "بیمارستان",
+        "مراکز",
+        "درمانی",
+        "قرار",
+        "تهران",
+        "ایرنا",
+        "مرکز",
+        "روابط",
+        "عمومی",
+        "اطلاع",
+        "رسانی",
+        "درمان",
+        "آموزش",
+        "اعلام",
+        "خبرداد",
+        "عملیاتی",
+        "امدادی",
+        "هلال",
+        "احمر",
+        "هوایی",
+        "جمعیت",
+        "اطلاعیه",
+        "درپی",
+        "وقوع",
+        "نقاط",
+        "مختلف",
+        "تمامی",
+        "تیم",
+        "واکنش",
+        "گرفتند"
+      ],
+      "firstSeenAt": "2027-01-01T23:26:51.703Z",
+      "lastSeenAt": "2027-01-01T23:26:51.703Z",
+      "candidates": [
+        {
+          "sourceId": "isna",
+          "sourceName": "ایسنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "آماده‌باش نیروهای اورژانس در سراسر کشور/ تمهیدات برای پاسخگویی سریع به حوادث احتمالی",
+          "link": "https://www.isna.ir/news/1405101206864/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%D9%86%DB%8C%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%A7%D9%88%D8%B1%DA%98%D8%A7%D9%86%D8%B3-%DB%B1%DB%B1%DB%B5-%D8%AF%D8%B1-%D8%B3%D8%B1%D8%A7%D8%B3%D8%B1-%DA%A9%D8%B4%D9%88%D8%B1-%D8%AA%D9%85%D9%87%DB%8C%D8%AF%D8%A7%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%A7%D8%B3%D8%AE%DA%AF%D9%88%DB%8C%DB%8C",
+          "canonical": "https://www.isna.ir/news/1405101206864/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%D9%86%DB%8C%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%A7%D9%88%D8%B1%DA%98%D8%A7%D9%86%D8%B3-%DB%B1%DB%B1%DB%B5-%D8%AF%D8%B1-%D8%B3%D8%B1%D8%A7%D8%B3%D8%B1-%DA%A9%D8%B4%D9%88%D8%B1-%D8%AA%D9%85%D9%87%DB%8C%D8%AF%D8%A7%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%A7%D8%B3%D8%AE%DA%AF%D9%88%DB%8C%DB%8C",
+          "published": "Fri, 01 Jan 2027 23:24:48 GMT",
+          "summary": "رئیس سازمان اورژانس کشور با اشاره به حملات صورت‌گرفته، از آماده‌باش کامل نیروهای اورژانس ۱۱۵ در سراسر کشور خبر داد و از مردم خواست ضمن حفظ آرامش، در صورت نیاز به خدمات فوریت‌های پزشکی با شماره ۱۱۵ تماس بگیرند.",
+          "keys": [
+            "url:8ef23a9b9b4cdfb6",
+            "title:27ca084f8a6b3204"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "وزارت بهداشت: تمام بیمارستان‌ها و مراکز درمانی در آماده‌باش قرار دارند",
+          "link": "https://www.irna.ir/news/86365502/%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D8%AA%D9%85%D8%A7%D9%85-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7-%D9%88-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%D9%82%D8%B1%D8%A7%D8%B1",
+          "canonical": "https://www.irna.ir/news/86365502/%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D8%AA%D9%85%D8%A7%D9%85-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7-%D9%88-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%D9%82%D8%B1%D8%A7%D8%B1",
+          "published": "Fri, 01 Jan 2027 23:14:44 GMT",
+          "summary": "تهران- ایرنا- رئیس مرکز روابط عمومی و اطلاع رسانی وزارت بهداشت، درمان و آموزش پزشکی اعلام کرد که تمام بیمارستان‌ها و مراکز درمانی کشور در آماده‌باش قرار دارند.",
+          "keys": [
+            "url:8d3e674dc23191a1",
+            "title:ec83cb37417f2ad4"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "isna",
+          "sourceName": "ایسنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "آماده باش تمام بیمارستان‌ها و مراکز درمانی کشور",
+          "link": "https://www.isna.ir/news/1405101206862/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%D8%AA%D9%85%D8%A7%D9%85-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7-%D9%88-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1",
+          "canonical": "https://www.isna.ir/news/1405101206862/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%D8%AA%D9%85%D8%A7%D9%85-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7-%D9%88-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1",
+          "published": "Fri, 01 Jan 2027 23:16:53 GMT",
+          "summary": "رئیس روابط عمومی وزارت بهداشت، از آماده باش تمام بیمارستان‌ها و مراکز درمانی کشور خبر داد.",
+          "keys": [
+            "url:30f2cf846beae6e2",
+            "title:7dab1e9bab1a3287"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "ilna",
+          "sourceName": "ایلنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "آماده باش تمام بیمارستان‌ها و مراکز درمانی کشور",
+          "link": "https://www.ilna.ir/fa/tiny/news-1887696",
+          "canonical": "https://www.ilna.ir/fa/tiny/news-1887696",
+          "published": "Fri, 01 Jan 2027 23:11:58 +0000",
+          "summary": "رئیس مرکز روابط عمومی و اطلاع‌رسانی وزارت بهداشت، درمان و آموزش پزشکی از آماده باش تمام بیمارستان‌ها و مراکز درمانی کشور خبرداد.",
+          "keys": [
+            "url:56029b1d3f12bbbe",
+            "title:7dab1e9bab1a3287"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "آماده‌باش کامل نیروهای عملیاتی و امدادی هلال‌احمر در پی حملات هوایی به کشور",
+          "link": "https://www.irna.ir/news/86365497/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%DA%A9%D8%A7%D9%85%D9%84-%D9%86%DB%8C%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA%DB%8C-%D9%88-%D8%A7%D9%85%D8%AF%D8%A7%D8%AF%DB%8C-%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D8%AD%D9%85%D8%B1-%D8%AF%D8%B1-%D9%BE%DB%8C-%D8%AD%D9%85%D9%84%D8%A7%D8%AA",
+          "canonical": "https://www.irna.ir/news/86365497/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%DA%A9%D8%A7%D9%85%D9%84-%D9%86%DB%8C%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA%DB%8C-%D9%88-%D8%A7%D9%85%D8%AF%D8%A7%D8%AF%DB%8C-%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D8%AD%D9%85%D8%B1-%D8%AF%D8%B1-%D9%BE%DB%8C-%D8%AD%D9%85%D9%84%D8%A7%D8%AA",
+          "published": "Fri, 01 Jan 2027 22:54:35 GMT",
+          "summary": "تهران- ایرنا- جمعیت هلال احمر در اطلاعیه‌ای اعلام کرد که درپی وقوع حملات هوایی در نقاط مختلف کشور، تمامی نیروهای عملیاتی، امدادی و تیم‌های واکنش سریع جمعیت هلال‌احمر در آماده‌باش کامل قرار گرفتند.",
+          "keys": [
+            "url:e03bca4e18273d03",
+            "title:76e80e51053899f6"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
           ]
         }
       ]
@@ -2720,69 +3111,6 @@
           "keys": [
             "url:27afbf4ee7c19e06",
             "title:78728c212f69ba6c"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "urgent-ac3b7eb64f0cc7d4",
-      "seed": [
-        "despite",
-        "strike",
-        "many",
-        "cubans",
-        "doubt",
-        "leaders",
-        "give",
-        "trump",
-        "whether",
-        "love",
-        "fear",
-        "believe"
-      ],
-      "tokens": [
-        "despite",
-        "strike",
-        "many",
-        "cubans",
-        "doubt",
-        "leaders",
-        "give",
-        "trump",
-        "whether",
-        "love",
-        "fear",
-        "believe",
-        "communist",
-        "government",
-        "collapse",
-        "cuba",
-        "doesn",
-        "bow",
-        "much",
-        "anything",
-        "one"
-      ],
-      "firstSeenAt": "2027-01-01T23:26:51.703Z",
-      "lastSeenAt": "2027-01-01T23:34:01.294Z",
-      "candidates": [
-        {
-          "sourceId": "nytimes-world",
-          "sourceName": "New York Times World",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
-          "link": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
-          "canonical": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
-          "published": "Fri, 01 Jan 2027 10:02:06 +0000",
-          "summary": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
-          "keys": [
-            "url:4f340b1eec75268e",
-            "title:5c9b7f1dfd4f38f5"
           ],
           "categoryHint": "world",
           "sourceCategories": [
@@ -3604,10 +3932,35 @@
       "title": "🚨 آمریکا و اسرائیل حملات نظامی گسترده‌ای را علیه اهدافی در ایران آغاز",
       "text": "🚨 آمریکا و اسرائیل حملات نظامی گسترده‌ای را علیه اهدافی در ایران آغاز U.S. and Israel launch major strikes against Iran",
       "slot": "2027-01-02T03:00"
+    },
+    {
+      "tokens": [
+        "ترامپ",
+        "آیزنکوت",
+        "حمله",
+        "ایران",
+        "برنامه",
+        "ریزی",
+        "israeli",
+        "strikes",
+        "iran",
+        "planned",
+        "during",
+        "trump",
+        "eisenkot",
+        "mar",
+        "lago",
+        "meeting",
+        "sources"
+      ],
+      "at": "2027-01-01T23:52:35.890Z",
+      "title": "🚨 ترامپ و آیزنکوت برای حمله به ایران برنامه‌ریزی کردند",
+      "text": "🚨 ترامپ و آیزنکوت برای حمله به ایران برنامه‌ریزی کردند US-Israeli strikes on Iran planned during Trump-Eisenkot Mar-a-Lago meeting, sources say",
+      "slot": "2027-01-02T03:20"
     }
   ],
   "lastCardDate": "2027-01-02",
   "telegramOffset": 540169680,
   "manualPosts": [],
-  "lastTickAt": "2027-01-01T23:34:01.294Z"
+  "lastTickAt": "2027-01-01T23:51:52.779Z"
 }
