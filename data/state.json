@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T14:55:35.605Z",
+  "updatedAt": "2027-01-02T15:28:53.295Z",
   "seen": {
     "url:8b597615cac09df4": {
       "at": "2027-01-01T23:26:51.703Z",
@@ -3296,6 +3296,296 @@
       "at": "2027-01-02T14:53:18.923Z",
       "sourceId": "khabaronline",
       "title": "شهادت استاد دانشگاه صنعتی شریف و فرزندش"
+    },
+    "url:d181bff1c44bbf75": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "aljazeera",
+      "title": "Eisenkot says joint US-Israel campaign against Iran was long planned"
+    },
+    "title:d9e1b30b6de0d639": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "aljazeera",
+      "title": "Eisenkot says joint US-Israel campaign against Iran was long planned"
+    },
+    "url:f8ae9784fa7059af": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "irna",
+      "title": "تجمع مردم مشهد در محکومیت حمله آمریکا به ایران"
+    },
+    "title:13a3cb854fae3a6d": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "irna",
+      "title": "تجمع مردم مشهد در محکومیت حمله آمریکا به ایران"
+    },
+    "url:dce89e423b3063eb": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "isna",
+      "title": "گزارش‌ها از حمله به ناوگان پنجم نیروی دریایی آمریکا در بحرین"
+    },
+    "title:73a92c839ace09e4": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "isna",
+      "title": "گزارش‌ها از حمله به ناوگان پنجم نیروی دریایی آمریکا در بحرین"
+    },
+    "url:155f4e720fc93521": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "khabaronline",
+      "title": "فهرست اهداف استراتژیکی که هدف موشک‌های ایران قرار گرفت + اینفوگرافی"
+    },
+    "title:86e34054ce0c4433": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "khabaronline",
+      "title": "فهرست اهداف استراتژیکی که هدف موشک‌های ایران قرار گرفت + اینفوگرافی"
+    },
+    "url:2f4e4474c725ba47": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "ilna",
+      "title": "پهپادهای رزمی انهدامی آرش۲، پایگاه‌های آمریکا در کویت و عربستان را هدف قرار دادند"
+    },
+    "title:4c9a780a80845861": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "ilna",
+      "title": "پهپادهای رزمی انهدامی آرش۲، پایگاه‌های آمریکا در کویت و عربستان را هدف قرار دادند"
+    },
+    "url:f298528ce49343dc": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "isna",
+      "title": "آخرین آمار شهدای حمله دشمن به مرکز درمانی در چابهار"
+    },
+    "title:f131c8ad7c4c7614": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "isna",
+      "title": "آخرین آمار شهدای حمله دشمن به مرکز درمانی در چابهار"
+    },
+    "url:05f927be0e18b2d6": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "ilna",
+      "title": "آمار شهدای حمله دشمن به درمانگاه چابهار رو به افزایش است"
+    },
+    "title:e68c7a7d97ec8fb6": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "ilna",
+      "title": "آمار شهدای حمله دشمن به درمانگاه چابهار رو به افزایش است"
+    },
+    "url:deb2fd50ce38c739": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "isna",
+      "title": "حمله رئیس فهرست مشترک به آیزنکوت به دلیل جنگ علیه ایران"
+    },
+    "title:c2c31683f28bb764": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "isna",
+      "title": "حمله رئیس فهرست مشترک به آیزنکوت به دلیل جنگ علیه ایران"
+    },
+    "url:ccd4c4c7d2e40d50": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "isna",
+      "title": "شیخ نعیم قاسم: آمریکا به تمام جهان تجاوز می‌کند و منطقه را در جنگ‌های دائمی فرو برده است"
+    },
+    "title:8b8a8b12193ca188": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "isna",
+      "title": "شیخ نعیم قاسم: آمریکا به تمام جهان تجاوز می‌کند و منطقه را در جنگ‌های دائمی فرو برده است"
+    },
+    "url:02ec367d5deb1c31": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "bbc-persian",
+      "title": "جزیره فارسی؛ از جنگ نفتکش‌ها تا «مادر همه بمب‌ها»"
+    },
+    "title:9f79064bb65313c6": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "bbc-persian",
+      "title": "جزیره فارسی؛ از جنگ نفتکش‌ها تا «مادر همه بمب‌ها»"
+    },
+    "url:8ddd0ed9defcba1b": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "khabaronline",
+      "title": "نخست‌وزیر انگیس: لندن در حملات علیه ایران مشارکت نداشت و از آن حمایت نمی‌کند"
+    },
+    "title:684458994cbaa871": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "khabaronline",
+      "title": "نخست‌وزیر انگیس: لندن در حملات علیه ایران مشارکت نداشت و از آن حمایت نمی‌کند"
+    },
+    "url:c0ff8b5a7b0ae862": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "irna",
+      "title": "شمار شهدای حمله دشمن آمریکایی - صهیونیستی به مشهد به ۱۲ نفر رسید"
+    },
+    "title:0f602e081c6b4afa": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "irna",
+      "title": "شمار شهدای حمله دشمن آمریکایی - صهیونیستی به مشهد به ۱۲ نفر رسید"
+    },
+    "url:b3c80c6b4a7deb83": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "irna",
+      "title": "تعداد شهدای حملات هوایی دشمن در لرستان به ۲ نفر افزایش یافت"
+    },
+    "title:d013ae3664eb8f76": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "irna",
+      "title": "تعداد شهدای حملات هوایی دشمن در لرستان به ۲ نفر افزایش یافت"
+    },
+    "url:d2421607db912351": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "ilna",
+      "title": "حملات موشکی و پهپادی ارتش به پایگاه‌های آمریکا در کویت و امارات"
+    },
+    "title:8a9ef792325ed5a3": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "ilna",
+      "title": "حملات موشکی و پهپادی ارتش به پایگاه‌های آمریکا در کویت و امارات"
+    },
+    "url:df4017e741e66067": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "khabaronline",
+      "title": "ترامپ: حمله دیشب بسیار گسترده‌تر از حملات اولیه عملیات «خشم حماسی» بود"
+    },
+    "title:0e6f62edeaa5df04": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "khabaronline",
+      "title": "ترامپ: حمله دیشب بسیار گسترده‌تر از حملات اولیه عملیات «خشم حماسی» بود"
+    },
+    "url:3fdba314af1079da": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "khabaronline",
+      "title": "ارتش: به زیرساخت‌های نظامی، ارتباطی و پدافندی آمریکا در کویت و امارات با حملات موشکی و پهپادی حمله کردیم"
+    },
+    "title:b918510edf03595d": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "khabaronline",
+      "title": "ارتش: به زیرساخت‌های نظامی، ارتباطی و پدافندی آمریکا در کویت و امارات با حملات موشکی و پهپادی حمله کردیم"
+    },
+    "url:491acb034b05c350": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "bbc-persian",
+      "title": "جرمی بوئن: جنگ‌های موفق اهداف راهبردی روشنی دارند؛ جنگ با ایران چنین اهدافی ندارد"
+    },
+    "title:1e340372c427722c": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "bbc-persian",
+      "title": "جرمی بوئن: جنگ‌های موفق اهداف راهبردی روشنی دارند؛ جنگ با ایران چنین اهدافی ندارد"
+    },
+    "url:6b69cc6aed13d192": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "irna",
+      "title": "وزرای خارجه منطقه خواستار تنش‌زدایی فوری شدند"
+    },
+    "title:8263762ff2ddb2fc": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "irna",
+      "title": "وزرای خارجه منطقه خواستار تنش‌زدایی فوری شدند"
+    },
+    "url:22dd0e50588de174": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "ilna",
+      "title": "پیام وزیر کشور در پی شهادت کارگران و امدادگران در حمله دشمن به ماموت‌خودرو"
+    },
+    "title:ed80f4588865f479": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "ilna",
+      "title": "پیام وزیر کشور در پی شهادت کارگران و امدادگران در حمله دشمن به ماموت‌خودرو"
+    },
+    "url:0ae66ed840911914": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "irna",
+      "title": "نماینده مجلس: تجاوز اخیر دشمن آمریکایی-صهیونی نقض آشکار موازین بین‌المللی است"
+    },
+    "title:8eba0551d4c417f1": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "irna",
+      "title": "نماینده مجلس: تجاوز اخیر دشمن آمریکایی-صهیونی نقض آشکار موازین بین‌المللی است"
+    },
+    "url:4fc7944ed30ff057": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "irna",
+      "title": "معاون وزیر صمت حمله به مراکز صنعتی و خودرویی کشور را محکوم کرد"
+    },
+    "title:814446775153d630": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "irna",
+      "title": "معاون وزیر صمت حمله به مراکز صنعتی و خودرویی کشور را محکوم کرد"
+    },
+    "url:271f87b35910523c": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "irna",
+      "title": "سردار وحیدی: خون پاک شهیدان عزم مدافعان ایران را در برابر تهدیدات راسخ‌تر می‌کند"
+    },
+    "title:695c59b53d3d706e": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "irna",
+      "title": "سردار وحیدی: خون پاک شهیدان عزم مدافعان ایران را در برابر تهدیدات راسخ‌تر می‌کند"
+    },
+    "url:74e900b65bc85c78": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "isna",
+      "title": "مدیریت بازار و تولید محصولات کشاورزی خوزستان بر اساس تجربیات دو جنگ گذشته"
+    },
+    "title:db01fc3b15cbc41b": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "isna",
+      "title": "مدیریت بازار و تولید محصولات کشاورزی خوزستان بر اساس تجربیات دو جنگ گذشته"
+    },
+    "url:dda04f6cbff509d2": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "isna",
+      "title": "پیام رئیس قوه قضاییه در پی شهادت سردار ابن‌الرضا"
+    },
+    "title:f86232eff7a94889": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "isna",
+      "title": "پیام رئیس قوه قضاییه در پی شهادت سردار ابن‌الرضا"
+    },
+    "url:0475cc6be29d9e6e": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "irna",
+      "title": "سید حسن خمینی: همه با توجه به تصمیمات رهبری، آماده مقابله با دشمنان باشند"
+    },
+    "title:ff9bfd3cdb549f17": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "irna",
+      "title": "سید حسن خمینی: همه با توجه به تصمیمات رهبری، آماده مقابله با دشمنان باشند"
+    },
+    "url:a5c4bcb382fff236": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "irna",
+      "title": "رئیس قوه قضاییه شهادت سردار ابن‌الرضا و همسرش را تسلیت گفت"
+    },
+    "title:3ac7b51df5669fba": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "irna",
+      "title": "رئیس قوه قضاییه شهادت سردار ابن‌الرضا و همسرش را تسلیت گفت"
+    },
+    "url:1882c6307c23ae91": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "irna",
+      "title": "سرلشکر عبداللهی: نیروهای مسلح اجازه نمی دهند جنایات دشمن خللی در اراده ملی ایجاد کند"
+    },
+    "title:13ef9ea3c6c26f3b": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "irna",
+      "title": "سرلشکر عبداللهی: نیروهای مسلح اجازه نمی دهند جنایات دشمن خللی در اراده ملی ایجاد کند"
+    },
+    "url:df92439c2236e9db": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "isna",
+      "title": "شهادت؛ پاداش عمری مجاهدت صادقانه دکتر باقری کنی در سنگر دیپلماسی و دفاع از میهن"
+    },
+    "title:40cb4a4c6b71a333": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "isna",
+      "title": "شهادت؛ پاداش عمری مجاهدت صادقانه دکتر باقری کنی در سنگر دیپلماسی و دفاع از میهن"
+    },
+    "url:58d70f1862ed7d18": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "ilna",
+      "title": "همه با توجه به تصمیم‌های رهبری و مسئولان، آماده مقابله با دشمنان باشند"
+    },
+    "title:c4d89a6e5ef5d050": {
+      "at": "2027-01-02T15:26:50.296Z",
+      "sourceId": "ilna",
+      "title": "همه با توجه به تصمیم‌های رهبری و مسئولان، آماده مقابله با دشمنان باشند"
     }
   },
   "slots": {
@@ -3419,6 +3709,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2027-01-02T14:55:35.604Z"
+    },
+    "2027-01-02T18:50": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2027-01-02T15:28:53.294Z"
     }
   },
   "published": [
@@ -5706,534 +6001,330 @@
       "method": "sendPhoto",
       "slot": "2027-01-02T18:20",
       "at": "2027-01-02T14:55:35.584Z"
+    },
+    {
+      "title": "🚨 ارتش به زیرساخت‌های نظامی آمریکا در کویت و امارات حمله کرد",
+      "category": "iran",
+      "post_type": "breaking",
+      "importance": 5,
+      "image_url": "https://cdn.khabaronline.ir/thumbnail/qdGvDUDfHPab/BB7F2hC9UaeEU7MDS85JzEsWLflwC2mROorWfAX8JSkRMkPxY13q8K3E-r3OoNxk6pWEyvFnyCTQfFWNwHhBwbdWIOUtDC7eXJPfahTwBxHWKP6CLr1q8z0V0ViJWmwL/%D8%A7%D8%B1%D8%AA%D8%B4.jpg",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321956",
+      "sourceId": "khabaronline",
+      "sourceName": "خبرآنلاین",
+      "origin": "domestic",
+      "lang": "fa",
+      "dedupe_key": "post-0101cc83e142f5e8",
+      "sourceTitle": "ارتش: به زیرساخت‌های نظامی، ارتباطی و پدافندی آمریکا در کویت و امارات با حملات موشکی و پهپادی حمله کردیم",
+      "sourcePublished": "Sat, 02 Jan 2027 15:00:54 +0000",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "urgent": true,
+      "messageId": 202,
+      "method": "sendPhoto",
+      "slot": "2027-01-02T18:50",
+      "at": "2027-01-02T15:28:53.276Z"
     }
   ],
   "urgentPending": [
     {
-      "id": "urgent-959e08a28421e2df",
+      "id": "urgent-0a2f4e09e6d0c8e8",
       "seed": [
-        "تجمع",
-        "مشهد",
-        "محکومیت",
-        "حمله",
-        "آمریکا",
-        "ایران",
-        "مردمی",
-        "رژیم",
-        "صهیونیستی",
-        "کشورمان",
-        "صبح",
-        "۱۴۰۵"
+        "missiles",
+        "occupied",
+        "west",
+        "bank",
+        "iran",
+        "retaliates",
+        "israeli",
+        "strikes",
+        "palestinians",
+        "face",
+        "missile",
+        "debris"
       ],
       "tokens": [
-        "تجمع",
-        "مشهد",
-        "محکومیت",
-        "حمله",
-        "آمریکا",
-        "ایران",
-        "مردمی",
-        "رژیم",
-        "صهیونیستی",
-        "کشورمان",
-        "صبح",
-        "۱۴۰۵",
-        "حضور",
-        "اقشار",
-        "مختلف",
-        "برگزار",
-        "ناوگان",
-        "پنجم",
-        "نیروی",
-        "دریایی",
-        "بحرین",
-        "برخی",
-        "منابع",
-        "خبری",
-        "شنیده",
-        "شدن",
-        "صدای",
-        "انفجار",
-        "شدید",
-        "دادند",
-        "هایی",
-        "هدف",
-        "قرار",
-        "گرفتن",
-        "موشک",
-        "منتشر",
-        "فهرست",
-        "اهداف",
-        "استراتژیکی",
-        "های",
-        "گرفت",
-        "اینفوگرافی",
-        "استراتژیک",
-        "اسرائیل",
-        "پهپادهای",
-        "گرفتند",
-        "رزمی",
-        "انهدامی",
-        "آرش۲",
-        "پایگاه",
-        "کویت",
-        "عربستان",
-        "ارتش",
-        "جمهوری",
-        "اسلامی",
-        "صدور",
-        "سومین",
-        "اطلاعیه",
-        "اعلام",
-        "سامانه",
-        "راداری",
-        "پدافندی",
-        "پاتریوت",
-        "عریفجان",
-        "الخرج",
-        "توسط",
-        "آخرین",
-        "آمار",
-        "شهدای",
-        "دشمن",
-        "مرکز",
-        "درمانی",
-        "چابهار",
-        "رئیس",
-        "دانشکده",
-        "علوم",
-        "پزشکی",
-        "شهدا",
-        "زخمی",
-        "ناشی",
-        "حملات",
-        "نظامی",
-        "آمریکایی",
-        "مناطق",
-        "غیرنظامی",
-        "شهرستان",
-        "داد",
-        "منجر",
-        "شهادت",
-        "نفر",
-        "درمانگاه",
-        "افزایش",
-        "صهیونی",
-        "شهری",
-        "افزون",
-        "شهید",
-        "برجای",
-        "گذاشت",
-        "لحظه",
-        "انتشار",
-        "قطعی",
-        "نظر",
-        "رسد",
-        "مشترک",
-        "آیزنکوت",
-        "دلیل",
-        "جنگ",
-        "پیوستن",
-        "مورد",
-        "شیخ",
-        "نعیم",
-        "قاسم",
-        "تمام",
-        "تجاوز",
-        "کند",
-        "دائمی",
-        "فرو",
-        "برده",
-        "مراسم",
-        "یادبود",
-        "فرمانده",
-        "محمد",
-        "علی",
-        "شرف",
-        "حاج",
-        "ابوعیسی",
-        "قبل",
-        "اسرائیلی",
-        "ضبط",
-        "مقاومت",
-        "جنبه",
-        "برابر",
-        "اشغال",
-        "سیاسی",
-        "سلطه",
-        "گری",
-        "جزیره",
-        "فارسی",
-        "نفتکش",
-        "مادر",
-        "بمب",
-        "دوران",
-        "تاکنون",
-        "کانون",
-        "رویارویی",
-        "بوده",
-        "کوچک",
-        "راهبردی",
-        "حاکی",
-        "نخست",
-        "وزیر",
-        "انگیس",
-        "لندن",
-        "مشارکت",
-        "نداشت",
-        "حمایت",
-        "نمی",
-        "بریتانیا",
-        "ریاست",
-        "نشست",
-        "کمیته",
-        "اضطراری",
-        "کبری",
-        "اخیر",
-        "نقشی",
-        "نداشته",
-        "اشاره",
-        "وگوی",
-        "تلفنی",
-        "جمهور",
-        "لزوم",
-        "تشدید",
-        "فشارهای",
-        "اقتصادی",
-        "یافتن",
-        "راه",
-        "دیپلماتیک",
-        "جای",
-        "تداوم",
-        "درگیری",
-        "تأکید",
-        "شمار",
-        "رسید",
-        "ایرنا",
-        "ددمنشانه",
-        "بامداد",
-        "تعداد",
-        "مجروحان",
-        "حادثه",
-        "مراکز",
-        "تحت",
-        "درمان",
-        "هستندو",
-        "کنون",
-        "بعد",
-        "دریافت",
-        "خدمات",
-        "ترخیص",
-        "اند",
-        "هوایی",
-        "لرستان",
-        "یافت",
-        "خرم",
-        "آباد",
-        "معاون",
-        "امنیتی",
-        "اجتماعی",
-        "استاندار",
-        "استان",
-        "صهیونسیتی",
-        "موشکی",
-        "پهپادی",
-        "امارات",
-        "مرحله",
-        "چهارم",
-        "عملیات",
-        "فجر",
-        "ترامپ",
-        "دیشب",
-        "گسترده",
-        "اولیه",
-        "خشم",
-        "حماسی",
-        "خسارات",
-        "وارد",
-        "کرده",
-        "همین",
-        "امر",
-        "آسان"
+        "missiles",
+        "occupied",
+        "west",
+        "bank",
+        "iran",
+        "retaliates",
+        "israeli",
+        "strikes",
+        "palestinians",
+        "face",
+        "missile",
+        "debris",
+        "threats",
+        "few",
+        "shelters",
+        "iraq",
+        "embassy",
+        "targeted",
+        "iranian",
+        "drone",
+        "attacks",
+        "smoke",
+        "flames",
+        "rose",
+        "baghdad",
+        "five",
+        "embassies",
+        "saudi",
+        "arabia",
+        "qatar",
+        "deaths",
+        "injuries",
+        "reported",
+        "any",
+        "buildings",
+        "tehran",
+        "hit",
+        "karbala",
+        "religious",
+        "site",
+        "killing",
+        "worshippers",
+        "strike",
+        "iraqi",
+        "city",
+        "turkiye",
+        "tells",
+        "ready",
+        "help",
+        "restart",
+        "diplomacy",
+        "turkish",
+        "foreign",
+        "minister",
+        "expresses",
+        "concern",
+        "all",
+        "sides",
+        "pushes",
+        "dialogue",
+        "prevent",
+        "escalation",
+        "war",
+        "reignited",
+        "major",
+        "across",
+        "country",
+        "kethevane",
+        "gorjestani",
+        "gives",
+        "analysis",
+        "vehicle",
+        "gaza",
+        "kills",
+        "two",
+        "palestinian",
+        "sina",
+        "intersection",
+        "western",
+        "media",
+        "jerusalem",
+        "daily",
+        "israel",
+        "people",
+        "israelis",
+        "partied",
+        "car",
+        "park",
+        "sirens",
+        "sounded",
+        "earlier",
+        "killed",
+        "least",
+        "trump",
+        "touts",
+        "scale",
+        "during",
+        "mar",
+        "lago",
+        "press",
+        "conference",
+        "renewed",
+        "dwarfed",
+        "began",
+        "conflict",
+        "february"
       ],
-      "firstSeenAt": "2027-01-02T11:58:12.782Z",
-      "lastSeenAt": "2027-01-02T14:53:18.923Z",
+      "firstSeenAt": "2027-01-02T14:15:56.668Z",
+      "lastSeenAt": "2027-01-02T15:26:50.296Z",
       "candidates": [
         {
-          "sourceId": "irna",
-          "sourceName": "ایرنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "تجمع مردم مشهد در محکومیت حمله آمریکا به ایران",
-          "link": "https://www.irna.ir/photo/86366427/%D8%AA%D8%AC%D9%85%D8%B9-%D9%85%D8%B1%D8%AF%D9%85-%D9%85%D8%B4%D9%87%D8%AF-%D8%AF%D8%B1-%D9%85%D8%AD%DA%A9%D9%88%D9%85%DB%8C%D8%AA-%D8%AD%D9%85%D9%84%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
-          "canonical": "https://www.irna.ir/photo/86366427/%D8%AA%D8%AC%D9%85%D8%B9-%D9%85%D8%B1%D8%AF%D9%85-%D9%85%D8%B4%D9%87%D8%AF-%D8%AF%D8%B1-%D9%85%D8%AD%DA%A9%D9%88%D9%85%DB%8C%D8%AA-%D8%AD%D9%85%D9%84%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
-          "published": "Sat, 02 Jan 2027 11:56:34 GMT",
-          "summary": "تجمع مردمی در محکومیت حمله آمریکا و رژیم صهیونیستی به کشورمان، صبح شنبه (۱۲ دی ۱۴۰۵) با حضور اقشار مختلف مردم مشهد برگزار شد.",
-          "keys": [
-            "url:f8ae9784fa7059af",
-            "title:13a3cb854fae3a6d"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "isna",
-          "sourceName": "ایسنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "گزارش‌ها از حمله به ناوگان پنجم نیروی دریایی آمریکا در بحرین",
-          "link": "https://www.isna.ir/news/1405101207512/%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D9%87%D8%A7-%D8%A7%D8%B2-%D8%AD%D9%85%D9%84%D9%87-%D8%A8%D9%87-%D9%86%D8%A7%D9%88%DA%AF%D8%A7%D9%86-%D9%BE%D9%86%D8%AC%D9%85-%D9%86%DB%8C%D8%B1%D9%88%DB%8C-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%A8%D8%AD%D8%B1%DB%8C%D9%86",
-          "canonical": "https://www.isna.ir/news/1405101207512/%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D9%87%D8%A7-%D8%A7%D8%B2-%D8%AD%D9%85%D9%84%D9%87-%D8%A8%D9%87-%D9%86%D8%A7%D9%88%DA%AF%D8%A7%D9%86-%D9%BE%D9%86%D8%AC%D9%85-%D9%86%DB%8C%D8%B1%D9%88%DB%8C-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%A8%D8%AD%D8%B1%DB%8C%D9%86",
-          "published": "Sat, 02 Jan 2027 11:52:48 GMT",
-          "summary": "برخی منابع خبری از شنیده شدن صدای سه انفجار شدید در بحرین خبر دادند و هم‌زمان گزارش‌هایی درباره هدف قرار گرفتن ناوگان پنجم نیروی دریایی آمریکا با موشک منتشر شد.",
-          "keys": [
-            "url:dce89e423b3063eb",
-            "title:73a92c839ace09e4"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "khabaronline",
-          "sourceName": "خبرآنلاین",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "فهرست اهداف استراتژیکی که هدف موشک‌های ایران قرار گرفت + اینفوگرافی",
-          "link": "https://www.khabaronline.ir/tiny/news-2321772",
-          "canonical": "https://www.khabaronline.ir/tiny/news-2321772",
-          "published": "Sat, 02 Jan 2027 11:40:52 +0000",
-          "summary": "فهرست اهداف استراتژیک آمریکا و اسرائیل که هدف موشک‌ها و پهپادهای ایران قرار گرفتند، منتشر شد.",
-          "keys": [
-            "url:155f4e720fc93521",
-            "title:86e34054ce0c4433"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran"
-          ]
-        },
-        {
-          "sourceId": "ilna",
-          "sourceName": "ایلنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "پهپادهای رزمی انهدامی آرش۲، پایگاه‌های آمریکا در کویت و عربستان را هدف قرار دادند",
-          "link": "https://www.ilna.ir/fa/tiny/news-1888119",
-          "canonical": "https://www.ilna.ir/fa/tiny/news-1888119",
-          "published": "Sat, 02 Jan 2027 11:43:06 +0000",
-          "summary": "ارتش جمهوری اسلامی ایران با صدور سومین اطلاعیه خود، اعلام کرد: سامانه های راداری و پدافندی پاتریوت ارتش آمریکا در پایگاه‌های عریفجان کویت و الخرج عربستان، توسط پهپادهای رزمی انهدامی آرش۲، هدف قرار گرفتند.",
-          "keys": [
-            "url:2f4e4474c725ba47",
-            "title:4c9a780a80845861"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "isna",
-          "sourceName": "ایسنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "آخرین آمار شهدای حمله دشمن به مرکز درمانی در چابهار",
-          "link": "https://www.isna.ir/news/1405101207624/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%A2%D9%85%D8%A7%D8%B1-%D8%B4%D9%87%D8%AF%D8%A7%DB%8C-%D8%AD%D9%85%D9%84%D9%87-%D8%AF%D8%B4%D9%85%D9%86-%D8%A8%D9%87-%D9%85%D8%B1%DA%A9%D8%B2-%D8%AF%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%DA%86%D8%A7%D8%A8%D9%87%D8%A7%D8%B1",
-          "canonical": "https://www.isna.ir/news/1405101207624/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%A2%D9%85%D8%A7%D8%B1-%D8%B4%D9%87%D8%AF%D8%A7%DB%8C-%D8%AD%D9%85%D9%84%D9%87-%D8%AF%D8%B4%D9%85%D9%86-%D8%A8%D9%87-%D9%85%D8%B1%DA%A9%D8%B2-%D8%AF%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%DA%86%D8%A7%D8%A8%D9%87%D8%A7%D8%B1",
-          "published": "Sat, 02 Jan 2027 13:32:21 GMT",
-          "summary": "رئیس دانشکده علوم پزشکی چابهار از شهدا و زخمی های ناشی از حملات نظامی آمریکایی صهیونیستی به مناطق غیرنظامی در این شهرستان خبر داد و گفت: حمله به مرکز درمانی در چابهار منجر به شهادت ۱۶ نفر شد.",
-          "keys": [
-            "url:f298528ce49343dc",
-            "title:f131c8ad7c4c7614"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "ilna",
-          "sourceName": "ایلنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "آمار شهدای حمله دشمن به درمانگاه چابهار رو به افزایش است",
-          "link": "https://www.ilna.ir/fa/tiny/news-1888197",
-          "canonical": "https://www.ilna.ir/fa/tiny/news-1888197",
-          "published": "Sat, 02 Jan 2027 13:17:04 +0000",
-          "summary": "حمله دشمن آمریکایی - صهیونی به منطقه شهری چابهار که یک درمانگاه در آن قرار دارد افزون بر ۲۰ نفر شهید و زخمی برجای گذاشت که تا لحظه انتشار این خبر شهادت ۱۴ نفر قطعی به نظر می‌رسد",
-          "keys": [
-            "url:05f927be0e18b2d6",
-            "title:e68c7a7d97ec8fb6"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "isna",
-          "sourceName": "ایسنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "حمله رئیس فهرست مشترک به آیزنکوت به دلیل جنگ علیه ایران",
-          "link": "https://www.isna.ir/news/1405101207623/%D8%AD%D9%85%D9%84%D9%87-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%81%D9%87%D8%B1%D8%B3%D8%AA-%D9%85%D8%B4%D8%AA%D8%B1%DA%A9-%D8%A8%D9%87-%D8%A2%DB%8C%D8%B2%D9%86%DA%A9%D9%88%D8%AA-%D8%A8%D9%87-%D8%AF%D9%84%DB%8C%D9%84-%D8%AC%D9%86%DA%AF-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
-          "canonical": "https://www.isna.ir/news/1405101207623/%D8%AD%D9%85%D9%84%D9%87-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%81%D9%87%D8%B1%D8%B3%D8%AA-%D9%85%D8%B4%D8%AA%D8%B1%DA%A9-%D8%A8%D9%87-%D8%A2%DB%8C%D8%B2%D9%86%DA%A9%D9%88%D8%AA-%D8%A8%D9%87-%D8%AF%D9%84%DB%8C%D9%84-%D8%AC%D9%86%DA%AF-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
-          "published": "Sat, 02 Jan 2027 13:31:00 GMT",
-          "summary": "رئیس فهرست مشترک، آیزنکوت را به دلیل پیوستن به جنگ جدید آمریکا علیه ایران مورد حمله قرار داد.",
-          "keys": [
-            "url:deb2fd50ce38c739",
-            "title:c2c31683f28bb764"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "isna",
-          "sourceName": "ایسنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "شیخ نعیم قاسم: آمریکا به تمام جهان تجاوز می‌کند و منطقه را در جنگ‌های دائمی فرو برده است",
-          "link": "https://www.isna.ir/news/1405101207621/%D8%B4%DB%8C%D8%AE-%D9%86%D8%B9%DB%8C%D9%85-%D9%82%D8%A7%D8%B3%D9%85-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%D8%AA%D9%85%D8%A7%D9%85-%D8%AC%D9%87%D8%A7%D9%86-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF-%D9%88-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D8%B1%D8%A7-%D8%AF%D8%B1",
-          "canonical": "https://www.isna.ir/news/1405101207621/%D8%B4%DB%8C%D8%AE-%D9%86%D8%B9%DB%8C%D9%85-%D9%82%D8%A7%D8%B3%D9%85-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%D8%AA%D9%85%D8%A7%D9%85-%D8%AC%D9%87%D8%A7%D9%86-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF-%D9%88-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D8%B1%D8%A7-%D8%AF%D8%B1",
-          "published": "Sat, 02 Jan 2027 13:28:09 GMT",
-          "summary": "شیخ نعیم قاسم در مراسم یادبود شهید فرمانده محمد علی شرف (حاج ابوعیسی)، که قبل از تجاوز آمریکایی-اسرائیلی علیه جمهوری اسلامی ایران ضبط شده بود، اعلام کرد: مقاومت ما دو جنبه دارد: مقاومت در برابر اشغال و تجاوز نظامی و مقاومت در برابر تجاوز سیاسی و سلطه‌گری.",
-          "keys": [
-            "url:ccd4c4c7d2e40d50",
-            "title:8b8a8b12193ca188"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "bbc-persian",
-          "sourceName": "بی‌بی‌سی فارسی",
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
           "origin": "foreign",
-          "lang": "fa",
-          "title": "جزیره فارسی؛ از جنگ نفتکش‌ها تا «مادر همه بمب‌ها»",
-          "link": "https://www.bbc.com/persian/articles/cqx22j10e783o?at_medium=RSS&at_campaign=rss",
-          "canonical": "https://www.bbc.com/persian/articles/cqx22j10e783o?at_campaign=rss&at_medium=RSS",
-          "published": "Sat, 02 Jan 2027 13:18:08 GMT",
-          "summary": "جزیره فارسی، از دوران جنگ نفتکش‌ها تاکنون، از کانون‌های رویارویی نظامی ایران و آمریکا بوده است؛ جزیره‌ای کوچک اما راهبردی که گزارش‌ها حاکی از حمله آمریکا به آن است.",
+          "lang": "en",
+          "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 13:24:32 +0000",
+          "summary": "As Iran retaliates, Palestinians in the occupied West Bank face missile and debris threats with few shelters.",
           "keys": [
-            "url:02ec367d5deb1c31",
-            "title:9f79064bb65313c6"
+            "url:051fbab71f11fb34",
+            "title:8efc589f3298f482"
           ],
           "categoryHint": "world",
           "sourceCategories": [
-            "world",
-            "iran"
+            "world"
           ]
         },
         {
-          "sourceId": "khabaronline",
-          "sourceName": "خبرآنلاین",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "نخست‌وزیر انگیس: لندن در حملات علیه ایران مشارکت نداشت و از آن حمایت نمی‌کند",
-          "link": "https://www.khabaronline.ir/tiny/news-2321934",
-          "canonical": "https://www.khabaronline.ir/tiny/news-2321934",
-          "published": "Sat, 02 Jan 2027 14:06:25 +0000",
-          "summary": "نخست‌وزیر بریتانیا پس از ریاست نشست کمیته اضطراری کبری اعلام کرد که لندن در حملات اخیر علیه ایران نقشی نداشته و از آن حمایت نمی‌کند. او با اشاره به گفت‌وگوی تلفنی خود با رئیس‌جمهور آمریکا، بر لزوم تشدید فشارهای اقتصادی و یافتن راه‌حل دیپلماتیک به‌جای تداوم درگیری نظامی تأکید کرد.",
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Iraq’s US embassy targeted in Iranian drone attacks",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 14:35:18 +0000",
+          "summary": "Smoke and flames rose from the US embassy in Baghdad after it was targeted in five Iranian drone attacks.",
           "keys": [
-            "url:8ddd0ed9defcba1b",
-            "title:684458994cbaa871"
+            "url:14c337e556fe3527",
+            "title:ed8d246299880f1b"
           ],
-          "categoryHint": "iran",
+          "categoryHint": "world",
           "sourceCategories": [
-            "iran"
+            "world"
           ]
         },
         {
-          "sourceId": "irna",
-          "sourceName": "ایرنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "شمار شهدای حمله دشمن آمریکایی - صهیونیستی به مشهد به ۱۲ نفر رسید",
-          "link": "https://www.irna.ir/news/86366670/%D8%A2%D9%85%D8%A7%D8%B1-%D8%B4%D9%87%D8%AF%D8%A7%DB%8C-%D8%AD%D9%85%D9%84%D9%87-%D8%AF%D8%B4%D9%85%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D8%A8%D9%87-%D9%85%D8%B4%D9%87%D8%AF-%D8%A8%D9%87-%DB%B1%DB%B2-%D9%86%D9%81%D8%B1-%D8%B1%D8%B3%DB%8C%D8%AF",
-          "canonical": "https://www.irna.ir/news/86366670/%D8%A2%D9%85%D8%A7%D8%B1-%D8%B4%D9%87%D8%AF%D8%A7%DB%8C-%D8%AD%D9%85%D9%84%D9%87-%D8%AF%D8%B4%D9%85%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D8%A8%D9%87-%D9%85%D8%B4%D9%87%D8%AF-%D8%A8%D9%87-%DB%B1%DB%B2-%D9%86%D9%81%D8%B1-%D8%B1%D8%B3%DB%8C%D8%AF",
-          "published": "Sat, 02 Jan 2027 14:51:16 GMT",
-          "summary": "مشهد - ایرنا - شمار شهدای حمله ددمنشانه دشمن آمریکایی - صهیونیستی طی بامداد امروز در مشهد به ۱۲ نفر رسید و تعداد مجروحان این حادثه ۶۸ نفر است که در مراکز درمانی مشهد تحت درمان هستندو تا کنون چند نفر بعد از دریافت خدمات درمانی ترخیص شده‌اند.",
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+          "link": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 14:03:11 +0000",
+          "summary": "No deaths or injuries reported at any of the US embassy buildings as Tehran retaliates against US-Israeli strikes.",
           "keys": [
-            "url:c0ff8b5a7b0ae862",
-            "title:0f602e081c6b4afa"
+            "url:6add87120d904ce4",
+            "title:c3ee70d280d4619d"
           ],
-          "categoryHint": "iran",
+          "categoryHint": "world",
           "sourceCategories": [
-            "iran",
-            "economy"
+            "world"
           ]
         },
         {
-          "sourceId": "irna",
-          "sourceName": "ایرنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "تعداد شهدای حملات هوایی دشمن در لرستان به ۲ نفر افزایش یافت",
-          "link": "https://www.irna.ir/news/86366691/%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF-%D8%B4%D9%87%D8%AF%D8%A7%DB%8C-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D9%87%D9%88%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B4%D9%85%D9%86-%D8%AF%D8%B1-%D9%84%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%87-%DB%B2-%D9%86%D9%81%D8%B1-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%8C%D8%A7%D9%81%D8%AA",
-          "canonical": "https://www.irna.ir/news/86366691/%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF-%D8%B4%D9%87%D8%AF%D8%A7%DB%8C-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D9%87%D9%88%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B4%D9%85%D9%86-%D8%AF%D8%B1-%D9%84%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%87-%DB%B2-%D9%86%D9%81%D8%B1-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%8C%D8%A7%D9%81%D8%AA",
-          "published": "Sat, 02 Jan 2027 14:48:55 GMT",
-          "summary": "خرم‌آباد - ایرنا - معاون سیاسی، امنیتی و اجتماعی استاندار لرستان گفت: تعداد شهدای استان در پی تجاوز دشمن آمریکایی صهیونسیتی به استان از بامداد امروز تاکنون به ۲ نفر افزایش یافت.",
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 14:25:09 +0000",
+          "summary": "A reported US-Israeli strike hit a religious site in the Iraqi city of Karbala killing 11",
           "keys": [
-            "url:b3c80c6b4a7deb83",
-            "title:d013ae3664eb8f76"
+            "url:83717b75f282bd83",
+            "title:c2d6fe98e936f61a"
           ],
-          "categoryHint": "iran",
+          "categoryHint": "world",
           "sourceCategories": [
-            "iran",
-            "economy"
+            "world"
           ]
         },
         {
-          "sourceId": "ilna",
-          "sourceName": "ایلنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "حملات موشکی و پهپادی ارتش به پایگاه‌های آمریکا در کویت و امارات",
-          "link": "https://www.ilna.ir/fa/tiny/news-1888252",
-          "canonical": "https://www.ilna.ir/fa/tiny/news-1888252",
-          "published": "Sat, 02 Jan 2027 14:52:03 +0000",
-          "summary": "ارتش جمهوری اسلامی ایران در مرحله چهارم عملیات فجر از حملات موشکی و پهپادی ارتش به پایگاه‌های آمریکا در کویت و امارات خبر داد.",
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+          "link": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 14:25:03 +0000",
+          "summary": "Turkish foreign minister expresses concern about attacks by all sides, pushes for dialogue to prevent escalation.",
           "keys": [
-            "url:d2421607db912351",
-            "title:8a9ef792325ed5a3"
+            "url:bd9be2a021819b67",
+            "title:2e7fe4de36a17df9"
           ],
-          "categoryHint": "iran",
+          "categoryHint": "world",
           "sourceCategories": [
-            "iran",
-            "economy"
+            "world"
           ]
         },
         {
-          "sourceId": "khabaronline",
-          "sourceName": "خبرآنلاین",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "ترامپ: حمله دیشب بسیار گسترده‌تر از حملات اولیه عملیات «خشم حماسی» بود",
-          "link": "https://www.khabaronline.ir/tiny/news-2321948",
-          "canonical": "https://www.khabaronline.ir/tiny/news-2321948",
-          "published": "Sat, 02 Jan 2027 14:49:00 +0000",
-          "summary": "ترامپ: حمله دیشب بسیار گسترده‌تر از حملات اولیه عملیات «خشم حماسی» بود. حملات اولیه ما خسارات بسیار شدید و دائمی به ایران وارد کرده بود و همین امر عملیات اخیر را بسیار آسان‌تر کرد.",
+          "sourceId": "france24",
+          "sourceName": "France 24",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Iran war reignited with major Israeli-US strikes across the country",
+          "link": "https://www.france24.com/en/iran-war-reignited-with-major-israeli-us-strikes-across-the-country",
+          "canonical": "https://www.france24.com/en/iran-war-reignited-with-major-israeli-us-strikes-across-the-country",
+          "published": "Sat, 02 Jan 2027 15:23:45 GMT",
+          "summary": "Kethevane Gorjestani gives us her analysis.",
           "keys": [
-            "url:df4017e741e66067",
-            "title:0e6f62edeaa5df04"
+            "url:4bfbead3c7f9aaff",
+            "title:16f69518d7e9b4e3"
           ],
-          "categoryHint": "iran",
+          "categoryHint": "world",
           "sourceCategories": [
-            "iran"
+            "world"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Israeli strike on vehicle in Gaza City kills two Palestinian",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-palestinians-killed-in-gazacity?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-palestinians-killed-in-gazacity?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 14:48:11 +0000",
+          "summary": "An Israeli strike targeted a vehicle at the al-Sina'a intersection in western Gaza City. Palestinian media reported.",
+          "keys": [
+            "url:2e98bad689a09fc9",
+            "title:28ff62bff7797620"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Jerusalem Daily: Israel kills people in Gaza and Iran",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 14:29:26 +0000",
+          "summary": "Israelis partied in a car park as sirens sounded. Earlier in the day, Israel killed at least 20 people in Gaza.",
+          "keys": [
+            "url:3ca7dac6848c18dc",
+            "title:45752b2985ff7bfd"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Trump touts scale of Iran strikes during Mar-a-Lago press conference",
+          "link": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 14:43:40 +0000",
+          "summary": "Trump said the renewed strikes \"dwarfed\" the strikes on Iran that began the conflict in February.",
+          "keys": [
+            "url:2ec4d14d57a045dc",
+            "title:81f44dc10d4b0bde"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
           ]
         }
       ]
@@ -6752,186 +6843,6 @@
       ]
     },
     {
-      "id": "urgent-0a2f4e09e6d0c8e8",
-      "seed": [
-        "missiles",
-        "occupied",
-        "west",
-        "bank",
-        "iran",
-        "retaliates",
-        "israeli",
-        "strikes",
-        "palestinians",
-        "face",
-        "missile",
-        "debris"
-      ],
-      "tokens": [
-        "missiles",
-        "occupied",
-        "west",
-        "bank",
-        "iran",
-        "retaliates",
-        "israeli",
-        "strikes",
-        "palestinians",
-        "face",
-        "missile",
-        "debris",
-        "threats",
-        "few",
-        "shelters",
-        "iraq",
-        "embassy",
-        "targeted",
-        "iranian",
-        "drone",
-        "attacks",
-        "smoke",
-        "flames",
-        "rose",
-        "baghdad",
-        "five",
-        "embassies",
-        "saudi",
-        "arabia",
-        "qatar",
-        "deaths",
-        "injuries",
-        "reported",
-        "any",
-        "buildings",
-        "tehran",
-        "hit",
-        "karbala",
-        "religious",
-        "site",
-        "killing",
-        "worshippers",
-        "strike",
-        "iraqi",
-        "city",
-        "turkiye",
-        "tells",
-        "ready",
-        "help",
-        "restart",
-        "diplomacy",
-        "turkish",
-        "foreign",
-        "minister",
-        "expresses",
-        "concern",
-        "all",
-        "sides",
-        "pushes",
-        "dialogue",
-        "prevent",
-        "escalation"
-      ],
-      "firstSeenAt": "2027-01-02T14:15:56.668Z",
-      "lastSeenAt": "2027-01-02T14:53:18.923Z",
-      "candidates": [
-        {
-          "sourceId": "aljazeera",
-          "sourceName": "Al Jazeera",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
-          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
-          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
-          "published": "Sat, 02 Jan 2027 13:24:32 +0000",
-          "summary": "As Iran retaliates, Palestinians in the occupied West Bank face missile and debris threats with few shelters.",
-          "keys": [
-            "url:051fbab71f11fb34",
-            "title:8efc589f3298f482"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        },
-        {
-          "sourceId": "aljazeera",
-          "sourceName": "Al Jazeera",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Iraq’s US embassy targeted in Iranian drone attacks",
-          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
-          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
-          "published": "Sat, 02 Jan 2027 14:35:18 +0000",
-          "summary": "Smoke and flames rose from the US embassy in Baghdad after it was targeted in five Iranian drone attacks.",
-          "keys": [
-            "url:14c337e556fe3527",
-            "title:ed8d246299880f1b"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        },
-        {
-          "sourceId": "aljazeera",
-          "sourceName": "Al Jazeera",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
-          "link": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
-          "canonical": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
-          "published": "Sat, 02 Jan 2027 14:03:11 +0000",
-          "summary": "No deaths or injuries reported at any of the US embassy buildings as Tehran retaliates against US-Israeli strikes.",
-          "keys": [
-            "url:6add87120d904ce4",
-            "title:c3ee70d280d4619d"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        },
-        {
-          "sourceId": "aljazeera",
-          "sourceName": "Al Jazeera",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
-          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
-          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
-          "published": "Sat, 02 Jan 2027 14:25:09 +0000",
-          "summary": "A reported US-Israeli strike hit a religious site in the Iraqi city of Karbala killing 11",
-          "keys": [
-            "url:83717b75f282bd83",
-            "title:c2d6fe98e936f61a"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        },
-        {
-          "sourceId": "aljazeera",
-          "sourceName": "Al Jazeera",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
-          "link": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
-          "canonical": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
-          "published": "Sat, 02 Jan 2027 14:25:03 +0000",
-          "summary": "Turkish foreign minister expresses concern about attacks by all sides, pushes for dialogue to prevent escalation.",
-          "keys": [
-            "url:bd9be2a021819b67",
-            "title:2e7fe4de36a17df9"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        }
-      ]
-    },
-    {
       "id": "urgent-fe044845a3220d2e",
       "seed": [
         "۱۶۱",
@@ -6990,10 +6901,47 @@
         "پیکر",
         "شهدا",
         "آینده",
-        "نزدیک"
+        "نزدیک",
+        "بازگشت",
+        "سریع",
+        "محورهای",
+        "جاده",
+        "آسیب",
+        "دیده",
+        "مدار",
+        "سرویس",
+        "مدیرعامل",
+        "شرکت",
+        "ساخت",
+        "توسعه",
+        "زیربناهای",
+        "حمل",
+        "ونقل",
+        "حضور",
+        "محل",
+        "اصابت",
+        "موشک",
+        "یکی",
+        "آزادراهی",
+        "لرستان",
+        "مواصلاتی",
+        "مسیرهای",
+        "جایگزین",
+        "دشمن",
+        "اعلام",
+        "های",
+        "وارده",
+        "برخی",
+        "زیرساخت",
+        "آذربایجان",
+        "شرقی",
+        "غربی",
+        "عبور",
+        "مرور",
+        "رانندگان"
       ],
       "firstSeenAt": "2027-01-02T14:15:56.668Z",
-      "lastSeenAt": "2027-01-02T14:53:18.923Z",
+      "lastSeenAt": "2027-01-02T15:26:50.296Z",
       "candidates": [
         {
           "sourceId": "isna",
@@ -7028,6 +6976,46 @@
           "keys": [
             "url:7ea6f827ff8dbe4f",
             "title:6b87732ada692e50"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "isna",
+          "sourceName": "ایسنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "بازگشت سریع محورهای جاده‌ای آسیب‌دیده به مدار سرویس",
+          "link": "https://www.isna.ir/news/1405101207709/%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%B3%D8%B1%DB%8C%D8%B9-%D9%85%D8%AD%D9%88%D8%B1%D9%87%D8%A7%DB%8C-%D8%AC%D8%A7%D8%AF%D9%87-%D8%A7%DB%8C-%D8%A2%D8%B3%DB%8C%D8%A8-%D8%AF%DB%8C%D8%AF%D9%87-%D8%A8%D9%87-%D9%85%D8%AF%D8%A7%D8%B1-%D8%B3%D8%B1%D9%88%DB%8C%D8%B3",
+          "canonical": "https://www.isna.ir/news/1405101207709/%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%B3%D8%B1%DB%8C%D8%B9-%D9%85%D8%AD%D9%88%D8%B1%D9%87%D8%A7%DB%8C-%D8%AC%D8%A7%D8%AF%D9%87-%D8%A7%DB%8C-%D8%A2%D8%B3%DB%8C%D8%A8-%D8%AF%DB%8C%D8%AF%D9%87-%D8%A8%D9%87-%D9%85%D8%AF%D8%A7%D8%B1-%D8%B3%D8%B1%D9%88%DB%8C%D8%B3",
+          "published": "Sat, 02 Jan 2027 15:25:37 GMT",
+          "summary": "مدیرعامل شرکت ساخت و توسعه زیربناهای حمل‌ونقل کشور با حضور در محل اصابت موشک در یکی از محورهای آزادراهی استان لرستان، از بازگشت سریع محورهای مواصلاتی آسیب‌دیده به مدار سرویس خبر داد.",
+          "keys": [
+            "url:d75f5b437fba74d5",
+            "title:6a4f991355800fc1"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "isna",
+          "sourceName": "ایسنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "مسیرهای جایگزین برای محورهای آسیب‌دیده از حملات دشمن اعلام شد",
+          "link": "https://www.isna.ir/news/1405101207706/%D9%85%D8%B3%DB%8C%D8%B1%D9%87%D8%A7%DB%8C-%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%AD%D9%88%D8%B1%D9%87%D8%A7%DB%8C-%D8%A2%D8%B3%DB%8C%D8%A8-%D8%AF%DB%8C%D8%AF%D9%87-%D8%A7%D8%B2-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%AF%D8%B4%D9%85%D9%86-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF",
+          "canonical": "https://www.isna.ir/news/1405101207706/%D9%85%D8%B3%DB%8C%D8%B1%D9%87%D8%A7%DB%8C-%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%AD%D9%88%D8%B1%D9%87%D8%A7%DB%8C-%D8%A2%D8%B3%DB%8C%D8%A8-%D8%AF%DB%8C%D8%AF%D9%87-%D8%A7%D8%B2-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%AF%D8%B4%D9%85%D9%86-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF",
+          "published": "Sat, 02 Jan 2027 15:22:13 GMT",
+          "summary": "در پی آسیب‌های وارده به برخی از زیرساخت‌های جاده‌ای، مسیرهای جایگزین در سه استان لرستان، آذربایجان شرقی و آذربایجان غربی برای عبور و مرور رانندگان اعلام شد.",
+          "keys": [
+            "url:67e9fd2d9b6a00ed",
+            "title:ebdd2bc560652392"
           ],
           "categoryHint": "iran",
           "sourceCategories": [
@@ -7317,7 +7305,7 @@
         "atta"
       ],
       "firstSeenAt": "2027-01-02T10:55:02.719Z",
-      "lastSeenAt": "2027-01-02T14:53:18.923Z",
+      "lastSeenAt": "2027-01-02T15:26:50.296Z",
       "candidates": [
         {
           "sourceId": "jpost",
@@ -7510,226 +7498,6 @@
       ]
     },
     {
-      "id": "urgent-a87537424dbc1cab",
-      "seed": [
-        "فرمانده",
-        "سپاه",
-        "تنها",
-        "ملت",
-        "ایران",
-        "تعیین",
-        "کننده",
-        "پایان",
-        "جنگ",
-        "خواهد",
-        "پاسداران",
-        "انقلاب"
-      ],
-      "tokens": [
-        "فرمانده",
-        "سپاه",
-        "تنها",
-        "ملت",
-        "ایران",
-        "تعیین",
-        "کننده",
-        "پایان",
-        "جنگ",
-        "خواهد",
-        "پاسداران",
-        "انقلاب",
-        "اسلامی",
-        "تصریح",
-        "توکل",
-        "خداوند",
-        "متعال",
-        "جوزف",
-        "عون",
-        "خواستار",
-        "عدم",
-        "دخالت",
-        "لبنان",
-        "آمریکا",
-        "اسرائیل",
-        "رییس",
-        "جمهور",
-        "مداخله",
-        "پیامدهای",
-        "درگیری",
-        "نظامی",
-        "میان",
-        "لزوم",
-        "پایبندی",
-        "تصمیمات",
-        "مستقل",
-        "ملی",
-        "جلوگیری",
-        "بحران",
-        "های",
-        "تأکید",
-        "تحلیلگر",
-        "گروه",
-        "اوراسیا",
-        "حمله",
-        "همان",
-        "سناریوی",
-        "شکست",
-        "خورده",
-        "قبلی",
-        "تکرار",
-        "کنند",
-        "ارشد",
-        "امور",
-        "نفت",
-        "پیامی",
-        "شبکه",
-        "اجتماعی",
-        "ایکس",
-        "نوشت",
-        "اهداف",
-        "ظاهری",
-        "موج",
-        "حملات",
-        "شامل",
-        "تضعیف",
-        "برنامه",
-        "هسته",
-        "بردن",
-        "توان",
-        "موشکی",
-        "تغییر",
-        "محاسبات",
-        "رهبری",
-        "دقیقا",
-        "اهدافی",
-        "هزینه",
-        "ماجراجویی",
-        "رذیلانه",
-        "دست",
-        "نگیرید",
-        "تبدیل",
-        "فرامنطقه",
-        "مشاور",
-        "رهبر",
-        "معظم",
-        "الملل",
-        "واکنش",
-        "تجاوز",
-        "دشمن",
-        "آمریکایی",
-        "صهیونیستی",
-        "خاطرنشان",
-        "کدام",
-        "زیرساخت",
-        "الکترونیک",
-        "ارتش",
-        "درهم",
-        "کوبید"
-      ],
-      "firstSeenAt": "2027-01-02T09:01:52.865Z",
-      "lastSeenAt": "2027-01-02T11:58:12.782Z",
-      "candidates": [
-        {
-          "sourceId": "isna",
-          "sourceName": "ایسنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "فرمانده کل سپاه: تنها ملت ایران تعیین‌کنندهٔ پایان جنگ خواهد بود",
-          "link": "https://www.isna.ir/news/1405101207282/%D9%81%D8%B1%D9%85%D8%A7%D9%86%D8%AF%D9%87-%DA%A9%D9%84-%D8%B3%D9%BE%D8%A7%D9%87-%D8%AA%D9%86%D9%87%D8%A7-%D9%85%D9%84%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%AC%D9%86%DA%AF-%D8%AE%D9%88%D8%A7%D9%87%D8%AF",
-          "canonical": "https://www.isna.ir/news/1405101207282/%D9%81%D8%B1%D9%85%D8%A7%D9%86%D8%AF%D9%87-%DA%A9%D9%84-%D8%B3%D9%BE%D8%A7%D9%87-%D8%AA%D9%86%D9%87%D8%A7-%D9%85%D9%84%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%AC%D9%86%DA%AF-%D8%AE%D9%88%D8%A7%D9%87%D8%AF",
-          "published": "Sat, 02 Jan 2027 09:02:20 GMT",
-          "summary": "فرمانده کل سپاه پاسداران انقلاب اسلامی تصریح کرد: با توکل به خداوند متعال، تنها ملت ایران تعیین‌کنندهٔ پایان جنگ خواهد بود.",
-          "keys": [
-            "url:c98b3c24f66caf55",
-            "title:f82acdc028472a7a"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "khabaronline",
-          "sourceName": "خبرآنلاین",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "جوزف عون خواستار عدم دخالت لبنان در جنگ آمریکا، اسرائیل و ایران شد",
-          "link": "https://www.khabaronline.ir/tiny/news-2321782",
-          "canonical": "https://www.khabaronline.ir/tiny/news-2321782",
-          "published": "Sat, 02 Jan 2027 08:45:18 +0000",
-          "summary": "جوزف عون، رییس جمهور لبنان خواستار عدم مداخله این کشور در پیامدهای درگیری نظامی میان آمریکا، اسرائیل و ایران شد و بر لزوم پایبندی به تصمیمات مستقل ملی برای جلوگیری از بحران‌های جدید تأکید کرد.",
-          "keys": [
-            "url:e01130233f5b6ccd",
-            "title:78b5798ad39de0ec"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran"
-          ]
-        },
-        {
-          "sourceId": "khabaronline",
-          "sourceName": "خبرآنلاین",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "تحلیلگر گروه اوراسیا: آمریکا و اسرائیل در حمله به ایران همان سناریوی شکست‌خورده قبلی را تکرار می‌کنند",
-          "link": "https://www.khabaronline.ir/tiny/news-2321778",
-          "canonical": "https://www.khabaronline.ir/tiny/news-2321778",
-          "published": "Sat, 02 Jan 2027 10:28:59 +0000",
-          "summary": "تحلیلگر ارشد امور ایران و نفت در گروه اوراسیا در پیامی در شبکه اجتماعی ایکس نوشت که اهداف ظاهری موج جدید حملات آمریکا و اسرائیل، شامل تضعیف برنامه هسته‌ای، از بین بردن توان موشکی و تغییر محاسبات رهبری ایران است. او تأکید کرد که این دقیقاً همان اهدافی است که در جنگ‌های ژوئن ۲۰۲۵ و فوریه تا آوریل ۲۰۲۶ دنبال شد و عمدتاً ناکام ماند.",
-          "keys": [
-            "url:0d9520eb7a8f72ae",
-            "title:fd7bfc55a52495fb"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran"
-          ]
-        },
-        {
-          "sourceId": "ilna",
-          "sourceName": "ایلنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "هزینه این ماجراجویی رذیلانه را دست‌کم نگیرید؛ تبدیل جنگ منطقه‌ای به جنگ فرامنطقه‌ای",
-          "link": "https://www.ilna.ir/fa/tiny/news-1888124",
-          "canonical": "https://www.ilna.ir/fa/tiny/news-1888124",
-          "published": "Sat, 02 Jan 2027 11:50:03 +0000",
-          "summary": "مشاور رهبر معظم انقلاب در امور بین الملل در واکنش به تجاوز دشمن آمریکایی - صهیونیستی خاطرنشان کرد: هزینه این ماجراجویی رذیلانه را دست‌کم نگیرید؛ «تبدیل جنگ منطقه‌ای به جنگ فرامنطقه‌ای».",
-          "keys": [
-            "url:f66377b7c7e421e6",
-            "title:fa19910c5831fac7"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "ilna",
-          "sourceName": "ایلنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "ایران کدام زیرساخت‌های جنگ الکترونیک ارتش آمریکا را درهم کوبید؟!",
-          "link": "https://www.ilna.ir/fa/tiny/news-1888122",
-          "canonical": "https://www.ilna.ir/fa/tiny/news-1888122",
-          "published": "Sat, 02 Jan 2027 11:45:54 +0000",
-          "summary": "",
-          "keys": [
-            "url:7fad476bc506488e",
-            "title:f0d13eaac7b51583"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        }
-      ]
-    },
-    {
       "id": "urgent-743a6f79129a5531",
       "seed": [
         "خدمت",
@@ -7861,7 +7629,7 @@
         "years"
       ],
       "firstSeenAt": "2027-01-02T14:15:56.668Z",
-      "lastSeenAt": "2027-01-02T14:53:18.923Z",
+      "lastSeenAt": "2027-01-02T15:26:50.296Z",
       "candidates": [
         {
           "sourceId": "bbc-world",
@@ -9546,10 +9314,54 @@
       "title": "🚨 دونالد ترامپ از آغاز حملات مشترک آمریکا و اسرائیل به ایران خبر داد",
       "text": "🚨 دونالد ترامپ از آغاز حملات مشترک آمریکا و اسرائیل به ایران خبر داد WATCH: Trump speaking at Mar-a-Lago after US, Israel launch joint strikes on Iran",
       "slot": "2027-01-02T18:20"
+    },
+    {
+      "tokens": [
+        "اگه",
+        "نشست",
+        "خبریشو",
+        "میخوای",
+        "پوشش",
+        "بده",
+        "باید",
+        "بزنه",
+        "خبری",
+        "دونالد",
+        "ترامپ",
+        "حمله",
+        "ایران",
+        "برگذار"
+      ],
+      "at": "2027-01-02T14:58:01.000Z",
+      "title": "اگه نشست خبریشو میخوای پوشش بده باید بزنه نشست خبری دونالد ترامپ پس از حمله به ا",
+      "text": "اگه نشست خبریشو میخوای پوشش بده باید بزنه نشست خبری دونالد ترامپ پس از حمله به ایران برگذار شد.",
+      "slot": "manual"
+    },
+    {
+      "tokens": [
+        "ارتش",
+        "زیرساخت",
+        "های",
+        "نظامی",
+        "آمریکا",
+        "کویت",
+        "امارات",
+        "حمله",
+        "ارتباطی",
+        "پدافندی",
+        "حملات",
+        "موشکی",
+        "پهپادی",
+        "کردیم"
+      ],
+      "at": "2027-01-02T15:28:53.276Z",
+      "title": "🚨 ارتش به زیرساخت‌های نظامی آمریکا در کویت و امارات حمله کرد",
+      "text": "🚨 ارتش به زیرساخت‌های نظامی آمریکا در کویت و امارات حمله کرد ارتش: به زیرساخت‌های نظامی، ارتباطی و پدافندی آمریکا در کویت و امارات با حملات موشکی و پهپادی حمله کردیم",
+      "slot": "2027-01-02T18:50"
     }
   ],
   "lastCardDate": "2027-01-02",
-  "telegramOffset": 540169700,
+  "telegramOffset": 540169702,
   "manualPosts": [
     {
       "messageId": 163,
@@ -9768,7 +9580,28 @@
         "بکنه"
       ],
       "text": "مشکل اینه بیشتر تیترها هم همشکل هستن حتی اگه محتوا داخلش فرق بکنه"
+    },
+    {
+      "messageId": 201,
+      "at": "2027-01-02T14:58:01.000Z",
+      "tokens": [
+        "اگه",
+        "نشست",
+        "خبریشو",
+        "میخوای",
+        "پوشش",
+        "بده",
+        "باید",
+        "بزنه",
+        "خبری",
+        "دونالد",
+        "ترامپ",
+        "حمله",
+        "ایران",
+        "برگذار"
+      ],
+      "text": "اگه نشست خبریشو میخوای پوشش بده باید بزنه نشست خبری دونالد ترامپ پس از حمله به ایران برگذار شد."
     }
   ],
-  "lastTickAt": "2027-01-02T14:53:18.923Z"
+  "lastTickAt": "2027-01-02T15:26:50.296Z"
 }
