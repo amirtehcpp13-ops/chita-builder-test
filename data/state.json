@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T02:32:34.570Z",
+  "updatedAt": "2027-01-02T03:23:05.331Z",
   "seen": {
     "url:8b597615cac09df4": {
       "at": "2027-01-01T23:26:51.703Z",
@@ -711,6 +711,146 @@
       "at": "2027-01-02T02:30:47.716Z",
       "sourceId": "irna",
       "title": "کولیوند: بیش از ۲۷ استان کشور هدف حملات قرار گرفته است"
+    },
+    "url:acfd82a7b17abdd1": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "fox-news",
+      "title": "Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you’"
+    },
+    "title:cb0144c004fe27d6": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "fox-news",
+      "title": "Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you’"
+    },
+    "url:5aed4d85df56a56f": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "axios",
+      "title": "What to know about the \"Mother of All Bombs\" the U.S. dropped on Iran"
+    },
+    "title:f4196295cd786645": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "axios",
+      "title": "What to know about the \"Mother of All Bombs\" the U.S. dropped on Iran"
+    },
+    "url:75d635f21607e61c": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "jpost",
+      "title": "US confirms it dropped ‘Mother of All Bombs’ on Iran for first time in war"
+    },
+    "title:5b91d6610bf7f79c": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "jpost",
+      "title": "US confirms it dropped ‘Mother of All Bombs’ on Iran for first time in war"
+    },
+    "url:7e573e2e2a0df7e4": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "jpost",
+      "title": "What Iran's initial response to US-Israeli strikes tells us about Tehran's calculations - analysis"
+    },
+    "title:80f6eb02df12f2be": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "jpost",
+      "title": "What Iran's initial response to US-Israeli strikes tells us about Tehran's calculations - analysis"
+    },
+    "url:01b0e47b50bce96f": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "jpost",
+      "title": "Iran says ‘crushing response’ underway as local media report 21 explosions in Tehran"
+    },
+    "title:30beb89e5f1fd750": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "jpost",
+      "title": "Iran says ‘crushing response’ underway as local media report 21 explosions in Tehran"
+    },
+    "url:b046ea63802da5fc": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "france24",
+      "title": "US and Israel launch strikes on Iran, Tehran responds with missiles"
+    },
+    "title:1f6c320dfd67424c": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "france24",
+      "title": "US and Israel launch strikes on Iran, Tehran responds with missiles"
+    },
+    "url:df9995dcf9b7c3d0": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "aljazeera",
+      "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes"
+    },
+    "title:af98535739b69af4": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "aljazeera",
+      "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes"
+    },
+    "url:60a03ab3990e5a9a": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "axios",
+      "title": "Democrats, poised for new power, slam fresh Iran strikes"
+    },
+    "title:b66da6189d6931d5": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "axios",
+      "title": "Democrats, poised for new power, slam fresh Iran strikes"
+    },
+    "url:efc6d989d06fec7f": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "jpost",
+      "title": "'If he was in that building, he's dead': US official believes Khamenei killed in strike"
+    },
+    "title:e00ae8eee0d0c660": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "jpost",
+      "title": "'If he was in that building, he's dead': US official believes Khamenei killed in strike"
+    },
+    "url:900a505f5c01edf2": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "irna",
+      "title": "سخنگوی هلال‌احمر: هنوز اطلاع دقیقی از شمار شهدا و مصدومین وجود ندارد"
+    },
+    "title:ca6d68a0508ac673": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "irna",
+      "title": "سخنگوی هلال‌احمر: هنوز اطلاع دقیقی از شمار شهدا و مصدومین وجود ندارد"
+    },
+    "url:49556992a36f3222": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "isna",
+      "title": "کودک ۱.۵ ساله، نخستین شهید حملات دشمن در جنوب کشور / آغازی تلخ و هولناک برای سال نو میلادی"
+    },
+    "title:ca27ab2181ec3742": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "isna",
+      "title": "کودک ۱.۵ ساله، نخستین شهید حملات دشمن در جنوب کشور / آغازی تلخ و هولناک برای سال نو میلادی"
+    },
+    "url:bfcbe7976e535f2d": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "irna",
+      "title": "فعال شدن آژیرهای خطر در بحرین"
+    },
+    "title:c2e967affbf52e36": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "irna",
+      "title": "فعال شدن آژیرهای خطر در بحرین"
+    },
+    "url:3c29d0a0d753b0d4": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "isna",
+      "title": "برنی سندرز: ترامپ از کنترل خارج شده است"
+    },
+    "title:feaf37f3ccd8f5a7": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "isna",
+      "title": "برنی سندرز: ترامپ از کنترل خارج شده است"
+    },
+    "url:847618b39289f9f8": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "bbc-persian",
+      "title": "سعید جلیلی که در حملات آمریکا و اسرائیل به ایران کشته شد، که بود؟"
+    },
+    "title:ee97095f78680ac3": {
+      "at": "2027-01-02T03:21:08.150Z",
+      "sourceId": "bbc-persian",
+      "title": "سعید جلیلی که در حملات آمریکا و اسرائیل به ایران کشته شد، که بود؟"
     }
   },
   "slots": {
@@ -749,6 +889,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2027-01-02T02:32:34.570Z"
+    },
+    "2027-01-02T06:50": {
+      "status": "sent",
+      "posts": 4,
+      "at": "2027-01-02T03:23:05.330Z"
     }
   },
   "published": [
@@ -2515,9 +2660,822 @@
       "method": "sendMessage",
       "slot": "2027-01-02T06:00",
       "at": "2027-01-02T02:32:34.553Z"
+    },
+    {
+      "title": "🚨 آمریکا و اسرائیل به ایران حمله کردند و تهران پاسخ موشکی داد",
+      "category": "world",
+      "post_type": "breaking",
+      "importance": 5,
+      "image_url": "",
+      "source_url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+      "sourceId": "france24",
+      "sourceName": "France 24",
+      "origin": "foreign",
+      "lang": "en",
+      "dedupe_key": "us-israel-iran-strikes",
+      "sourceTitle": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+      "sourcePublished": "Sat, 02 Jan 2027 02:04:40 GMT",
+      "writer": "primary",
+      "qa": {
+        "score": 38,
+        "possible": 39
+      },
+      "urgent": true,
+      "messageId": 159,
+      "method": "sendMessage",
+      "slot": "2027-01-02T06:50",
+      "at": "2027-01-02T03:22:57.642Z"
+    },
+    {
+      "title": "🚨 ایران در واکنش به حملات بامداد امروز اهداف متعددی را موشک‌باران کرد",
+      "category": "world",
+      "post_type": "breaking",
+      "importance": 5,
+      "image_url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753328",
+      "source_url": "https://www.jpost.com/middle-east/article-920083",
+      "sourceId": "jpost",
+      "sourceName": "Jerusalem Post",
+      "origin": "foreign",
+      "lang": "en",
+      "dedupe_key": "iran-israel-missile-attacks-january-2027",
+      "sourceTitle": "What Iran's initial response to US-Israeli strikes tells us about Tehran's calculations - analysis",
+      "sourcePublished": "Sat, 02 Jan 2027 02:41:01 GMT",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "messageId": 160,
+      "method": "sendPhoto",
+      "slot": "2027-01-02T06:50",
+      "at": "2027-01-02T03:23:00.925Z"
+    },
+    {
+      "title": "🚨 سعید جلیلی در حملات آمریکا و اسرائیل به ایران کشته شد",
+      "category": "iran",
+      "post_type": "breaking",
+      "importance": 5,
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_persian/0d5c/live/6ff320c0-0658-11f2-857b-116d6e26972c.jpg",
+      "source_url": "https://www.bbc.com/persian/articles/ck98896n6pn1o?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc-persian",
+      "sourceName": "بی‌بی‌سی فارسی",
+      "origin": "foreign",
+      "lang": "fa",
+      "dedupe_key": "saeed-jalili-death-attack",
+      "sourceTitle": "سعید جلیلی که در حملات آمریکا و اسرائیل به ایران کشته شد، که بود؟",
+      "sourcePublished": "Sat, 02 Jan 2027 03:02:42 GMT",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "messageId": 161,
+      "method": "sendPhoto",
+      "slot": "2027-01-02T06:50",
+      "at": "2027-01-02T03:23:02.456Z"
+    },
+    {
+      "title": "🚨 ایران در پاسخ به حملات هوایی مشترک آمریکا و اسرائیل موشک‌باران کرد",
+      "category": "world",
+      "post_type": "breaking",
+      "importance": 5,
+      "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/06/iran-missiles-strike-israel.jpg",
+      "source_url": "https://www.foxnews.com/world/iran-fires-us-israeli-targets-khamenei-plan-we-decide-when-it-ends-not-you",
+      "sourceId": "fox-news",
+      "sourceName": "Fox News World",
+      "origin": "foreign",
+      "lang": "en",
+      "dedupe_key": "iran-missile-attack-2027",
+      "sourceTitle": "Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you’",
+      "sourcePublished": "Fri, 01 Jan 2027 22:00:56 -0500",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "messageId": 162,
+      "method": "sendPhoto",
+      "slot": "2027-01-02T06:50",
+      "at": "2027-01-02T03:23:05.330Z"
     }
   ],
   "urgentPending": [
+    {
+      "id": "urgent-cf63e08093203e9f",
+      "seed": [
+        "پایگاه",
+        "های",
+        "مبدأ",
+        "هجوم",
+        "آمریکا",
+        "رژیم",
+        "صهیونیستی",
+        "کوبیده",
+        "تهران",
+        "ایرنا",
+        "سپاه",
+        "پاسداران"
+      ],
+      "tokens": [
+        "پایگاه",
+        "های",
+        "مبدأ",
+        "هجوم",
+        "آمریکا",
+        "رژیم",
+        "صهیونیستی",
+        "کوبیده",
+        "تهران",
+        "ایرنا",
+        "سپاه",
+        "پاسداران",
+        "اعلام",
+        "رزمندگان",
+        "نیروی",
+        "هوافضا",
+        "بکارگیری",
+        "موشک",
+        "بالستیک",
+        "انبوه",
+        "پهپادها",
+        "درهم",
+        "کوبیدند",
+        "وزارت",
+        "جنگ",
+        "کودک",
+        "منهدم",
+        "انقلاب",
+        "اسلامی",
+        "همچنین",
+        "تأسیسات",
+        "زیربنایی",
+        "مخازن",
+        "سوخت",
+        "هوایی",
+        "آمریکایی",
+        "منهاد",
+        "امارات",
+        "راداری",
+        "العدید",
+        "قطر",
+        "عملیات",
+        "ادامه",
+        "فتح",
+        "المبین",
+        "پهپادهای",
+        "انفجاری",
+        "تجاوز",
+        "مورد",
+        "حمله",
+        "قرار",
+        "داده",
+        "ترین",
+        "بیانیه",
+        "شدن",
+        "دشمن",
+        "صهیونی",
+        "داد",
+        "دفاع",
+        "مقابله",
+        "حملات",
+        "نیروهای",
+        "مسلح",
+        "حال",
+        "عراقچی",
+        "تمام",
+        "قوا",
+        "ایران",
+        "کنیم",
+        "نتیجه",
+        "نخواهد",
+        "رسید",
+        "وزیر",
+        "امور",
+        "خارجه",
+        "تأکید",
+        "آمادگی",
+        "کامل",
+        "برابر",
+        "تصریح",
+        "جمهوری",
+        "خواهد",
+        "اطمینان",
+        "داریم",
+        "حرکتی",
+        "آغاز",
+        "کرده",
+        "هیچ"
+      ],
+      "firstSeenAt": "2027-01-02T03:21:08.150Z",
+      "lastSeenAt": "2027-01-02T03:21:08.150Z",
+      "candidates": [
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "پایگاه‌های مبدأ هجوم آمریکا و رژیم صهیونیستی در هم کوبیده شد",
+          "link": "https://www.irna.ir/news/86365633/%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D9%85%D8%A8%D8%AF%D8%A3-%D9%87%D8%AC%D9%88%D9%85-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%88-%D8%B1%DA%98%DB%8C%D9%85-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D8%AF%D8%B1-%D9%87%D9%85-%DA%A9%D9%88%D8%A8%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF",
+          "canonical": "https://www.irna.ir/news/86365633/%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D9%85%D8%A8%D8%AF%D8%A3-%D9%87%D8%AC%D9%88%D9%85-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%88-%D8%B1%DA%98%DB%8C%D9%85-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D8%AF%D8%B1-%D9%87%D9%85-%DA%A9%D9%88%D8%A8%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF",
+          "published": "Sat, 02 Jan 2027 03:19:55 GMT",
+          "summary": "تهران - ایرنا - سپاه پاسداران اعلام کرد: رزمندگان نیروی هوافضا با بکارگیری موشک‌های بالستیک و انبوه پهپادها، پایگاه‌های مبدأ هجوم آمریکا و رژیم صهیونیستی را درهم کوبیدند.",
+          "keys": [
+            "url:2b8f3d4290e83002",
+            "title:674d21a3e15969b5"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "وزارت جنگ رژیم کودک‌کش صهیونیستی منهدم شد",
+          "link": "https://www.irna.ir/news/86365632/%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%AC%D9%86%DA%AF-%D8%B1%DA%98%DB%8C%D9%85-%DA%A9%D9%88%D8%AF%DA%A9-%DA%A9%D8%B4-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D9%85%D9%86%D9%87%D8%AF%D9%85-%D8%B4%D8%AF",
+          "canonical": "https://www.irna.ir/news/86365632/%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%AC%D9%86%DA%AF-%D8%B1%DA%98%DB%8C%D9%85-%DA%A9%D9%88%D8%AF%DA%A9-%DA%A9%D8%B4-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D9%85%D9%86%D9%87%D8%AF%D9%85-%D8%B4%D8%AF",
+          "published": "Sat, 02 Jan 2027 03:09:23 GMT",
+          "summary": "تهران-ایرنا- سپاه پاسداران انقلاب اسلامی اعلام کرد: وزارت جنگ رژیم کودک‌کش صهیونیستی منهدم شد. همچنین تأسیسات زیربنایی و مخازن سوخت پایگاه هوایی آمریکایی منهاد امارات، تأسیسات راداری و مخازن سوخت پایگاه هوایی آمریکایی العدید در قطر منهدم شدند.",
+          "keys": [
+            "url:cd5eddb8f1fac281",
+            "title:cd15bf2cb175e283"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "isna",
+          "sourceName": "ایسنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "وزارت جنگ رژیم کودک‌کش صهیونیستی منهدم شد/عملیات ادامه دارد",
+          "link": "https://www.isna.ir/news/1405101206926/%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%AC%D9%86%DA%AF-%D8%B1%DA%98%DB%8C%D9%85-%DA%A9%D9%88%D8%AF%DA%A9-%DA%A9%D8%B4-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D9%85%D9%86%D9%87%D8%AF%D9%85-%D8%B4%D8%AF-%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA-%D8%A7%D8%AF%D8%A7%D9%85%D9%87-%D8%AF%D8%A7%D8%B1%D8%AF",
+          "canonical": "https://www.isna.ir/news/1405101206926/%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%AC%D9%86%DA%AF-%D8%B1%DA%98%DB%8C%D9%85-%DA%A9%D9%88%D8%AF%DA%A9-%DA%A9%D8%B4-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D9%85%D9%86%D9%87%D8%AF%D9%85-%D8%B4%D8%AF-%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA-%D8%A7%D8%AF%D8%A7%D9%85%D9%87-%D8%AF%D8%A7%D8%B1%D8%AF",
+          "published": "Sat, 02 Jan 2027 03:07:36 GMT",
+          "summary": "در ادامه عملیات فتح المبین، سپاه پاسداران انقلاب اسلامی با موشک‌های بالستیک و پهپادهای انفجاری پایگاه های مبدأ تجاوز را مورد حمله قرار داده و وزارت جنگ رژیم کودک کش صهیونیستی را منهدم کردند.",
+          "keys": [
+            "url:93ffe6ef8dba70f2",
+            "title:52b8719c1cebdd2f"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "isna",
+          "sourceName": "ایسنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "سپاه پاسداران: پایگاه‌های مبدأ هجوم آمریکا و رژیم صهیونیستی در هم کوبیده شد",
+          "link": "https://www.isna.ir/news/1405101206924/%D8%B3%D9%BE%D8%A7%D9%87-%D9%BE%D8%A7%D8%B3%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D9%85%D8%A8%D8%AF%D8%A3-%D9%87%D8%AC%D9%88%D9%85-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%88-%D8%B1%DA%98%DB%8C%D9%85-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D8%AF%D8%B1",
+          "canonical": "https://www.isna.ir/news/1405101206924/%D8%B3%D9%BE%D8%A7%D9%87-%D9%BE%D8%A7%D8%B3%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D9%85%D8%A8%D8%AF%D8%A3-%D9%87%D8%AC%D9%88%D9%85-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%88-%D8%B1%DA%98%DB%8C%D9%85-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D8%AF%D8%B1",
+          "published": "Sat, 02 Jan 2027 03:01:40 GMT",
+          "summary": "سپاه پاسداران انقلاب اسلامی در تازه ترین بیانیه خود از در هم کوبیده شدن پایگاه های دشمن آمریکایی و صهیونی خبر داد.",
+          "keys": [
+            "url:4b9756e22eb10ae1",
+            "title:bc7bb9e03abee940"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "وزارت دفاع قطر از مقابله با حملات هوایی خبر داد",
+          "link": "https://www.irna.ir/news/86365636/%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%AF%D9%81%D8%A7%D8%B9-%D9%82%D8%B7%D8%B1-%D8%A7%D8%B2-%D9%85%D9%82%D8%A7%D8%A8%D9%84%D9%87-%D8%A8%D8%A7-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D9%87%D9%88%D8%A7%DB%8C%DB%8C-%D8%AE%D8%A8%D8%B1-%D8%AF%D8%A7%D8%AF",
+          "canonical": "https://www.irna.ir/news/86365636/%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%AF%D9%81%D8%A7%D8%B9-%D9%82%D8%B7%D8%B1-%D8%A7%D8%B2-%D9%85%D9%82%D8%A7%D8%A8%D9%84%D9%87-%D8%A8%D8%A7-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D9%87%D9%88%D8%A7%DB%8C%DB%8C-%D8%AE%D8%A8%D8%B1-%D8%AF%D8%A7%D8%AF",
+          "published": "Sat, 02 Jan 2027 03:18:54 GMT",
+          "summary": "تهران- ایرنا- وزارت دفاع قطر در بیانیه‌ای اعلام کرد که نیروهای مسلح این کشور در حال مقابله با حملات هوایی هستند.",
+          "keys": [
+            "url:e93774f780e5fcc1",
+            "title:87834cd088975def"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "عراقچی: با تمام قوا از ایران دفاع می‌کنیم؛ حملات آمریکا به نتیجه نخواهد رسید",
+          "link": "https://www.irna.ir/news/86365625/%D8%B9%D8%B1%D8%A7%D9%82%DA%86%DB%8C-%D8%A8%D8%A7-%D8%AA%D9%85%D8%A7%D9%85-%D9%82%D9%88%D8%A7-%D8%A7%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D9%81%D8%A7%D8%B9-%D9%85%DB%8C-%DA%A9%D9%86%DB%8C%D9%85-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%D9%86%D8%AA%DB%8C%D8%AC%D9%87",
+          "canonical": "https://www.irna.ir/news/86365625/%D8%B9%D8%B1%D8%A7%D9%82%DA%86%DB%8C-%D8%A8%D8%A7-%D8%AA%D9%85%D8%A7%D9%85-%D9%82%D9%88%D8%A7-%D8%A7%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D9%81%D8%A7%D8%B9-%D9%85%DB%8C-%DA%A9%D9%86%DB%8C%D9%85-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%D9%86%D8%AA%DB%8C%D8%AC%D9%87",
+          "published": "Sat, 02 Jan 2027 03:12:17 GMT",
+          "summary": "تهران-ایرنا- وزیر امور خارجه با تأکید بر آمادگی کامل نیروهای مسلح برای دفاع از کشور در برابر حملات آمریکا، تصریح کرد: جمهوری اسلامی ایران با تمام قوا از خود دفاع خواهد کرد و اطمینان داریم حرکتی که دشمن آغاز کرده است، به هیچ نتیجه‌ای نخواهد رسید.",
+          "keys": [
+            "url:b2ae490bef4f8b97",
+            "title:4ec4781c715c23ef"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-4959eec6045c18e9",
+      "seed": [
+        "سعید",
+        "جلیلی",
+        "حملات",
+        "آمریکا",
+        "اسرائیل",
+        "ایران",
+        "کشته",
+        "نماینده",
+        "رهبر",
+        "جمهوری",
+        "اسلامی",
+        "شورای"
+      ],
+      "tokens": [
+        "سعید",
+        "جلیلی",
+        "حملات",
+        "آمریکا",
+        "اسرائیل",
+        "ایران",
+        "کشته",
+        "نماینده",
+        "رهبر",
+        "جمهوری",
+        "اسلامی",
+        "شورای",
+        "عالی",
+        "امنیت",
+        "ملی",
+        "همراه",
+        "فرزندش",
+        "گفته",
+        "همسر",
+        "آقای",
+        "بشدت",
+        "زخمی",
+        "درمان",
+        "یکی",
+        "بیمارستان",
+        "منتقل",
+        "اند"
+      ],
+      "firstSeenAt": "2027-01-02T03:21:08.150Z",
+      "lastSeenAt": "2027-01-02T03:21:08.150Z",
+      "candidates": [
+        {
+          "sourceId": "bbc-persian",
+          "sourceName": "بی‌بی‌سی فارسی",
+          "origin": "foreign",
+          "lang": "fa",
+          "title": "سعید جلیلی که در حملات آمریکا و اسرائیل به ایران کشته شد، که بود؟",
+          "link": "https://www.bbc.com/persian/articles/ck98896n6pn1o?at_medium=RSS&at_campaign=rss",
+          "canonical": "https://www.bbc.com/persian/articles/ck98896n6pn1o?at_campaign=rss&at_medium=RSS",
+          "published": "Sat, 02 Jan 2027 03:02:42 GMT",
+          "summary": "سعید جلیلی، نماینده رهبر جمهوری اسلامی ایران در شورای عالی امنیت ملی، به همراه فرزندش در حملات آمریکا و اسرائیل به ایران کشته شد. گفته شده است که همسر آقای جلیلی نیز بشدت زخمی شده است و برای درمان به یکی از بیمارستان‌ها‌ منتقل شده‌‌اند.",
+          "keys": [
+            "url:847618b39289f9f8",
+            "title:ee97095f78680ac3"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world",
+            "iran"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-15d35f56248eadf2",
+      "seed": [
+        "asra",
+        "nomani",
+        "pro",
+        "cuba",
+        "protest",
+        "groups",
+        "pivot",
+        "iran",
+        "nine",
+        "minutes",
+        "word",
+        "air"
+      ],
+      "tokens": [
+        "asra",
+        "nomani",
+        "pro",
+        "cuba",
+        "protest",
+        "groups",
+        "pivot",
+        "iran",
+        "nine",
+        "minutes",
+        "word",
+        "air",
+        "strikes",
+        "communist",
+        "pivoted",
+        "quot",
+        "hands",
+        "donald",
+        "trump",
+        "announced"
+      ],
+      "firstSeenAt": "2027-01-02T03:21:08.150Z",
+      "lastSeenAt": "2027-01-02T03:21:08.150Z",
+      "candidates": [
+        {
+          "sourceId": "fox-news",
+          "sourceName": "Fox News World",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "ASRA NOMANI: Pro-Cuba protest groups pivot to Iran nine minutes after word of new air strikes",
+          "link": "https://www.foxnews.com/world/asra-nomani-pro-cuba-protest-groups-pivot-iran-nine-minutes-after-word-new-air-strikes",
+          "canonical": "https://www.foxnews.com/world/asra-nomani-pro-cuba-protest-groups-pivot-iran-nine-minutes-after-word-new-air-strikes",
+          "published": "Fri, 01 Jan 2027 21:54:48 -0500",
+          "summary": "Communist groups pivoted from &quot;HANDS OFF CUBA!&quot; to &quot;HANDS OFF IRAN!&quot; just nine minutes after Donald Trump announced new U.S. strikes on Iran.",
+          "keys": [
+            "url:b9a120d0f1df29ff",
+            "title:68ecc682b3ecb71f"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-a6b8cf14abcdbb15",
+      "seed": [
+        "حمله",
+        "وحشیانه",
+        "دشمن",
+        "آمریکایی",
+        "صهیونیستی",
+        "مسکونی",
+        "تبریز",
+        "مدیرکل",
+        "مدیریت",
+        "بحران",
+        "استانداری",
+        "آذربایجان"
+      ],
+      "tokens": [
+        "حمله",
+        "وحشیانه",
+        "دشمن",
+        "آمریکایی",
+        "صهیونیستی",
+        "مسکونی",
+        "تبریز",
+        "مدیرکل",
+        "مدیریت",
+        "بحران",
+        "استانداری",
+        "آذربایجان",
+        "شرقی",
+        "اعلام",
+        "هوایی",
+        "امشب",
+        "شهرک",
+        "مرزداران",
+        "تعدادی",
+        "شهروندان",
+        "شهید",
+        "عده",
+        "زخمی"
+      ],
+      "firstSeenAt": "2027-01-02T03:21:08.150Z",
+      "lastSeenAt": "2027-01-02T03:21:08.150Z",
+      "candidates": [
+        {
+          "sourceId": "isna",
+          "sourceName": "ایسنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "حمله وحشیانه دشمن آمریکایی ـ صهیونیستی به یک منطقه مسکونی در تبریز",
+          "link": "https://www.isna.ir/news/1405101206929/%D8%AD%D9%85%D9%84%D9%87-%D9%88%D8%AD%D8%B4%DB%8C%D8%A7%D9%86%D9%87-%D8%AF%D8%B4%D9%85%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D8%A8%D9%87-%DB%8C%DA%A9-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D9%85%D8%B3%DA%A9%D9%88%D9%86%DB%8C-%D8%AF%D8%B1",
+          "canonical": "https://www.isna.ir/news/1405101206929/%D8%AD%D9%85%D9%84%D9%87-%D9%88%D8%AD%D8%B4%DB%8C%D8%A7%D9%86%D9%87-%D8%AF%D8%B4%D9%85%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D8%A8%D9%87-%DB%8C%DA%A9-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D9%85%D8%B3%DA%A9%D9%88%D9%86%DB%8C-%D8%AF%D8%B1",
+          "published": "Sat, 02 Jan 2027 03:21:54 GMT",
+          "summary": "مدیرکل مدیریت بحران استانداری آذربایجان شرقی اعلام کرد: در حمله هوایی امشب دشمن آمریکایی - صهیونیستی به منطقه مسکونی در شهرک مرزداران، تعدادی از شهروندان شهید و عده‌ای هم زخمی شدند.",
+          "keys": [
+            "url:daad6269431ea46d",
+            "title:6ec49f99bc442a41"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-b88fa0dced28bee5",
+      "seed": [
+        "explosions",
+        "rock",
+        "baghdad",
+        "green",
+        "zone",
+        "strikes",
+        "pmf",
+        "headquarters",
+        "footage",
+        "shows",
+        "smoke",
+        "rising"
+      ],
+      "tokens": [
+        "explosions",
+        "rock",
+        "baghdad",
+        "green",
+        "zone",
+        "strikes",
+        "pmf",
+        "headquarters",
+        "footage",
+        "shows",
+        "smoke",
+        "rising",
+        "sirens",
+        "heard",
+        "iraqi",
+        "capital",
+        "united",
+        "flight",
+        "israel",
+        "turns",
+        "back",
+        "midair",
+        "renewed",
+        "iran",
+        "passenger",
+        "documents",
+        "ordeal",
+        "img",
+        "align",
+        "right",
+        "src",
+        "https",
+        "images",
+        "jpost",
+        "com",
+        "image",
+        "upload",
+        "auto",
+        "lossy",
+        "fill",
+        "faces",
+        "center",
+        "alt",
+        "tracking",
+        "map",
+        "airlines",
+        "ua84",
+        "turning",
+        "toward",
+        "newark",
+        "closed",
+        "airspace",
+        "january",
+        "photo"
+      ],
+      "firstSeenAt": "2027-01-02T03:21:08.150Z",
+      "lastSeenAt": "2027-01-02T03:21:08.150Z",
+      "candidates": [
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 02:47:19 +0000",
+          "summary": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+          "keys": [
+            "url:752897b9530d1b2d",
+            "title:3e1324240a3e1eb7"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "jpost",
+          "sourceName": "Jerusalem Post",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "United flight to Israel turns back midair after renewed Iran strikes, passenger documents ordeal",
+          "link": "https://www.jpost.com/israel-news/article-920079",
+          "canonical": "https://www.jpost.com/israel-news/article-920079",
+          "published": "Sat, 02 Jan 2027 01:48:22 GMT",
+          "summary": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753322' alt='A flight-tracking map shows United Airlines flight UA84 turning back toward Newark after Israel closed its airspace, January 1, 2027. (photo credit: SHAHAR AZRAN/FACEBOOK (FLIGHTRADAR24))' title='A flight-tracking map shows United Airlines flight UA84 turning back toward Newark after Israel closed its airspace, January 1, 2027. (photo credit: SHAHAR AZRAN/FACEBOOK (FLIGHTRADAR24))' /><br />Photographer Shahar Azran shared footage from the Tel Aviv-bound flight as passengers learned they would be returning to Newark.<br />",
+          "keys": [
+            "url:d6d7c0332e669041",
+            "title:6f7b84fd7df8cc25"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world",
+            "iran"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-ac3b7eb64f0cc7d4",
+      "seed": [
+        "despite",
+        "strike",
+        "many",
+        "cubans",
+        "doubt",
+        "leaders",
+        "give",
+        "trump",
+        "whether",
+        "love",
+        "fear",
+        "believe"
+      ],
+      "tokens": [
+        "despite",
+        "strike",
+        "many",
+        "cubans",
+        "doubt",
+        "leaders",
+        "give",
+        "trump",
+        "whether",
+        "love",
+        "fear",
+        "believe",
+        "communist",
+        "government",
+        "collapse",
+        "cuba",
+        "doesn",
+        "bow",
+        "much",
+        "anything",
+        "one",
+        "striking",
+        "iran",
+        "nuclear",
+        "ambitions",
+        "assassination",
+        "plots",
+        "increasingly",
+        "brazen",
+        "conduct",
+        "img",
+        "align",
+        "right",
+        "src",
+        "https",
+        "images",
+        "jpost",
+        "com",
+        "image",
+        "upload",
+        "auto",
+        "lossy",
+        "fill",
+        "faces",
+        "center",
+        "alt",
+        "president",
+        "donald",
+        "secretary",
+        "state",
+        "marco",
+        "rubio",
+        "attend",
+        "shield",
+        "americas",
+        "dinner",
+        "mar",
+        "lago",
+        "palm",
+        "gulf",
+        "urged",
+        "now",
+        "region",
+        "retaliation",
+        "america",
+        "allies",
+        "scrambled",
+        "defend",
+        "themselves",
+        "salvage",
+        "diplomatic",
+        "efforts",
+        "friday",
+        "israel",
+        "href",
+        "www",
+        "axios",
+        "strikes",
+        "moab",
+        "c130",
+        "target",
+        "blank",
+        "launched",
+        "major",
+        "combat",
+        "renewed",
+        "offensive",
+        "last",
+        "minute",
+        "appeals"
+      ],
+      "firstSeenAt": "2027-01-01T23:26:51.703Z",
+      "lastSeenAt": "2027-01-02T03:21:08.150Z",
+      "candidates": [
+        {
+          "sourceId": "nytimes-world",
+          "sourceName": "New York Times World",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+          "link": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+          "canonical": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+          "published": "Fri, 01 Jan 2027 10:02:06 +0000",
+          "summary": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
+          "keys": [
+            "url:4f340b1eec75268e",
+            "title:5c9b7f1dfd4f38f5"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "jpost",
+          "sourceName": "Jerusalem Post",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Trump: US striking Iran over nuclear ambitions, assassination plots, 'increasingly brazen conduct'",
+          "link": "https://www.jpost.com/middle-east/iran-news/article-920071",
+          "canonical": "https://www.jpost.com/middle-east/iran-news/article-920071",
+          "published": "Fri, 01 Jan 2027 23:52:03 GMT",
+          "summary": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1016,w_1470/753062' alt='US President Donald Trump and US Secretary of State Marco Rubio attend the Shield of the Americas Leaders’ Dinner at Mar-a-Lago in Palm Beach, Florida, US, December 29, 2026. (photo credit: REUTERS/Eric Lee)' title='US President Donald Trump and US Secretary of State Marco Rubio attend the Shield of the Americas Leaders’ Dinner at Mar-a-Lago in Palm Beach, Florida, US, December 29, 2026. (photo credit: REUTERS/Eric Lee)' /><br />Trump stressed that Iran \"can NEVER have a Nuclear Weapon,\" noting that he had given diplomacy with Tehran a chance \"MANY TIMES over.\"<br />",
+          "keys": [
+            "url:435b751d8f23e086",
+            "title:11ad5257eb6468b6"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world",
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "axios",
+          "sourceName": "Axios",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Gulf leaders urged Trump not to strike Iran. Now their region faces retaliation.",
+          "link": "https://www.axios.com/2027/01/02/trump-iran-strikes-gulf-allies-retaliation",
+          "canonical": "https://www.axios.com/2027/01/02/trump-iran-strikes-gulf-allies-retaliation",
+          "published": "Sat, 02 Jan 2027 02:32:33 +0000",
+          "summary": "<p>America's Gulf allies scrambled to defend themselves and salvage diplomatic efforts Friday after President Trump and Israel <a href=\"https://www.axios.com/2027/01/02/us-iran-strikes-moab-c130\" target=\"_blank\">launched</a> a <a href=\"https://www.axios.com/2027/01/01/us-strikes-iran-major-combat\" target=\"_blank\">renewed offensive</a> against Iran despite last-minute appeals from foreign leaders.</p><p><strong>Why it matters: </strong><a href=\"https://www.axios.com/2027/01/01/trump-iran-war-new-strikes\" target=\"_blank\">Trump is escalating a war</a> that has destabilized the Middle East, disrupted global energy markets and exacerbated a global affordability crisis at a moment of mounting diplomatic tensions abroad and diminishing political power at home.</p><ul><li>The strikes came two days before Democrats take control of Congress and on the day new leadership took over at the United Nations.</li></ul><hr><p><strong>Driving the news:</strong> The U.S. and Israel launched a new wave of strikes on Iran Friday, marking a return to major combat operations in the 10-month-old war.</p><ul><li>Trump cited alleged Iranian assassination plots against U.S. officials, chemical weapons development and renewed nuclear ambitions.</li><li>Israeli Prime Minister Gadi Eisenkot said the U.S. had concluded that diplomacy had been exhausted.</li></ul><p><strong>Behind the scenes:</strong> At least three foreign leaders unsuccessfully appealed to Trump to hold off in the hours and day leading up to the strikes,<em> <a href=\"https://www.axios.com/2027/01/01/us-strikes-iran-major-combat\" target=\"_blank\">Axios' Barak Ravid reports</a>.</em></p><ul><li>Saudi Crown Prince Mohammed bin Salman and British Prime Minister Andy Burnham <a href=\"https://www.gov.uk/government/news/pm-call-with-president-trump-of-the-united-states-1-january-2027\" target=\"_blank\">urged Trump</a> to pursue diplomacy rather than military action in separate calls Friday.</li><li>Qatar's emir, Sheikh Tamim bin Hamad Al Thani, had made a similar <a href=\"https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes\" target=\"_blank\">appeal</a> Thursday.</li></ul><p><strong>Between the lines</strong>: Trump's decision to launch strikes on Iran just days after <a href=\"https://www.axios.com/2026/12/28/trump-cuba-attack-strikes-drones\" target=\"_blank\">attacking Cuba</a> has put him at odds with some of America's closest allies for the second time in less than a week.</p><ul><li>The U.S. <a href=\"https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz\" target=\"_blank\">stood alone</a> among the UN Security Council's five permanent members Tuesday, with Britain and France joining Russia and China in questioning or rejecting Washington's justification for the attacks.</li></ul><p><strong>Threat level:</strong> Iran's neighbors activated their air defenses as Tehran began retaliating.</p><ul><li>Kuwait's Defense Ministry said <a href=\"https://x.com/CGCKuwait/status/2139174426440520163\" target=\"_blank\">on X</a> that its air defenses were confronting missile attacks.</li><li>The United Arab Emirates <a href=\"https://www.khaleejtimes.com/uae/uae-missile-alert-january-2-2027-after-137-days-us-israel-iran-renewed-hostilities\" target=\"_blank\">issued</a> its first missile alert in more than four months.</li><li>\"Jordan will not allow anyone to violate its airspace,\" government spokesperson Mohammad Momani <a href=\"https://x.com/DrMohAlmomani/status/2139157724269044168\" target=\"_blank\">said</a> as the country's military responded to missiles.</li></ul><p><strong>What they're saying:</strong> Governments in Europe and the Middle East called for restraint or an end to the fighting.</p><ul><li>Saudi Arabia's Foreign Ministry expressed \"grave concern\" and <a href=\"https://www.arabnews.com/saudi-arabia/saudi-arabia-calls-for-end-of-escalation-as-us-israel-launch-large-scale-attack-on-iran-3018533\" target=\"_blank\">called for</a> the resumption of mediation efforts led by Qatar and Pakistan.</li><li>Italy's foreign minister <a href=\"https://www.aa.com.tr/en/europe/italy-urges-restraint-after-joint-us-israeli-attack-on-iran/4178596\" target=\"_blank\">urged</a> all parties to avoid further escalation.</li><li>Portugal, which assumed the presidency of the UN Security Council Friday, called for an end to hostilities and restraint to avert a wider regional conflict.</li></ul><p><strong>The other side:</strong> Iran's <a href=\"https://x.com/Iran_UN\" target=\"_blank\">UN mission</a> accused the U.S. and Israel of violating the UN Charter and demanded that the Security Council condemn the strikes.</p><ul><li>\"The Security Council's silence must not become a shield for aggression, a licence for further atrocities, or an instrument of impunity,\" the mission said.</li><li>It vowed that Iran's response would be \"firm, decisive and consequential.\"</li></ul><p><strong>Zoom out:</strong> The escalation poses an immediate test for new leadership at the United Nations, which entered 2027 without a permanent secretary-general.</p><ul><li>Catherine Pollard, a veteran UN official from Guyana, <a href=\"https://www.un.org/en/desa-en/un-general-assembly-appoints-catherine-pollard-caretaker-secretary-general\" target=\"_blank\">became caretaker secretary-general</a> Friday.</li><li>Trump <a href=\"https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador\" target=\"_blank\">named EPA Administrator Lee Zeldin</a> acting UN ambassador Thursday, tasking him with representing the U.S. on the world stage while continuing to oversee the environmental agency.</li><li>The U.S. also assumed the presidency of the G7 on Friday, putting Washington in charge of coordinating the group of major advanced economies as its allies grapple with the consequences of the Iran war.</li></ul>",
+          "keys": [
+            "url:1a91550b97d43feb",
+            "title:7153f197d8842b4f"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    },
     {
       "id": "urgent-4506ea1b2b5b0f02",
       "seed": [
@@ -2868,127 +3826,6 @@
           "sourceCategories": [
             "iran",
             "economy"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "urgent-ac3b7eb64f0cc7d4",
-      "seed": [
-        "despite",
-        "strike",
-        "many",
-        "cubans",
-        "doubt",
-        "leaders",
-        "give",
-        "trump",
-        "whether",
-        "love",
-        "fear",
-        "believe"
-      ],
-      "tokens": [
-        "despite",
-        "strike",
-        "many",
-        "cubans",
-        "doubt",
-        "leaders",
-        "give",
-        "trump",
-        "whether",
-        "love",
-        "fear",
-        "believe",
-        "communist",
-        "government",
-        "collapse",
-        "cuba",
-        "doesn",
-        "bow",
-        "much",
-        "anything",
-        "one",
-        "striking",
-        "iran",
-        "nuclear",
-        "ambitions",
-        "assassination",
-        "plots",
-        "increasingly",
-        "brazen",
-        "conduct",
-        "img",
-        "align",
-        "right",
-        "src",
-        "https",
-        "images",
-        "jpost",
-        "com",
-        "image",
-        "upload",
-        "auto",
-        "lossy",
-        "fill",
-        "faces",
-        "center",
-        "alt",
-        "president",
-        "donald",
-        "secretary",
-        "state",
-        "marco",
-        "rubio",
-        "attend",
-        "shield",
-        "americas",
-        "dinner",
-        "mar",
-        "lago",
-        "palm"
-      ],
-      "firstSeenAt": "2027-01-01T23:26:51.703Z",
-      "lastSeenAt": "2027-01-02T02:30:47.716Z",
-      "candidates": [
-        {
-          "sourceId": "nytimes-world",
-          "sourceName": "New York Times World",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
-          "link": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
-          "canonical": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
-          "published": "Fri, 01 Jan 2027 10:02:06 +0000",
-          "summary": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
-          "keys": [
-            "url:4f340b1eec75268e",
-            "title:5c9b7f1dfd4f38f5"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        },
-        {
-          "sourceId": "jpost",
-          "sourceName": "Jerusalem Post",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Trump: US striking Iran over nuclear ambitions, assassination plots, 'increasingly brazen conduct'",
-          "link": "https://www.jpost.com/middle-east/iran-news/article-920071",
-          "canonical": "https://www.jpost.com/middle-east/iran-news/article-920071",
-          "published": "Fri, 01 Jan 2027 23:52:03 GMT",
-          "summary": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1016,w_1470/753062' alt='US President Donald Trump and US Secretary of State Marco Rubio attend the Shield of the Americas Leaders’ Dinner at Mar-a-Lago in Palm Beach, Florida, US, December 29, 2026. (photo credit: REUTERS/Eric Lee)' title='US President Donald Trump and US Secretary of State Marco Rubio attend the Shield of the Americas Leaders’ Dinner at Mar-a-Lago in Palm Beach, Florida, US, December 29, 2026. (photo credit: REUTERS/Eric Lee)' /><br />Trump stressed that Iran \"can NEVER have a Nuclear Weapon,\" noting that he had given diplomacy with Tehran a chance \"MANY TIMES over.\"<br />",
-          "keys": [
-            "url:435b751d8f23e086",
-            "title:11ad5257eb6468b6"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world",
-            "iran"
           ]
         }
       ]
@@ -4419,10 +5256,100 @@
       "title": "🚨 سناتور مسلمان آمریکا حملات ترامپ به ایران را غیرقانونی خواند",
       "text": "🚨 سناتور مسلمان آمریکا حملات ترامپ به ایران را غیرقانونی خواند عبدل السید: جنگ ترامپ غیرقانونی و غیراخلاقی است/ باید به جای جنگ به فکر معیشت مردم بود",
       "slot": "2027-01-02T06:00"
+    },
+    {
+      "tokens": [
+        "آمریکا",
+        "اسرائیل",
+        "ایران",
+        "حمله",
+        "تهران",
+        "پاسخ",
+        "موشکی",
+        "داد",
+        "israel",
+        "launch",
+        "strikes",
+        "iran",
+        "tehran",
+        "responds",
+        "missiles"
+      ],
+      "at": "2027-01-02T03:22:57.642Z",
+      "title": "🚨 آمریکا و اسرائیل به ایران حمله کردند و تهران پاسخ موشکی داد",
+      "text": "🚨 آمریکا و اسرائیل به ایران حمله کردند و تهران پاسخ موشکی داد US and Israel launch strikes on Iran, Tehran responds with missiles",
+      "slot": "2027-01-02T06:50"
+    },
+    {
+      "tokens": [
+        "ایران",
+        "واکنش",
+        "حملات",
+        "بامداد",
+        "اهداف",
+        "متعددی",
+        "موشک",
+        "باران",
+        "iran",
+        "initial",
+        "response",
+        "israeli",
+        "strikes",
+        "tells",
+        "tehran",
+        "calculations",
+        "analysis"
+      ],
+      "at": "2027-01-02T03:23:00.925Z",
+      "title": "🚨 ایران در واکنش به حملات بامداد امروز اهداف متعددی را موشک‌باران کرد",
+      "text": "🚨 ایران در واکنش به حملات بامداد امروز اهداف متعددی را موشک‌باران کرد What Iran's initial response to US-Israeli strikes tells us about Tehran's calculations - analysis",
+      "slot": "2027-01-02T06:50"
+    },
+    {
+      "tokens": [
+        "سعید",
+        "جلیلی",
+        "حملات",
+        "آمریکا",
+        "اسرائیل",
+        "ایران",
+        "کشته"
+      ],
+      "at": "2027-01-02T03:23:02.456Z",
+      "title": "🚨 سعید جلیلی در حملات آمریکا و اسرائیل به ایران کشته شد",
+      "text": "🚨 سعید جلیلی در حملات آمریکا و اسرائیل به ایران کشته شد سعید جلیلی که در حملات آمریکا و اسرائیل به ایران کشته شد، که بود؟",
+      "slot": "2027-01-02T06:50"
+    },
+    {
+      "tokens": [
+        "ایران",
+        "پاسخ",
+        "حملات",
+        "هوایی",
+        "مشترک",
+        "آمریکا",
+        "اسرائیل",
+        "موشک",
+        "باران",
+        "iran",
+        "unleashes",
+        "ballistic",
+        "missile",
+        "waves",
+        "khamenei",
+        "war",
+        "plan",
+        "decide",
+        "ends"
+      ],
+      "at": "2027-01-02T03:23:05.330Z",
+      "title": "🚨 ایران در پاسخ به حملات هوایی مشترک آمریکا و اسرائیل موشک‌باران کرد",
+      "text": "🚨 ایران در پاسخ به حملات هوایی مشترک آمریکا و اسرائیل موشک‌باران کرد Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you’",
+      "slot": "2027-01-02T06:50"
     }
   ],
   "lastCardDate": "2027-01-02",
   "telegramOffset": 540169680,
   "manualPosts": [],
-  "lastTickAt": "2027-01-02T02:30:47.716Z"
+  "lastTickAt": "2027-01-02T03:21:08.150Z"
 }
