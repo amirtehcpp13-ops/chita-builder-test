@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T14:17:13.608Z",
+  "updatedAt": "2027-01-02T14:55:35.605Z",
   "seen": {
     "url:8b597615cac09df4": {
       "at": "2027-01-01T23:26:51.703Z",
@@ -3186,6 +3186,116 @@
       "at": "2027-01-02T14:15:56.668Z",
       "sourceId": "ilna",
       "title": "وقوع ۲ انفجار در تل‌آویو همزمان با شلیک موج جدید موشک‌های ایران"
+    },
+    "url:23dc7ffe12e225f5": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "wapo",
+      "title": "Only 22 days in office, Israel’s Eisenkot takes risk of renewed war on Iran"
+    },
+    "title:2cde0c86fee85b56": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "wapo",
+      "title": "Only 22 days in office, Israel’s Eisenkot takes risk of renewed war on Iran"
+    },
+    "url:be953614fbeea58a": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "france24",
+      "title": "Iran: US and Israel escalate war with major new strikes"
+    },
+    "title:2a6e661ff8012ba4": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "france24",
+      "title": "Iran: US and Israel escalate war with major new strikes"
+    },
+    "url:d414263e85139922": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "aljazeera",
+      "title": "An old enemy and new war: Israel returns to its decades old fight with Iran"
+    },
+    "title:0adee3c08ae927d5": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "aljazeera",
+      "title": "An old enemy and new war: Israel returns to its decades old fight with Iran"
+    },
+    "url:accbe6c3c3bcc856": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "jpost",
+      "title": "Eisenkot says Israel aims to wrap Iran war in 'shortest possible time,' but situation could change"
+    },
+    "title:f7069f548648d953": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "jpost",
+      "title": "Eisenkot says Israel aims to wrap Iran war in 'shortest possible time,' but situation could change"
+    },
+    "url:90878f3719bb95bc": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "jpost",
+      "title": "WATCH: Trump speaking at Mar-a-Lago after US, Israel launch joint strikes on Iran"
+    },
+    "title:ef7282b6bd5374c7": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "jpost",
+      "title": "WATCH: Trump speaking at Mar-a-Lago after US, Israel launch joint strikes on Iran"
+    },
+    "url:063fe6d7c3be78c8": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "irna",
+      "title": "مدارس اردبیل در ۱۳ دی غیرحضوری و امتحانات لغو شد"
+    },
+    "title:57af8c1400bec97f": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "irna",
+      "title": "مدارس اردبیل در ۱۳ دی غیرحضوری و امتحانات لغو شد"
+    },
+    "url:4619dad42a41c56e": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "khabaronline",
+      "title": "مجتمع مس شهربابک در استان کرمان و مجتمع مس سونگون مورد حمله قرار گرفتند"
+    },
+    "title:6ba94e21a2bbba94": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "khabaronline",
+      "title": "مجتمع مس شهربابک در استان کرمان و مجتمع مس سونگون مورد حمله قرار گرفتند"
+    },
+    "url:62e7947ae5456c50": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "khabaronline",
+      "title": "محمدمهدی عسگرپور: ایران در مصاف با بدسرشت‌ترین‌های تاریخ، سربلند و پیروز خواهد شد"
+    },
+    "title:ec47e14abe4ad350": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "khabaronline",
+      "title": "محمدمهدی عسگرپور: ایران در مصاف با بدسرشت‌ترین‌های تاریخ، سربلند و پیروز خواهد شد"
+    },
+    "url:fb5fa172cacf222b": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "irna",
+      "title": "دستور وزیر کشور به استاندار البرز برای رسیدگی فوری به مجروحان شرکت ماموت خودرو"
+    },
+    "title:8acbab51ed3a12ec": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "irna",
+      "title": "دستور وزیر کشور به استاندار البرز برای رسیدگی فوری به مجروحان شرکت ماموت خودرو"
+    },
+    "url:64972fa0daa3231b": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "irna",
+      "title": "بازدیدهای سرزده رئیس‌جمهور از وزارتخانه‌ها برای پیگیری تامین نیازهای مردم"
+    },
+    "title:1cc5d62bbff9fefd": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "irna",
+      "title": "بازدیدهای سرزده رئیس‌جمهور از وزارتخانه‌ها برای پیگیری تامین نیازهای مردم"
+    },
+    "url:9e18ffc51b6ba80f": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "khabaronline",
+      "title": "شهادت استاد دانشگاه صنعتی شریف و فرزندش"
+    },
+    "title:1c6bb20e21a4e3c0": {
+      "at": "2027-01-02T14:53:18.923Z",
+      "sourceId": "khabaronline",
+      "title": "شهادت استاد دانشگاه صنعتی شریف و فرزندش"
     }
   },
   "slots": {
@@ -3304,6 +3414,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2027-01-02T14:17:13.607Z"
+    },
+    "2027-01-02T18:20": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2027-01-02T14:55:35.604Z"
     }
   },
   "published": [
@@ -5566,6 +5681,31 @@
       "method": "sendPhoto",
       "slot": "2027-01-02T17:40",
       "at": "2027-01-02T14:17:13.584Z"
+    },
+    {
+      "title": "🚨 دونالد ترامپ از آغاز حملات مشترک آمریکا و اسرائیل به ایران خبر داد",
+      "category": "world",
+      "post_type": "breaking",
+      "importance": 5,
+      "image_url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753373",
+      "source_url": "https://www.jpost.com/american-politics/article-920116",
+      "sourceId": "jpost",
+      "sourceName": "Jerusalem Post",
+      "origin": "foreign",
+      "lang": "en",
+      "dedupe_key": "donald-trump-iran-strikes",
+      "sourceTitle": "WATCH: Trump speaking at Mar-a-Lago after US, Israel launch joint strikes on Iran",
+      "sourcePublished": "Sat, 02 Jan 2027 14:25:39 GMT",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "urgent": true,
+      "messageId": 199,
+      "method": "sendPhoto",
+      "slot": "2027-01-02T18:20",
+      "at": "2027-01-02T14:55:35.584Z"
     }
   ],
   "urgentPending": [
@@ -5766,10 +5906,58 @@
         "جای",
         "تداوم",
         "درگیری",
-        "تأکید"
+        "تأکید",
+        "شمار",
+        "رسید",
+        "ایرنا",
+        "ددمنشانه",
+        "بامداد",
+        "تعداد",
+        "مجروحان",
+        "حادثه",
+        "مراکز",
+        "تحت",
+        "درمان",
+        "هستندو",
+        "کنون",
+        "بعد",
+        "دریافت",
+        "خدمات",
+        "ترخیص",
+        "اند",
+        "هوایی",
+        "لرستان",
+        "یافت",
+        "خرم",
+        "آباد",
+        "معاون",
+        "امنیتی",
+        "اجتماعی",
+        "استاندار",
+        "استان",
+        "صهیونسیتی",
+        "موشکی",
+        "پهپادی",
+        "امارات",
+        "مرحله",
+        "چهارم",
+        "عملیات",
+        "فجر",
+        "ترامپ",
+        "دیشب",
+        "گسترده",
+        "اولیه",
+        "خشم",
+        "حماسی",
+        "خسارات",
+        "وارد",
+        "کرده",
+        "همین",
+        "امر",
+        "آسان"
       ],
       "firstSeenAt": "2027-01-02T11:58:12.782Z",
-      "lastSeenAt": "2027-01-02T14:15:56.668Z",
+      "lastSeenAt": "2027-01-02T14:53:18.923Z",
       "candidates": [
         {
           "sourceId": "irna",
@@ -5963,6 +6151,85 @@
           "keys": [
             "url:8ddd0ed9defcba1b",
             "title:684458994cbaa871"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "شمار شهدای حمله دشمن آمریکایی - صهیونیستی به مشهد به ۱۲ نفر رسید",
+          "link": "https://www.irna.ir/news/86366670/%D8%A2%D9%85%D8%A7%D8%B1-%D8%B4%D9%87%D8%AF%D8%A7%DB%8C-%D8%AD%D9%85%D9%84%D9%87-%D8%AF%D8%B4%D9%85%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D8%A8%D9%87-%D9%85%D8%B4%D9%87%D8%AF-%D8%A8%D9%87-%DB%B1%DB%B2-%D9%86%D9%81%D8%B1-%D8%B1%D8%B3%DB%8C%D8%AF",
+          "canonical": "https://www.irna.ir/news/86366670/%D8%A2%D9%85%D8%A7%D8%B1-%D8%B4%D9%87%D8%AF%D8%A7%DB%8C-%D8%AD%D9%85%D9%84%D9%87-%D8%AF%D8%B4%D9%85%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D8%A8%D9%87-%D9%85%D8%B4%D9%87%D8%AF-%D8%A8%D9%87-%DB%B1%DB%B2-%D9%86%D9%81%D8%B1-%D8%B1%D8%B3%DB%8C%D8%AF",
+          "published": "Sat, 02 Jan 2027 14:51:16 GMT",
+          "summary": "مشهد - ایرنا - شمار شهدای حمله ددمنشانه دشمن آمریکایی - صهیونیستی طی بامداد امروز در مشهد به ۱۲ نفر رسید و تعداد مجروحان این حادثه ۶۸ نفر است که در مراکز درمانی مشهد تحت درمان هستندو تا کنون چند نفر بعد از دریافت خدمات درمانی ترخیص شده‌اند.",
+          "keys": [
+            "url:c0ff8b5a7b0ae862",
+            "title:0f602e081c6b4afa"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "تعداد شهدای حملات هوایی دشمن در لرستان به ۲ نفر افزایش یافت",
+          "link": "https://www.irna.ir/news/86366691/%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF-%D8%B4%D9%87%D8%AF%D8%A7%DB%8C-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D9%87%D9%88%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B4%D9%85%D9%86-%D8%AF%D8%B1-%D9%84%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%87-%DB%B2-%D9%86%D9%81%D8%B1-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%8C%D8%A7%D9%81%D8%AA",
+          "canonical": "https://www.irna.ir/news/86366691/%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF-%D8%B4%D9%87%D8%AF%D8%A7%DB%8C-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D9%87%D9%88%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B4%D9%85%D9%86-%D8%AF%D8%B1-%D9%84%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%87-%DB%B2-%D9%86%D9%81%D8%B1-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%8C%D8%A7%D9%81%D8%AA",
+          "published": "Sat, 02 Jan 2027 14:48:55 GMT",
+          "summary": "خرم‌آباد - ایرنا - معاون سیاسی، امنیتی و اجتماعی استاندار لرستان گفت: تعداد شهدای استان در پی تجاوز دشمن آمریکایی صهیونسیتی به استان از بامداد امروز تاکنون به ۲ نفر افزایش یافت.",
+          "keys": [
+            "url:b3c80c6b4a7deb83",
+            "title:d013ae3664eb8f76"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "ilna",
+          "sourceName": "ایلنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "حملات موشکی و پهپادی ارتش به پایگاه‌های آمریکا در کویت و امارات",
+          "link": "https://www.ilna.ir/fa/tiny/news-1888252",
+          "canonical": "https://www.ilna.ir/fa/tiny/news-1888252",
+          "published": "Sat, 02 Jan 2027 14:52:03 +0000",
+          "summary": "ارتش جمهوری اسلامی ایران در مرحله چهارم عملیات فجر از حملات موشکی و پهپادی ارتش به پایگاه‌های آمریکا در کویت و امارات خبر داد.",
+          "keys": [
+            "url:d2421607db912351",
+            "title:8a9ef792325ed5a3"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "ترامپ: حمله دیشب بسیار گسترده‌تر از حملات اولیه عملیات «خشم حماسی» بود",
+          "link": "https://www.khabaronline.ir/tiny/news-2321948",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321948",
+          "published": "Sat, 02 Jan 2027 14:49:00 +0000",
+          "summary": "ترامپ: حمله دیشب بسیار گسترده‌تر از حملات اولیه عملیات «خشم حماسی» بود. حملات اولیه ما خسارات بسیار شدید و دائمی به ایران وارد کرده بود و همین امر عملیات اخیر را بسیار آسان‌تر کرد.",
+          "keys": [
+            "url:df4017e741e66067",
+            "title:0e6f62edeaa5df04"
           ],
           "categoryHint": "iran",
           "sourceCategories": [
@@ -6485,166 +6752,101 @@
       ]
     },
     {
-      "id": "urgent-2503c121197668f6",
+      "id": "urgent-0a2f4e09e6d0c8e8",
       "seed": [
-        "only",
-        "days",
-        "office",
-        "israel",
-        "eisenkot",
-        "takes",
-        "risk",
-        "renewed",
-        "war",
+        "missiles",
+        "occupied",
+        "west",
+        "bank",
         "iran",
-        "joining",
-        "president"
+        "retaliates",
+        "israeli",
+        "strikes",
+        "palestinians",
+        "face",
+        "missile",
+        "debris"
       ],
       "tokens": [
-        "only",
-        "days",
-        "office",
-        "israel",
-        "eisenkot",
-        "takes",
-        "risk",
-        "renewed",
-        "war",
+        "missiles",
+        "occupied",
+        "west",
+        "bank",
         "iran",
-        "joining",
-        "president",
-        "donald",
-        "trump",
-        "attacking",
-        "gadi",
-        "rebuff",
-        "criticism",
-        "benjamin",
-        "netanyahu",
-        "risks",
-        "angering",
-        "democrats",
-        "political",
-        "fractures",
-        "escalate",
-        "major",
+        "retaliates",
+        "israeli",
         "strikes",
-        "around",
-        "30am",
-        "saturday",
-        "january",
-        "united",
-        "states",
-        "launched",
-        "wave",
-        "marking",
-        "escalation",
-        "months",
-        "relative",
-        "calm",
-        "attacks",
-        "hit",
-        "least",
-        "provinces",
-        "health",
-        "ministry",
-        "nearly",
-        "people",
-        "killed",
-        "wounded",
-        "tehran",
-        "retaliated",
+        "palestinians",
+        "face",
         "missile",
+        "debris",
+        "threats",
+        "few",
+        "shelters",
+        "iraq",
+        "embassy",
+        "targeted",
+        "iranian",
         "drone",
-        "across",
-        "region",
-        "while",
-        "revolutionary",
-        "guards",
-        "rejected",
-        "allegations",
-        "old",
-        "enemy",
-        "returns",
-        "decades",
-        "fight",
-        "pledges",
-        "cripple",
-        "nuclear",
-        "military",
-        "capabilities",
-        "renews",
-        "campaign",
-        "aims",
-        "wrap",
-        "shortest",
-        "possible",
-        "situation",
-        "change",
-        "img",
-        "align",
-        "right",
-        "src",
-        "https",
-        "images",
-        "jpost",
-        "com",
-        "image",
-        "upload",
-        "auto",
-        "lossy",
-        "fill",
-        "faces",
-        "center",
-        "alt",
-        "prime",
+        "attacks",
+        "smoke",
+        "flames",
+        "rose",
+        "baghdad",
+        "five",
+        "embassies",
+        "saudi",
+        "arabia",
+        "qatar",
+        "deaths",
+        "injuries",
+        "reported",
+        "any",
+        "buildings",
+        "tehran",
+        "hit",
+        "karbala",
+        "religious",
+        "site",
+        "killing",
+        "worshippers",
+        "strike",
+        "iraqi",
+        "city",
+        "turkiye",
+        "tells",
+        "ready",
+        "help",
+        "restart",
+        "diplomacy",
+        "turkish",
+        "foreign",
         "minister",
-        "leads",
-        "situational",
-        "assessment",
-        "during",
-        "operation",
-        "true",
-        "alliance",
-        "photo",
-        "credit",
-        "avi"
+        "expresses",
+        "concern",
+        "all",
+        "sides",
+        "pushes",
+        "dialogue",
+        "prevent",
+        "escalation"
       ],
-      "firstSeenAt": "2027-01-02T13:32:57.019Z",
-      "lastSeenAt": "2027-01-02T14:15:56.668Z",
+      "firstSeenAt": "2027-01-02T14:15:56.668Z",
+      "lastSeenAt": "2027-01-02T14:53:18.923Z",
       "candidates": [
         {
-          "sourceId": "wapo",
-          "sourceName": "Washington Post",
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
           "origin": "foreign",
           "lang": "en",
-          "title": "Only 22 days in office, Israel’s Eisenkot takes risk of renewed war on Iran",
-          "link": "https://www.washingtonpost.com/world/2027/01/02/only-22-days-office-israels-eisenkot-takes-risk-renewed-war-iran/",
-          "canonical": "https://www.washingtonpost.com/world/2027/01/02/only-22-days-office-israels-eisenkot-takes-risk-renewed-war-iran",
-          "published": "Sat, 02 Jan 2027 13:16:06 +0000",
-          "summary": "By joining U.S. President Donald Trump in attacking Iran, Gadi Eisenkot could rebuff criticism by Benjamin Netanyahu but risks angering U.S. Democrats and political fractures in Israel.",
+          "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 13:24:32 +0000",
+          "summary": "As Iran retaliates, Palestinians in the occupied West Bank face missile and debris threats with few shelters.",
           "keys": [
-            "url:23dc7ffe12e225f5",
-            "title:2cde0c86fee85b56"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        },
-        {
-          "sourceId": "france24",
-          "sourceName": "France 24",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Iran: US and Israel escalate war with major new strikes",
-          "link": "https://www.france24.com/en/video/20270102-iran-us-and-israel-escalate-war-with-major-new-strikes",
-          "canonical": "https://www.france24.com/en/video/20270102-iran-us-and-israel-escalate-war-with-major-new-strikes",
-          "published": "Sat, 02 Jan 2027 12:57:10 GMT",
-          "summary": "At around 1.30am on Saturday, January 2, the United States and Israel launched a new wave of strikes against Iran, marking a major escalation after months of relative calm. The attacks hit at least 27 of Iran's 31 provinces. Iran's health ministry says nearly 100 people have been killed and 389 wounded. Tehran has retaliated with missile and drone attacks across the region, while its Revolutionary Guards have rejected US allegations that Iran was developing chemical weapons and plotting to assassinate American leaders.",
-          "keys": [
-            "url:be953614fbeea58a",
-            "title:2a6e661ff8012ba4"
+            "url:051fbab71f11fb34",
+            "title:8efc589f3298f482"
           ],
           "categoryHint": "world",
           "sourceCategories": [
@@ -6656,14 +6858,14 @@
           "sourceName": "Al Jazeera",
           "origin": "foreign",
           "lang": "en",
-          "title": "An old enemy and new war: Israel returns to its decades old fight with Iran",
-          "link": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
-          "canonical": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
-          "published": "Sat, 02 Jan 2027 14:01:19 +0000",
-          "summary": "Eisenkot pledges to cripple Iran's nuclear and military capabilities as Israel renews its campaign against Tehran",
+          "title": "Iraq’s US embassy targeted in Iranian drone attacks",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 14:35:18 +0000",
+          "summary": "Smoke and flames rose from the US embassy in Baghdad after it was targeted in five Iranian drone attacks.",
           "keys": [
-            "url:d414263e85139922",
-            "title:0adee3c08ae927d5"
+            "url:14c337e556fe3527",
+            "title:ed8d246299880f1b"
           ],
           "categoryHint": "world",
           "sourceCategories": [
@@ -6671,23 +6873,166 @@
           ]
         },
         {
-          "sourceId": "jpost",
-          "sourceName": "Jerusalem Post",
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
           "origin": "foreign",
           "lang": "en",
-          "title": "Eisenkot says Israel aims to wrap Iran war in 'shortest possible time,' but situation could change",
-          "link": "https://www.jpost.com/israel-news/defense-news/article-920112",
-          "canonical": "https://www.jpost.com/israel-news/defense-news/article-920112",
-          "published": "Sat, 02 Jan 2027 13:03:07 GMT",
-          "summary": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_895,w_1600/753370' alt='Prime Minister Gadi Eisenkot leads a situational assessment during Operation True Alliance, January 2, 2027. (photo credit: Avi Ohayon/GPO)' title='Prime Minister Gadi Eisenkot leads a situational assessment during Operation True Alliance, January 2, 2027. (photo credit: Avi Ohayon/GPO)' /><br />Earlier on Saturday, national spokesperson Daniel Hagari stressed there was no shortage of food and added that public transportation will operate on a reduced schedule on Saturday night.<br />",
+          "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+          "link": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 14:03:11 +0000",
+          "summary": "No deaths or injuries reported at any of the US embassy buildings as Tehran retaliates against US-Israeli strikes.",
           "keys": [
-            "url:accbe6c3c3bcc856",
-            "title:f7069f548648d953"
+            "url:6add87120d904ce4",
+            "title:c3ee70d280d4619d"
           ],
           "categoryHint": "world",
           "sourceCategories": [
-            "world",
-            "iran"
+            "world"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 14:25:09 +0000",
+          "summary": "A reported US-Israeli strike hit a religious site in the Iraqi city of Karbala killing 11",
+          "keys": [
+            "url:83717b75f282bd83",
+            "title:c2d6fe98e936f61a"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+          "link": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 14:25:03 +0000",
+          "summary": "Turkish foreign minister expresses concern about attacks by all sides, pushes for dialogue to prevent escalation.",
+          "keys": [
+            "url:bd9be2a021819b67",
+            "title:2e7fe4de36a17df9"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-fe044845a3220d2e",
+      "seed": [
+        "۱۶۱",
+        "شهید",
+        "۷۶۵",
+        "مصدوم",
+        "حملات",
+        "امریکایی",
+        "صهیونی",
+        "استان",
+        "رئیس",
+        "سازمان",
+        "اورژانس",
+        "مصدومیت"
+      ],
+      "tokens": [
+        "۱۶۱",
+        "شهید",
+        "۷۶۵",
+        "مصدوم",
+        "حملات",
+        "امریکایی",
+        "صهیونی",
+        "استان",
+        "رئیس",
+        "سازمان",
+        "اورژانس",
+        "مصدومیت",
+        "نفر",
+        "شهادت",
+        "هوایی",
+        "صهیونیستی",
+        "داد",
+        "تاکنون",
+        "دانشگاه",
+        "علوم",
+        "پزشکی",
+        "شهرستان",
+        "تحت",
+        "تأثیر",
+        "قرار",
+        "داده",
+        "جمعی",
+        "رزمندگان",
+        "سپاه",
+        "اصفهان",
+        "گذشته",
+        "حضرت",
+        "صاحب",
+        "الزمان",
+        "تأیید",
+        "برگزاری",
+        "مراسم",
+        "تشییع",
+        "خاکسپاری",
+        "پیکر",
+        "شهدا",
+        "آینده",
+        "نزدیک"
+      ],
+      "firstSeenAt": "2027-01-02T14:15:56.668Z",
+      "lastSeenAt": "2027-01-02T14:53:18.923Z",
+      "candidates": [
+        {
+          "sourceId": "isna",
+          "sourceName": "ایسنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "۱۶۱ شهید و ۷۶۵ مصدوم در حملات امریکایی صهیونی به ۲۸ استان کشور",
+          "link": "https://www.isna.ir/news/1405101207654/%DB%B1%DB%B6%DB%B1-%D8%B4%D9%87%DB%8C%D8%AF-%D9%88-%DB%B7%DB%B6%DB%B5-%D9%85%D8%B5%D8%AF%D9%88%D9%85-%D8%AF%D8%B1-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C-%D8%A8%D9%87-%DB%B2%DB%B8-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DA%A9%D8%B4%D9%88%D8%B1",
+          "canonical": "https://www.isna.ir/news/1405101207654/%DB%B1%DB%B6%DB%B1-%D8%B4%D9%87%DB%8C%D8%AF-%D9%88-%DB%B7%DB%B6%DB%B5-%D9%85%D8%B5%D8%AF%D9%88%D9%85-%D8%AF%D8%B1-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C-%D8%A8%D9%87-%DB%B2%DB%B8-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DA%A9%D8%B4%D9%88%D8%B1",
+          "published": "Sat, 02 Jan 2027 14:11:06 GMT",
+          "summary": "رئیس سازمان اورژانس کشور از مصدومیت ۷۶۵ نفر و شهادت ۱۶۱ نفر در حملات هوایی امریکایی و صهیونیستی خبر داد و گفت: این حملات تاکنون ۲۸ استان، ۳۹ دانشگاه علوم پزشکی و ۵۶ شهرستان کشور را تحت تأثیر قرار داده است.",
+          "keys": [
+            "url:97058466e0aaaa8d",
+            "title:90da2f57b8920ee4"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "ilna",
+          "sourceName": "ایلنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "شهادت جمعی از رزمندگان سپاه اصفهان در حملات شب گذشته",
+          "link": "https://www.ilna.ir/fa/tiny/news-1888246",
+          "canonical": "https://www.ilna.ir/fa/tiny/news-1888246",
+          "published": "Sat, 02 Jan 2027 14:34:36 +0000",
+          "summary": "سپاه حضرت صاحب‌الزمان (عج) استان اصفهان با تأیید شهادت جمعی از رزمندگان این استان در حملات شب گذشته، از برگزاری مراسم تشییع و خاکسپاری پیکر شهدا در آینده نزدیک خبر داد.",
+          "keys": [
+            "url:7ea6f827ff8dbe4f",
+            "title:6b87732ada692e50"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
           ]
         }
       ]
@@ -6763,75 +7108,6 @@
       ]
     },
     {
-      "id": "urgent-fe044845a3220d2e",
-      "seed": [
-        "۱۶۱",
-        "شهید",
-        "۷۶۵",
-        "مصدوم",
-        "حملات",
-        "امریکایی",
-        "صهیونی",
-        "استان",
-        "رئیس",
-        "سازمان",
-        "اورژانس",
-        "مصدومیت"
-      ],
-      "tokens": [
-        "۱۶۱",
-        "شهید",
-        "۷۶۵",
-        "مصدوم",
-        "حملات",
-        "امریکایی",
-        "صهیونی",
-        "استان",
-        "رئیس",
-        "سازمان",
-        "اورژانس",
-        "مصدومیت",
-        "نفر",
-        "شهادت",
-        "هوایی",
-        "صهیونیستی",
-        "داد",
-        "تاکنون",
-        "دانشگاه",
-        "علوم",
-        "پزشکی",
-        "شهرستان",
-        "تحت",
-        "تأثیر",
-        "قرار",
-        "داده"
-      ],
-      "firstSeenAt": "2027-01-02T14:15:56.668Z",
-      "lastSeenAt": "2027-01-02T14:15:56.668Z",
-      "candidates": [
-        {
-          "sourceId": "isna",
-          "sourceName": "ایسنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "۱۶۱ شهید و ۷۶۵ مصدوم در حملات امریکایی صهیونی به ۲۸ استان کشور",
-          "link": "https://www.isna.ir/news/1405101207654/%DB%B1%DB%B6%DB%B1-%D8%B4%D9%87%DB%8C%D8%AF-%D9%88-%DB%B7%DB%B6%DB%B5-%D9%85%D8%B5%D8%AF%D9%88%D9%85-%D8%AF%D8%B1-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C-%D8%A8%D9%87-%DB%B2%DB%B8-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DA%A9%D8%B4%D9%88%D8%B1",
-          "canonical": "https://www.isna.ir/news/1405101207654/%DB%B1%DB%B6%DB%B1-%D8%B4%D9%87%DB%8C%D8%AF-%D9%88-%DB%B7%DB%B6%DB%B5-%D9%85%D8%B5%D8%AF%D9%88%D9%85-%D8%AF%D8%B1-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C-%D8%A8%D9%87-%DB%B2%DB%B8-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DA%A9%D8%B4%D9%88%D8%B1",
-          "published": "Sat, 02 Jan 2027 14:11:06 GMT",
-          "summary": "رئیس سازمان اورژانس کشور از مصدومیت ۷۶۵ نفر و شهادت ۱۶۱ نفر در حملات هوایی امریکایی و صهیونیستی خبر داد و گفت: این حملات تاکنون ۲۸ استان، ۳۹ دانشگاه علوم پزشکی و ۵۶ شهرستان کشور را تحت تأثیر قرار داده است.",
-          "keys": [
-            "url:97058466e0aaaa8d",
-            "title:90da2f57b8920ee4"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        }
-      ]
-    },
-    {
       "id": "urgent-002bfd37507554fc",
       "seed": [
         "تکذیب",
@@ -6885,63 +7161,6 @@
           "sourceCategories": [
             "iran",
             "economy"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "urgent-0a2f4e09e6d0c8e8",
-      "seed": [
-        "missiles",
-        "occupied",
-        "west",
-        "bank",
-        "iran",
-        "retaliates",
-        "israeli",
-        "strikes",
-        "palestinians",
-        "face",
-        "missile",
-        "debris"
-      ],
-      "tokens": [
-        "missiles",
-        "occupied",
-        "west",
-        "bank",
-        "iran",
-        "retaliates",
-        "israeli",
-        "strikes",
-        "palestinians",
-        "face",
-        "missile",
-        "debris",
-        "threats",
-        "few",
-        "shelters"
-      ],
-      "firstSeenAt": "2027-01-02T14:15:56.668Z",
-      "lastSeenAt": "2027-01-02T14:15:56.668Z",
-      "candidates": [
-        {
-          "sourceId": "aljazeera",
-          "sourceName": "Al Jazeera",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
-          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
-          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
-          "published": "Sat, 02 Jan 2027 13:24:32 +0000",
-          "summary": "As Iran retaliates, Palestinians in the occupied West Bank face missile and debris threats with few shelters.",
-          "keys": [
-            "url:051fbab71f11fb34",
-            "title:8efc589f3298f482"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
           ]
         }
       ]
@@ -7098,7 +7317,7 @@
         "atta"
       ],
       "firstSeenAt": "2027-01-02T10:55:02.719Z",
-      "lastSeenAt": "2027-01-02T14:15:56.668Z",
+      "lastSeenAt": "2027-01-02T14:53:18.923Z",
       "candidates": [
         {
           "sourceId": "jpost",
@@ -7642,7 +7861,7 @@
         "years"
       ],
       "firstSeenAt": "2027-01-02T14:15:56.668Z",
-      "lastSeenAt": "2027-01-02T14:15:56.668Z",
+      "lastSeenAt": "2027-01-02T14:53:18.923Z",
       "candidates": [
         {
           "sourceId": "bbc-world",
@@ -9268,10 +9487,69 @@
       "title": "🚨 سردار سید مجید ابن‌الرضا به همراه همسرش به شهادت رسید",
       "text": "🚨 سردار سید مجید ابن‌الرضا به همراه همسرش به شهادت رسید سردار ابن‌الرضا به همراه همسرش به شهادت رسید",
       "slot": "2027-01-02T17:40"
+    },
+    {
+      "tokens": [
+        "تکرار",
+        "معنی",
+        "پست",
+        "همون",
+        "حمله",
+        "امریکاست"
+      ],
+      "at": "2027-01-02T14:23:37.000Z",
+      "title": "تکرار معنی پست همون حمله امریکاست",
+      "text": "تکرار معنی پست همون حمله امریکاست",
+      "slot": "manual"
+    },
+    {
+      "tokens": [
+        "مشکل",
+        "اینه",
+        "تیترها",
+        "همشکل",
+        "هستن",
+        "اگه",
+        "محتوا",
+        "داخلش",
+        "فرق",
+        "بکنه"
+      ],
+      "at": "2027-01-02T14:25:49.000Z",
+      "title": "مشکل اینه بیشتر تیترها هم همشکل هستن حتی اگه محتوا داخلش فرق بکنه",
+      "text": "مشکل اینه بیشتر تیترها هم همشکل هستن حتی اگه محتوا داخلش فرق بکنه",
+      "slot": "manual"
+    },
+    {
+      "tokens": [
+        "دونالد",
+        "ترامپ",
+        "آغاز",
+        "حملات",
+        "مشترک",
+        "آمریکا",
+        "اسرائیل",
+        "ایران",
+        "داد",
+        "watch",
+        "trump",
+        "speaking",
+        "mar",
+        "lago",
+        "israel",
+        "launch",
+        "joint",
+        "strikes",
+        "iran"
+      ],
+      "at": "2027-01-02T14:55:35.584Z",
+      "title": "🚨 دونالد ترامپ از آغاز حملات مشترک آمریکا و اسرائیل به ایران خبر داد",
+      "text": "🚨 دونالد ترامپ از آغاز حملات مشترک آمریکا و اسرائیل به ایران خبر داد WATCH: Trump speaking at Mar-a-Lago after US, Israel launch joint strikes on Iran",
+      "slot": "2027-01-02T18:20"
     }
   ],
   "lastCardDate": "2027-01-02",
-  "telegramOffset": 540169698,
+  "telegramOffset": 540169700,
   "manualPosts": [
     {
       "messageId": 163,
@@ -9460,7 +9738,37 @@
         "میده"
       ],
       "text": "این چه کثافتیه ساختیم همش داره تکراری میده"
+    },
+    {
+      "messageId": 197,
+      "at": "2027-01-02T14:23:37.000Z",
+      "tokens": [
+        "تکرار",
+        "معنی",
+        "پست",
+        "همون",
+        "حمله",
+        "امریکاست"
+      ],
+      "text": "تکرار معنی پست همون حمله امریکاست"
+    },
+    {
+      "messageId": 198,
+      "at": "2027-01-02T14:25:49.000Z",
+      "tokens": [
+        "مشکل",
+        "اینه",
+        "تیترها",
+        "همشکل",
+        "هستن",
+        "اگه",
+        "محتوا",
+        "داخلش",
+        "فرق",
+        "بکنه"
+      ],
+      "text": "مشکل اینه بیشتر تیترها هم همشکل هستن حتی اگه محتوا داخلش فرق بکنه"
     }
   ],
-  "lastTickAt": "2027-01-02T14:15:56.668Z"
+  "lastTickAt": "2027-01-02T14:53:18.923Z"
 }
