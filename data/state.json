@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T10:56:35.992Z",
+  "updatedAt": "2027-01-02T11:27:12.108Z",
   "seen": {
     "url:8b597615cac09df4": {
       "at": "2027-01-01T23:26:51.703Z",
@@ -2241,6 +2241,306 @@
       "at": "2027-01-02T10:55:02.719Z",
       "sourceId": "france24",
       "title": "US and Israel target Iran's leadership in overnight strikes relaunching war"
+    },
+    "url:287f5e378032c381": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "isna",
+      "title": "سپاه: مدرسه شجره طیبه میناب بار دیگر هدف حمله دشمن آمریکایی ـ صهیونیستی قرار گرفت"
+    },
+    "title:084211d6e8736f25": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "isna",
+      "title": "سپاه: مدرسه شجره طیبه میناب بار دیگر هدف حمله دشمن آمریکایی ـ صهیونیستی قرار گرفت"
+    },
+    "url:9813f68c184a2c37": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "پاسدار زنجانی در پی حمله آمریکایی - صهیونیستی به شهادت رسید"
+    },
+    "title:58907f90ef29a465": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "پاسدار زنجانی در پی حمله آمریکایی - صهیونیستی به شهادت رسید"
+    },
+    "url:f3e92a6b4b7955de": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "isna",
+      "title": "پایگاه امداد و نجات جمعیت هلال احمر سیستان و بلوچستان در زرآباد هدف حمله دشمن قرار گرفت"
+    },
+    "title:8075911185d32ad7": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "isna",
+      "title": "پایگاه امداد و نجات جمعیت هلال احمر سیستان و بلوچستان در زرآباد هدف حمله دشمن قرار گرفت"
+    },
+    "url:b1b66c6bdd8a44ec": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "ilna",
+      "title": "دشمنان آمریکایی و صهیونیستی آغاز سقوط و پایان خود را رقم زدند"
+    },
+    "title:448da74a5af263be": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "ilna",
+      "title": "دشمنان آمریکایی و صهیونیستی آغاز سقوط و پایان خود را رقم زدند"
+    },
+    "url:054998a5e3201b4c": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "ilna",
+      "title": "ترامپ: به ۱۵۹ هدف در ۲۷ استان ایران حمله کردیم"
+    },
+    "title:dfd634a2ad504b68": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "ilna",
+      "title": "ترامپ: به ۱۵۹ هدف در ۲۷ استان ایران حمله کردیم"
+    },
+    "url:df898c5144870e55": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "حمله پهپادی به سفارت آمریکا در ریاض"
+    },
+    "title:bdc5ba561689edcc": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "حمله پهپادی به سفارت آمریکا در ریاض"
+    },
+    "url:9d211ab7255e45fb": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "ilna",
+      "title": "یک شهید و ۷ مجروح در حمله متجاوزان به نقطه‌ای در اطراف خرمشهر"
+    },
+    "title:ef6aaa0e0da34284": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "ilna",
+      "title": "یک شهید و ۷ مجروح در حمله متجاوزان به نقطه‌ای در اطراف خرمشهر"
+    },
+    "url:6384de04ee2c64fe": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "تجمع مردم تبریز در محکومیت حمله آمریکا به ایران"
+    },
+    "title:d273234ca8e577d8": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "تجمع مردم تبریز در محکومیت حمله آمریکا به ایران"
+    },
+    "url:f2843f6a9b47d782": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "تجمع مردم اهواز در محکومیت حمله آمریکا به ایران"
+    },
+    "title:8f0fc621e863ef1d": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "تجمع مردم اهواز در محکومیت حمله آمریکا به ایران"
+    },
+    "url:22480ccb62aec5c9": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "تجمع مردم بیرجند در محکومیت حمله آمریکا به ایران"
+    },
+    "title:e8ec12cc8609b875": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "تجمع مردم بیرجند در محکومیت حمله آمریکا به ایران"
+    },
+    "url:970ee1e3fb28b059": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "حمله دشمن به چابهار به شهادت ۲ نفر منجر شد"
+    },
+    "title:d4b1b32919824f36": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "حمله دشمن به چابهار به شهادت ۲ نفر منجر شد"
+    },
+    "url:e50764cb3e5868c2": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "ilna",
+      "title": "تکذیب خبر حمله موشکی دشمن صهیونیستی-آمریکایی به پالایشگاه آبادان"
+    },
+    "title:92d38aeb568a90cb": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "ilna",
+      "title": "تکذیب خبر حمله موشکی دشمن صهیونیستی-آمریکایی به پالایشگاه آبادان"
+    },
+    "url:ca36a8468e4ef269": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "جهاد کشاورزی هرمزگان حمله به ساختمان این سازمان و شهادت ۴ عضو یک خانواده را محکوم کرد"
+    },
+    "title:b921a5f2d5e3f597": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "جهاد کشاورزی هرمزگان حمله به ساختمان این سازمان و شهادت ۴ عضو یک خانواده را محکوم کرد"
+    },
+    "url:8da86161f8b6c392": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "تهاجم نظامی به مجتمع غنی‌سازی شهید احمدی‌روشن نطنز"
+    },
+    "title:a7a58a0ec4e0f831": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "تهاجم نظامی به مجتمع غنی‌سازی شهید احمدی‌روشن نطنز"
+    },
+    "url:febdd30cab52b211": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "ilna",
+      "title": "حمله دشمن آمریکایی ـ صهیونی به مجتمع غنی‌سازی شهید احمدی‌روشن (نطنز)"
+    },
+    "title:b3a90e6f6741a162": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "ilna",
+      "title": "حمله دشمن آمریکایی ـ صهیونی به مجتمع غنی‌سازی شهید احمدی‌روشن (نطنز)"
+    },
+    "url:e61f7a7669fd6914": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "isna",
+      "title": "حمله پهپادی به سفارت آمریکا در دوحه"
+    },
+    "title:41a0e3844f7d4806": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "isna",
+      "title": "حمله پهپادی به سفارت آمریکا در دوحه"
+    },
+    "url:312b81ddcd0c3b75": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "khabaronline",
+      "title": "دود از حوالی سفارت آمریکا در بغداد به آسمان برخواست"
+    },
+    "title:afb666b1c71c9cfb": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "khabaronline",
+      "title": "دود از حوالی سفارت آمریکا در بغداد به آسمان برخواست"
+    },
+    "url:fc1f7f338702b2ce": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "ilna",
+      "title": "سفارت آمریکا در دوحه هدف حمله پهپادی قرار گرفت"
+    },
+    "title:bd893b7542a66c41": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "ilna",
+      "title": "سفارت آمریکا در دوحه هدف حمله پهپادی قرار گرفت"
+    },
+    "url:75b5b0aa48b48efb": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "فیلم|میدان‌داری ملایری‌ها در دفاع از وطن"
+    },
+    "title:b3cbdec97b0c3c34": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "فیلم|میدان‌داری ملایری‌ها در دفاع از وطن"
+    },
+    "url:ea74aa4f94df4bf8": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "مدنی‌زاده: فعالیت بخش‌های اقتصادی کشور بدون وقفه ادامه دارد"
+    },
+    "title:37d52940d1d4aa73": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "مدنی‌زاده: فعالیت بخش‌های اقتصادی کشور بدون وقفه ادامه دارد"
+    },
+    "url:bc39167c430b9cf4": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "khabaronline",
+      "title": "گزارش بازار سرمایه امروز ۱۲ دی ۱۴۰۵/ بورس زیر ضرب جنگ/ ۹۷ درصد نمادها قرمزپوش شدند"
+    },
+    "title:5bd22206e5f35e3e": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "khabaronline",
+      "title": "گزارش بازار سرمایه امروز ۱۲ دی ۱۴۰۵/ بورس زیر ضرب جنگ/ ۹۷ درصد نمادها قرمزپوش شدند"
+    },
+    "url:e30a5becdf042b54": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "isna",
+      "title": "تجمع مردمی سراسر کشور در محکومیت تجاوز آمریکایی صهیونیستی به ایران"
+    },
+    "title:d40f4a8a6bf6f48e": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "isna",
+      "title": "تجمع مردمی سراسر کشور در محکومیت تجاوز آمریکایی صهیونیستی به ایران"
+    },
+    "url:172e8a6ce7d6f268": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "ilna",
+      "title": "اولین ابلاغیه ستاد هماهنگی کانون‌های مساجد کشور به شبکه عظیم فعالان فرهنگی هنری مساجد"
+    },
+    "title:2b6558ff30a2579f": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "ilna",
+      "title": "اولین ابلاغیه ستاد هماهنگی کانون‌های مساجد کشور به شبکه عظیم فعالان فرهنگی هنری مساجد"
+    },
+    "url:a372d86266cd94f8": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "چهار پاسدار در حملات آمریکایی صهیونیستی در خمین شهید شدند"
+    },
+    "title:14c7e995296b3f7a": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "irna",
+      "title": "چهار پاسدار در حملات آمریکایی صهیونیستی در خمین شهید شدند"
+    },
+    "url:af074bb82b2ac901": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "khabaronline",
+      "title": "لغو برگزاری دو رویداد تئاتری"
+    },
+    "title:1764fe3f25728dce": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "khabaronline",
+      "title": "لغو برگزاری دو رویداد تئاتری"
+    },
+    "url:9dd8ee577e194f1d": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "khabaronline",
+      "title": "شهادت ۶ کودک در پی حملات بامداد امروز به تهران"
+    },
+    "title:1debd7b65717fa37": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "khabaronline",
+      "title": "شهادت ۶ کودک در پی حملات بامداد امروز به تهران"
+    },
+    "url:91c49d1556553b53": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "isna",
+      "title": "آغاز اسکان خانواده‌های آسیب‌دیده در هتل‌ها/ بخش قابل توجهی ازنقاط آسیب دیده منازل مردم"
+    },
+    "title:4709d5e3aef145aa": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "isna",
+      "title": "آغاز اسکان خانواده‌های آسیب‌دیده در هتل‌ها/ بخش قابل توجهی ازنقاط آسیب دیده منازل مردم"
+    },
+    "url:50e1d22897fc64c3": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "ilna",
+      "title": "قلب من ایران، مانند همیشه دوام بیار"
+    },
+    "title:9d9070949d8cc83d": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "ilna",
+      "title": "قلب من ایران، مانند همیشه دوام بیار"
+    },
+    "url:f2930e6e3a9c6f1b": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "ilna",
+      "title": "واکنش برخی از هنرمندان به تجاوز مجدد دشمن به کشورمان"
+    },
+    "title:9c3d051b2b1821eb": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "ilna",
+      "title": "واکنش برخی از هنرمندان به تجاوز مجدد دشمن به کشورمان"
+    },
+    "url:2341abe384fd7118": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "aljazeera",
+      "title": "New wave of US-Iran strikes disrupts air travel across Middle East"
+    },
+    "title:2a811950345d511c": {
+      "at": "2027-01-02T11:25:42.168Z",
+      "sourceId": "aljazeera",
+      "title": "New wave of US-Iran strikes disrupts air travel across Middle East"
     }
   },
   "slots": {
@@ -2334,6 +2634,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2027-01-02T10:56:35.991Z"
+    },
+    "2027-01-02T14:50": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2027-01-02T11:27:12.107Z"
     }
   },
   "published": [
@@ -4471,354 +4776,34 @@
       "method": "sendPhoto",
       "slot": "2027-01-02T14:20",
       "at": "2027-01-02T10:56:35.971Z"
+    },
+    {
+      "title": "🚨 مقامات رسمی حمله به پالایشگاه آبادان را تکذیب کردند",
+      "category": "iran",
+      "post_type": "breaking",
+      "importance": 5,
+      "image_url": "https://cdn.ilna.ir/thumbnail/PLPTaQnX4AZr/7y6jdFMBOwZ5_S6iCY6RU1vdeURWw4_Frzr8wH7gJACEoAjTPauH2uxGsuoguMZROBPVdIMYcD0u9o64Pg75fBN8LtDRbSXBMa27TyC_EASUNeZ4I-b5UC-MUYA8bBx4/b5472771ZTp3ZWJwfGY6NTY4Njc0MTYuanBlZ3xmdWk6NTY4ODE3MDJ8bDpmYXx2OjE.jpg",
+      "source_url": "https://www.ilna.ir/fa/tiny/news-1888094",
+      "sourceId": "ilna",
+      "sourceName": "ایلنا",
+      "origin": "domestic",
+      "lang": "fa",
+      "dedupe_key": "iran-abadan-refinery-attack-denial",
+      "sourceTitle": "تکذیب خبر حمله موشکی دشمن صهیونیستی-آمریکایی به پالایشگاه آبادان",
+      "sourcePublished": "Sat, 02 Jan 2027 11:24:56 +0000",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "urgent": true,
+      "messageId": 192,
+      "method": "sendPhoto",
+      "slot": "2027-01-02T14:50",
+      "at": "2027-01-02T11:27:12.085Z"
     }
   ],
   "urgentPending": [
-    {
-      "id": "urgent-210bec34f0b89e13",
-      "seed": [
-        "سپاه",
-        "مدرسه",
-        "شجره",
-        "طیبه",
-        "میناب",
-        "بار",
-        "هدف",
-        "حمله",
-        "دشمن",
-        "آمریکایی",
-        "صهیونیستی",
-        "قرار"
-      ],
-      "tokens": [
-        "سپاه",
-        "مدرسه",
-        "شجره",
-        "طیبه",
-        "میناب",
-        "بار",
-        "هدف",
-        "حمله",
-        "دشمن",
-        "آمریکایی",
-        "صهیونیستی",
-        "قرار",
-        "گرفت",
-        "روابط",
-        "عمومی",
-        "نیروی",
-        "دریایی",
-        "پاسداران",
-        "انقلاب",
-        "اسلامی",
-        "اعلام",
-        "شلیک",
-        "پرتابه",
-        "داد",
-        "پاسدار",
-        "زنجانی",
-        "شهادت",
-        "رسید",
-        "زنجان",
-        "ایرنا",
-        "انصارالمهدی",
-        "استان",
-        "انتشار",
-        "اطلاعیه",
-        "یکی",
-        "پایگاه",
-        "امداد",
-        "نجات",
-        "جمعیت",
-        "هلال",
-        "احمر",
-        "سیستان",
-        "بلوچستان",
-        "زرآباد",
-        "مدیر",
-        "عامل",
-        "مجروح",
-        "شدن",
-        "امدادگران",
-        "نهاد",
-        "امدادی",
-        "شهرستان",
-        "ساحلی",
-        "واقع",
-        "جنوب",
-        "اثر",
-        "صهیونی",
-        "تایید",
-        "دشمنان",
-        "آغاز",
-        "سقوط",
-        "پایان",
-        "رقم",
-        "زدند",
-        "سخنگوی",
-        "قرارگاه",
-        "مرکزی",
-        "خاتم",
-        "الانبیا",
-        "پیامی",
-        "تصریح",
-        "تجاوز",
-        "مجدد",
-        "ترامپ",
-        "۱۵۹",
-        "ایران",
-        "کردیم",
-        "رئیس",
-        "جمهور",
-        "آمریکا",
-        "مدعی",
-        "جریان",
-        "حملات",
-        "اخیر",
-        "صهیوآمریکایی",
-        "مورد",
-        "داده",
-        "اند",
-        "پهپادی",
-        "سفارت",
-        "ریاض",
-        "تهران",
-        "خبرگزاری",
-        "فرانسه",
-        "نقل",
-        "منابع",
-        "دیپلماتیک",
-        "غربی",
-        "پایتخت",
-        "عربستان",
-        "گرفته",
-        "شهید",
-        "متجاوزان",
-        "نقطه",
-        "اطراف",
-        "خرمشهر",
-        "شهر",
-        "نفر",
-        "تجمع",
-        "تبریز",
-        "محکومیت",
-        "مردمی",
-        "رژیم",
-        "کشورمان",
-        "صبح",
-        "۱۴۰۵",
-        "حضور",
-        "اقشار",
-        "مختلف",
-        "برگزار",
-        "اهواز",
-        "بیرجند"
-      ],
-      "firstSeenAt": "2027-01-02T08:18:07.230Z",
-      "lastSeenAt": "2027-01-02T10:55:02.719Z",
-      "candidates": [
-        {
-          "sourceId": "isna",
-          "sourceName": "ایسنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "سپاه: مدرسه شجره طیبه میناب بار دیگر هدف حمله دشمن آمریکایی ـ صهیونیستی قرار گرفت",
-          "link": "https://www.isna.ir/news/1405101207209/%D8%B3%D9%BE%D8%A7%D9%87-%D9%85%D8%AF%D8%B1%D8%B3%D9%87-%D8%B4%D8%AC%D8%B1%D9%87-%D8%B7%DB%8C%D8%A8%D9%87-%D9%85%DB%8C%D9%86%D8%A7%D8%A8-%D8%A8%D8%A7%D8%B1-%D8%AF%DB%8C%DA%AF%D8%B1-%D9%87%D8%AF%D9%81-%D8%AD%D9%85%D9%84%D9%87-%D8%AF%D8%B4%D9%85%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C",
-          "canonical": "https://www.isna.ir/news/1405101207209/%D8%B3%D9%BE%D8%A7%D9%87-%D9%85%D8%AF%D8%B1%D8%B3%D9%87-%D8%B4%D8%AC%D8%B1%D9%87-%D8%B7%DB%8C%D8%A8%D9%87-%D9%85%DB%8C%D9%86%D8%A7%D8%A8-%D8%A8%D8%A7%D8%B1-%D8%AF%DB%8C%DA%AF%D8%B1-%D9%87%D8%AF%D9%81-%D8%AD%D9%85%D9%84%D9%87-%D8%AF%D8%B4%D9%85%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C",
-          "published": "Sat, 02 Jan 2027 08:15:41 GMT",
-          "summary": "روابط‌عمومی نیروی دریایی سپاه پاسداران انقلاب اسلامی اعلام کرد: ساعت ۹:۵۰ امروز، دشمن آمریکایی ـ صهیونیستی با شلیک دو پرتابه، بار دیگر مدرسه شجره طیبه میناب را هدف قرار داد.",
-          "keys": [
-            "url:287f5e378032c381",
-            "title:084211d6e8736f25"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "irna",
-          "sourceName": "ایرنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "پاسدار زنجانی در پی حمله آمریکایی - صهیونیستی به شهادت رسید",
-          "link": "https://www.irna.ir/news/86366019/%D9%BE%D8%A7%D8%B3%D8%AF%D8%A7%D8%B1-%D8%B2%D9%86%D8%AC%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%BE%DB%8C-%D8%AD%D9%85%D9%84%D9%87-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%A8%D9%87-%D8%B4%D9%87%D8%A7%D8%AF%D8%AA-%D8%B1%D8%B3%DB%8C%D8%AF",
-          "canonical": "https://www.irna.ir/news/86366019/%D9%BE%D8%A7%D8%B3%D8%AF%D8%A7%D8%B1-%D8%B2%D9%86%D8%AC%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%BE%DB%8C-%D8%AD%D9%85%D9%84%D9%87-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%A8%D9%87-%D8%B4%D9%87%D8%A7%D8%AF%D8%AA-%D8%B1%D8%B3%DB%8C%D8%AF",
-          "published": "Sat, 02 Jan 2027 08:14:32 GMT",
-          "summary": "زنجان - ایرنا - روابط عمومی سپاه انصارالمهدی (عج) استان زنجان با انتشار اطلاعیه‌ای، شهادت یکی از پاسداران این استان را در پی حمله آمریکایی - صهیونیستی اعلام کرد.",
-          "keys": [
-            "url:9813f68c184a2c37",
-            "title:58907f90ef29a465"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "isna",
-          "sourceName": "ایسنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "پایگاه امداد و نجات جمعیت هلال احمر سیستان و بلوچستان در زرآباد هدف حمله دشمن قرار گرفت",
-          "link": "https://www.isna.ir/news/1405101207204/%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%87-%D8%A7%D9%85%D8%AF%D8%A7%D8%AF-%D9%88-%D9%86%D8%AC%D8%A7%D8%AA-%D8%AC%D9%85%D8%B9%DB%8C%D8%AA-%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D8%AD%D9%85%D8%B1-%D8%B3%DB%8C%D8%B3%D8%AA%D8%A7%D9%86-%D9%88-%D8%A8%D9%84%D9%88%DA%86%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B2%D8%B1%D8%A2%D8%A8%D8%A7%D8%AF",
-          "canonical": "https://www.isna.ir/news/1405101207204/%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%87-%D8%A7%D9%85%D8%AF%D8%A7%D8%AF-%D9%88-%D9%86%D8%AC%D8%A7%D8%AA-%D8%AC%D9%85%D8%B9%DB%8C%D8%AA-%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D8%AD%D9%85%D8%B1-%D8%B3%DB%8C%D8%B3%D8%AA%D8%A7%D9%86-%D9%88-%D8%A8%D9%84%D9%88%DA%86%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B2%D8%B1%D8%A2%D8%A8%D8%A7%D8%AF",
-          "published": "Sat, 02 Jan 2027 08:12:50 GMT",
-          "summary": "مدیر عامل جمعیت هلال احمر سیستان و بلوچستان مجروح شدن یکی از امدادگران این نهاد امدادی را در شهرستان ساحلی زرآباد واقع در جنوب استان بر اثر حمله دشمن آمریکایی - صهیونی تایید کرد.",
-          "keys": [
-            "url:f3e92a6b4b7955de",
-            "title:8075911185d32ad7"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "ilna",
-          "sourceName": "ایلنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "دشمنان آمریکایی و صهیونیستی آغاز سقوط و پایان خود را رقم زدند",
-          "link": "https://www.ilna.ir/fa/tiny/news-1887913",
-          "canonical": "https://www.ilna.ir/fa/tiny/news-1887913",
-          "published": "Sat, 02 Jan 2027 07:55:32 +0000",
-          "summary": "سخنگوی قرارگاه مرکزی خاتم الانبیا (ص) در پیامی تصریح کرد: دشمنان آمریکایی و صهیونیستی با تجاوز مجدد، آغاز سقوط و پایان خود را رقم زدند.",
-          "keys": [
-            "url:b1b66c6bdd8a44ec",
-            "title:448da74a5af263be"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "ilna",
-          "sourceName": "ایلنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "ترامپ: به ۱۵۹ هدف در ۲۷ استان ایران حمله کردیم",
-          "link": "https://www.ilna.ir/fa/tiny/news-1887966",
-          "canonical": "https://www.ilna.ir/fa/tiny/news-1887966",
-          "published": "Sat, 02 Jan 2027 08:59:31 +0000",
-          "summary": "رئیس‌جمهور آمریکا، مدعی شد در جریان حملات اخیر صهیوآمریکایی علیه ایران، ۱۵۹ هدف در ۲۷ استان مورد حمله قرار داده‌اند.",
-          "keys": [
-            "url:054998a5e3201b4c",
-            "title:dfd634a2ad504b68"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "irna",
-          "sourceName": "ایرنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "حمله پهپادی به سفارت آمریکا در ریاض",
-          "link": "https://www.irna.ir/news/86366081/%D8%AD%D9%85%D9%84%D9%87-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF%DB%8C-%D8%A8%D9%87-%D8%B3%D9%81%D8%A7%D8%B1%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%B1%DB%8C%D8%A7%D8%B6",
-          "canonical": "https://www.irna.ir/news/86366081/%D8%AD%D9%85%D9%84%D9%87-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF%DB%8C-%D8%A8%D9%87-%D8%B3%D9%81%D8%A7%D8%B1%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%B1%DB%8C%D8%A7%D8%B6",
-          "published": "Sat, 02 Jan 2027 08:58:33 GMT",
-          "summary": "تهران - ایرنا - خبرگزاری فرانسه به نقل از منابع دیپلماتیک غربی اعلام کرد سفارت آمریکا در ریاض پایتخت عربستان، روز شنبه سه بار هدف حملات پهپادی قرار گرفته است.",
-          "keys": [
-            "url:df898c5144870e55",
-            "title:bdc5ba561689edcc"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "ilna",
-          "sourceName": "ایلنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "یک شهید و ۷ مجروح در حمله متجاوزان به نقطه‌ای در اطراف خرمشهر",
-          "link": "https://www.ilna.ir/fa/tiny/news-1887949",
-          "canonical": "https://www.ilna.ir/fa/tiny/news-1887949",
-          "published": "Sat, 02 Jan 2027 08:35:51 +0000",
-          "summary": "در حمله متجاوزان آمریکایی -صهیونی به نقطه‌ای در اطراف شهر خرمشهر یک نفر به شهادت رسید.",
-          "keys": [
-            "url:9d211ab7255e45fb",
-            "title:ef6aaa0e0da34284"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "irna",
-          "sourceName": "ایرنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "تجمع مردم تبریز در محکومیت حمله آمریکا به ایران",
-          "link": "https://www.irna.ir/photo/86366112/%D8%AA%D8%AC%D9%85%D8%B9-%D9%85%D8%B1%D8%AF%D9%85-%D8%AA%D8%A8%D8%B1%DB%8C%D8%B2-%D8%AF%D8%B1-%D9%85%D8%AD%DA%A9%D9%88%D9%85%DB%8C%D8%AA-%D8%AD%D9%85%D9%84%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
-          "canonical": "https://www.irna.ir/photo/86366112/%D8%AA%D8%AC%D9%85%D8%B9-%D9%85%D8%B1%D8%AF%D9%85-%D8%AA%D8%A8%D8%B1%DB%8C%D8%B2-%D8%AF%D8%B1-%D9%85%D8%AD%DA%A9%D9%88%D9%85%DB%8C%D8%AA-%D8%AD%D9%85%D9%84%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
-          "published": "Sat, 02 Jan 2027 10:53:41 GMT",
-          "summary": "تجمع مردمی در محکومیت حمله آمریکا و رژیم صهیونیستی به کشورمان، صبح شنبه (۱۲ دی ۱۴۰۵) با حضور اقشار مختلف مردم تبریز برگزار شد.",
-          "keys": [
-            "url:6384de04ee2c64fe",
-            "title:d273234ca8e577d8"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "irna",
-          "sourceName": "ایرنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "تجمع مردم اهواز در محکومیت حمله آمریکا به ایران",
-          "link": "https://www.irna.ir/photo/86366066/%D8%AA%D8%AC%D9%85%D8%B9-%D9%85%D8%B1%D8%AF%D9%85-%D8%A7%D9%87%D9%88%D8%A7%D8%B2-%D8%AF%D8%B1-%D9%85%D8%AD%DA%A9%D9%88%D9%85%DB%8C%D8%AA-%D8%AD%D9%85%D9%84%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
-          "canonical": "https://www.irna.ir/photo/86366066/%D8%AA%D8%AC%D9%85%D8%B9-%D9%85%D8%B1%D8%AF%D9%85-%D8%A7%D9%87%D9%88%D8%A7%D8%B2-%D8%AF%D8%B1-%D9%85%D8%AD%DA%A9%D9%88%D9%85%DB%8C%D8%AA-%D8%AD%D9%85%D9%84%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
-          "published": "Sat, 02 Jan 2027 10:51:11 GMT",
-          "summary": "تجمع مردمی در محکومیت حمله آمریکا و رژیم صهیونیستی به کشورمان، صبح شنبه (۱۲ دی ۱۴۰۵) با حضور اقشار مختلف مردم اهواز برگزار شد.",
-          "keys": [
-            "url:f2843f6a9b47d782",
-            "title:8f0fc621e863ef1d"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "irna",
-          "sourceName": "ایرنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "تجمع مردم بیرجند در محکومیت حمله آمریکا به ایران",
-          "link": "https://www.irna.ir/photo/86366063/%D8%AA%D8%AC%D9%85%D8%B9-%D9%85%D8%B1%D8%AF%D9%85-%D8%A8%DB%8C%D8%B1%D8%AC%D9%86%D8%AF-%D8%AF%D8%B1-%D9%85%D8%AD%DA%A9%D9%88%D9%85%DB%8C%D8%AA-%D8%AD%D9%85%D9%84%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
-          "canonical": "https://www.irna.ir/photo/86366063/%D8%AA%D8%AC%D9%85%D8%B9-%D9%85%D8%B1%D8%AF%D9%85-%D8%A8%DB%8C%D8%B1%D8%AC%D9%86%D8%AF-%D8%AF%D8%B1-%D9%85%D8%AD%DA%A9%D9%88%D9%85%DB%8C%D8%AA-%D8%AD%D9%85%D9%84%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
-          "published": "Sat, 02 Jan 2027 10:49:49 GMT",
-          "summary": "تجمع مردمی در محکومیت حمله آمریکا و رژیم صهیونیستی به کشورمان، صبح شنبه (۱۲ دی ۱۴۰۵) با حضور اقشار مختلف مردم بیرجند برگزار شد.",
-          "keys": [
-            "url:22480ccb62aec5c9",
-            "title:e8ec12cc8609b875"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        }
-      ]
-    },
     {
       "id": "urgent-b0e8949e96d17213",
       "seed": [
@@ -4884,10 +4869,98 @@
         "تخریب",
         "آوارگی",
         "افزایش",
-        "داده"
+        "داده",
+        "خبرهای",
+        "کوتاه",
+        "فارس",
+        "خدمت",
+        "رسانی",
+        "ناوگان",
+        "حمل",
+        "ونقل",
+        "عمومی",
+        "شیراز",
+        "تشکیل",
+        "ستاد",
+        "رسانه",
+        "ایرنا",
+        "توقیف",
+        "دستگاه",
+        "لودر",
+        "اتهام",
+        "تصرف",
+        "اراضی",
+        "ملی",
+        "حفاظت",
+        "ارژن",
+        "پریشان",
+        "محکومیت",
+        "واحد",
+        "تولیدی",
+        "کربنات",
+        "سدیم",
+        "فیروزآباد",
+        "اعلام",
+        "آمادگی",
+        "دانشگاه",
+        "علوم",
+        "پزشکی",
+        "مدیریت",
+        "دعوت",
+        "شورای",
+        "عالی",
+        "هیئات",
+        "مذهبی",
+        "حضور",
+        "میدانی",
+        "کمک",
+        "تحمیلی",
+        "سوم",
+        "استان",
+        "بیانیه",
+        "ضمن",
+        "اخیر",
+        "خواست",
+        "تجمعات",
+        "فعال",
+        "سازی",
+        "مواکب",
+        "تقویت",
+        "برنامه",
+        "معنوی",
+        "رجب",
+        "شعبان",
+        "کنار",
+        "نیروهای",
+        "نظامی",
+        "داشته",
+        "باشند",
+        "بازدید",
+        "رئیس",
+        "دادگستری",
+        "تهران",
+        "مجتمع",
+        "قضایی",
+        "تأکید",
+        "وقفه",
+        "سایه",
+        "تاکید",
+        "باید",
+        "روحیه",
+        "جهادی",
+        "پاسخگویی",
+        "برابر",
+        "ملت",
+        "مبعوث",
+        "اند",
+        "دقت",
+        "سرعتی",
+        "سابقه",
+        "انجام",
+        "دهد"
       ],
       "firstSeenAt": "2027-01-02T09:01:52.865Z",
-      "lastSeenAt": "2027-01-02T10:55:02.719Z",
+      "lastSeenAt": "2027-01-02T11:25:42.168Z",
       "candidates": [
         {
           "sourceId": "ilna",
@@ -4927,6 +5000,323 @@
           "sourceCategories": [
             "iran",
             "economy"
+          ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "خبرهای کوتاه فارس؛ از تداوم خدمت‌رسانی ناوگان حمل ونقل عمومی شیراز تا تشکیل ستاد رسانه جنگ",
+          "link": "https://www.irna.ir/news/86366334/%D8%AE%D8%A8%D8%B1%D9%87%D8%A7%DB%8C-%DA%A9%D9%88%D8%AA%D8%A7%D9%87-%D9%81%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B2-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%AE%D8%AF%D9%85%D8%AA-%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D9%86%D8%A7%D9%88%DA%AF%D8%A7%D9%86-%D8%AD%D9%85%D9%84-%D9%88%D9%86%D9%82%D9%84-%D8%B9%D9%85%D9%88%D9%85%DB%8C",
+          "canonical": "https://www.irna.ir/news/86366334/%D8%AE%D8%A8%D8%B1%D9%87%D8%A7%DB%8C-%DA%A9%D9%88%D8%AA%D8%A7%D9%87-%D9%81%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B2-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%AE%D8%AF%D9%85%D8%AA-%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D9%86%D8%A7%D9%88%DA%AF%D8%A7%D9%86-%D8%AD%D9%85%D9%84-%D9%88%D9%86%D9%82%D9%84-%D8%B9%D9%85%D9%88%D9%85%DB%8C",
+          "published": "Sat, 02 Jan 2027 11:23:56 GMT",
+          "summary": "شیراز- ایرنا - توقیف یک دستگاه لودر به اتهام تصرف اراضی ملی در منطقه حفاظت‌شده ارژن و پریشان، محکومیت حمله به واحد تولیدی کربنات سدیم فیروزآباد، اعلام آمادگی دانشگاه علوم پزشکی شیراز برای مدیریت بحران، تداوم خدمت‌رسانی ناوگان حمل و نقل شهری شیراز، انتصاب مسئول کمیته کودک و نوجوان دهه فجر و تشکیل ستاد متمرکز رسانه جنگ در استان، از خبرهای کوتاه فارس در روز شنبه ۱۲ دی‌ماه بود.",
+          "keys": [
+            "url:76111e39dcd62f94",
+            "title:29d8601030d1499c"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "isna",
+          "sourceName": "ایسنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "دعوت شورای عالی هیئات مذهبی فارس به حضور میدانی و کمک‌رسانی در پی جنگ تحمیلی سوم",
+          "link": "https://www.isna.ir/news/1405101207489/%D8%AF%D8%B9%D9%88%D8%AA-%D8%B4%D9%88%D8%B1%D8%A7%DB%8C-%D8%B9%D8%A7%D9%84%DB%8C-%D9%87%DB%8C%D8%A6%D8%A7%D8%AA-%D9%85%D8%B0%D9%87%D8%A8%DB%8C-%D9%81%D8%A7%D8%B1%D8%B3-%D8%A8%D9%87-%D8%AD%D8%B6%D9%88%D8%B1-%D9%85%DB%8C%D8%AF%D8%A7%D9%86%DB%8C-%D9%88-%DA%A9%D9%85%DA%A9-%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1",
+          "canonical": "https://www.isna.ir/news/1405101207489/%D8%AF%D8%B9%D9%88%D8%AA-%D8%B4%D9%88%D8%B1%D8%A7%DB%8C-%D8%B9%D8%A7%D9%84%DB%8C-%D9%87%DB%8C%D8%A6%D8%A7%D8%AA-%D9%85%D8%B0%D9%87%D8%A8%DB%8C-%D9%81%D8%A7%D8%B1%D8%B3-%D8%A8%D9%87-%D8%AD%D8%B6%D9%88%D8%B1-%D9%85%DB%8C%D8%AF%D8%A7%D9%86%DB%8C-%D9%88-%DA%A9%D9%85%DA%A9-%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1",
+          "published": "Sat, 02 Jan 2027 11:25:31 GMT",
+          "summary": "شورای عالی هیئات مذهبی استان فارس در بیانیه‌ای ضمن محکومیت حملات اخیر به کشور، از هیئات مذهبی خواست با تداوم تجمعات میدانی، فعال‌سازی مواکب و تقویت برنامه‌های معنوی ماه‌های رجب و شعبان، در کنار مردم و نیروهای نظامی و امنیتی حضور داشته باشند.",
+          "keys": [
+            "url:e7a5a7a3a1f5a432",
+            "title:79cfebf32b7d72cd"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "بازدید رئیس دادگستری تهران از مجتمع‌های قضایی/تأکید بر خدمت‌رسانی بی‌وقفه در سایه جنگ",
+          "link": "https://www.irna.ir/news/86366366/%D8%A8%D8%A7%D8%B2%D8%AF%DB%8C%D8%AF-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AF%D8%A7%D8%AF%DA%AF%D8%B3%D8%AA%D8%B1%DB%8C-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A7%D8%B2-%D9%85%D8%AC%D8%AA%D9%85%D8%B9-%D9%87%D8%A7%DB%8C-%D9%82%D8%B6%D8%A7%DB%8C%DB%8C-%D8%AA%D8%A3%DA%A9%DB%8C%D8%AF-%D8%A8%D8%B1-%D8%AE%D8%AF%D9%85%D8%AA-%D8%B1%D8%B3%D8%A7%D9%86%DB%8C",
+          "canonical": "https://www.irna.ir/news/86366366/%D8%A8%D8%A7%D8%B2%D8%AF%DB%8C%D8%AF-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AF%D8%A7%D8%AF%DA%AF%D8%B3%D8%AA%D8%B1%DB%8C-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A7%D8%B2-%D9%85%D8%AC%D8%AA%D9%85%D8%B9-%D9%87%D8%A7%DB%8C-%D9%82%D8%B6%D8%A7%DB%8C%DB%8C-%D8%AA%D8%A3%DA%A9%DB%8C%D8%AF-%D8%A8%D8%B1-%D8%AE%D8%AF%D9%85%D8%AA-%D8%B1%D8%B3%D8%A7%D9%86%DB%8C",
+          "published": "Sat, 02 Jan 2027 11:21:14 GMT",
+          "summary": "تهران- ایرنا- رئیس کل دادگستری استان تهران در بازدید از مجتمع‌های قضایی با تاکید بر خدمت‌رسانی بی‌وقفه در سایه جنگ تحمیلی، گفت: دستگاه قضایی باید با روحیه جهادی، پاسخگویی خود را در برابر ملت که مبعوث شده‌اند، با دقت و سرعتی بی‌سابقه انجام دهد.",
+          "keys": [
+            "url:534e0f3d3969c9df",
+            "title:978dc7843f9b2103"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "ilna",
+          "sourceName": "ایلنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "تأکید بر خدمت‌رسانی بی‌وقفه در سایه جنگ تحمیلی",
+          "link": "https://www.ilna.ir/fa/tiny/news-1888077",
+          "canonical": "https://www.ilna.ir/fa/tiny/news-1888077",
+          "published": "Sat, 02 Jan 2027 11:14:27 +0000",
+          "summary": "​رئیس کل دادگستری استان تهران در بازدید از مجتمع‌های قضایی گفت:دستگاه قضایی باید با روحیه جهادی، پاسخگویی خود را در برابر ملت که مبعوث شده‌اند، با دقت و سرعتی بی‌سابقه انجام دهد.",
+          "keys": [
+            "url:cc160cb6b8c380f0",
+            "title:6ebf20e119fbeee0"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-98c96b0d7bd500fa",
+      "seed": [
+        "fire",
+        "breaks",
+        "embassy",
+        "riyadh",
+        "following",
+        "iranian",
+        "strike",
+        "img",
+        "align",
+        "right",
+        "src",
+        "https"
+      ],
+      "tokens": [
+        "fire",
+        "breaks",
+        "embassy",
+        "riyadh",
+        "following",
+        "iranian",
+        "strike",
+        "img",
+        "align",
+        "right",
+        "src",
+        "https",
+        "images",
+        "jpost",
+        "com",
+        "image",
+        "upload",
+        "auto",
+        "lossy",
+        "fill",
+        "faces",
+        "center",
+        "alt",
+        "headquarters",
+        "pictured",
+        "march",
+        "hit",
+        "drone",
+        "strikes",
+        "earlier",
+        "photo",
+        "credit",
+        "afp",
+        "via",
+        "getty",
+        "title",
+        "according",
+        "person",
+        "area",
+        "heard",
+        "idf",
+        "targets",
+        "iran",
+        "natanz",
+        "uranium",
+        "enrichment",
+        "facility",
+        "renewed",
+        "military",
+        "offensive",
+        "satellite",
+        "view",
+        "shows",
+        "tunnel",
+        "entrances",
+        "pickaxe",
+        "mountain",
+        "nuclear",
+        "near",
+        "june",
+        "vantor",
+        "handout",
+        "zohran",
+        "mamdani",
+        "criticizes",
+        "asian",
+        "european",
+        "leaders",
+        "call",
+        "diplomacy",
+        "york",
+        "city",
+        "mayor",
+        "speaks",
+        "funeral",
+        "jie",
+        "jacky",
+        "cai",
+        "liang",
+        "wan",
+        "shou",
+        "home",
+        "december",
+        "pezeshkian",
+        "vows",
+        "crushing",
+        "response",
+        "israeli",
+        "made",
+        "available",
+        "presidential",
+        "office",
+        "president",
+        "masoud",
+        "attending",
+        "press",
+        "conference",
+        "capital",
+        "tehran",
+        "august",
+        "cuba",
+        "offer",
+        "defiance",
+        "revolution",
+        "turns",
+        "fidel",
+        "castro",
+        "heirs",
+        "won",
+        "betray",
+        "legacy",
+        "even",
+        "pressure",
+        "northern",
+        "neighbor"
+      ],
+      "firstSeenAt": "2027-01-02T10:55:02.719Z",
+      "lastSeenAt": "2027-01-02T11:25:42.168Z",
+      "candidates": [
+        {
+          "sourceId": "jpost",
+          "sourceName": "Jerusalem Post",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Fire breaks out in US Embassy in Riyadh following Iranian strike - report",
+          "link": "https://www.jpost.com/middle-east/article-920103",
+          "canonical": "https://www.jpost.com/middle-east/article-920103",
+          "published": "Sat, 02 Jan 2027 09:07:48 GMT",
+          "summary": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2400,w_3600/753350' alt='The US embassy headquarters in Riyadh is pictured on March 3, 2026, after it was hit by drone strikes earlier (photo credit: AFP VIA GETTY IMAGES)' title='The US embassy headquarters in Riyadh is pictured on March 3, 2026, after it was hit by drone strikes earlier (photo credit: AFP VIA GETTY IMAGES)' /><br />According to the report, a person in the area said he heard three explosions and then saw smoke coming from the area of the embassy.<br />",
+          "keys": [
+            "url:9dca49a13206188c",
+            "title:13e222c77ba49a5e"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world",
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "jpost",
+          "sourceName": "Jerusalem Post",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "IDF targets Iran’s Natanz uranium enrichment facility in renewed military offensive",
+          "link": "https://www.jpost.com/middle-east/iran-news/article-920108",
+          "canonical": "https://www.jpost.com/middle-east/iran-news/article-920108",
+          "published": "Sat, 02 Jan 2027 11:16:35 GMT",
+          "summary": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/730746' alt='A satellite view shows tunnel entrances at Pickaxe Mountain, of the Natanz nuclear facility, near Natanz, Iran, June 30, 2026. (photo credit: VANTOR/HANDOUT VIA REUTERS)' title='A satellite view shows tunnel entrances at Pickaxe Mountain, of the Natanz nuclear facility, near Natanz, Iran, June 30, 2026. (photo credit: VANTOR/HANDOUT VIA REUTERS)' /><br />The military noted that because the facility was severely damaged in Operation Roaring Lion, the regime had reportedly been working to reconstruct the facility.<br />",
+          "keys": [
+            "url:12281056002bd75c",
+            "title:a6232d35fec0a120"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world",
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "jpost",
+          "sourceName": "Jerusalem Post",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Zohran Mamdani criticizes renewed Iran strikes as Asian, European leaders call for diplomacy",
+          "link": "https://www.jpost.com/international/article-920104",
+          "canonical": "https://www.jpost.com/international/article-920104",
+          "published": "Sat, 02 Jan 2027 10:44:42 GMT",
+          "summary": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753351' alt='New York City Mayor Zohran Mamdani (C) speaks at the funeral for Jie \"Jacky\" Cai Liang at Wan Shou Funeral Home on December 18, 2026 in the borough of Brooklyn, New York City. (photo credit: David Dee Delgado/Getty Images)' title='New York City Mayor Zohran Mamdani (C) speaks at the funeral for Jie \"Jacky\" Cai Liang at Wan Shou Funeral Home on December 18, 2026 in the borough of Brooklyn, New York City. (photo credit: David Dee Delgado/Getty Images)' /><br />Mamdani's reaction to Operation True Alliance followed that of several world leaders, some criticizing the renewed strikes while others expressed general concern.<br />",
+          "keys": [
+            "url:75ff478a7c3092ba",
+            "title:dcae47f729915c7b"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world",
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "jpost",
+          "sourceName": "Jerusalem Post",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Iran's Pezeshkian vows 'crushing' response to renewed US-Israeli strikes",
+          "link": "https://www.jpost.com/middle-east/iran-news/article-920100",
+          "canonical": "https://www.jpost.com/middle-east/iran-news/article-920100",
+          "published": "Sat, 02 Jan 2027 08:25:58 GMT",
+          "summary": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/733279' alt='A handout photo made available by the Iranian Presidential Office shows Iran's President Masoud Pezeshkian attending a press conference in the capital Tehran, on August 8, 2026. (photo credit: Iranian Presidential Office / AFP via Getty Images)' title='A handout photo made available by the Iranian Presidential Office shows Iran's President Masoud Pezeshkian attending a press conference in the capital Tehran, on August 8, 2026. (photo credit: Iranian Presidential Office / AFP via Getty Images)' /><br />Pezeshkian made no mention of Iranian Supreme Leader Mojtaba Khamenei or his whereabouts throughout his statement.<br />",
+          "keys": [
+            "url:32668f8e1821972b",
+            "title:7afd344ecfb8656b"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world",
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "wapo",
+          "sourceName": "Washington Post",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Cuba’s leaders offer defiance after U.S. strikes as revolution turns 68",
+          "link": "https://www.washingtonpost.com/world/2026/12/31/cuban-president-miguel-daz-canel-defiant-new-year-eve-message/",
+          "canonical": "https://www.washingtonpost.com/world/2026/12/31/cuban-president-miguel-daz-canel-defiant-new-year-eve-message",
+          "published": "Fri, 01 Jan 2027 00:07:00 +0000",
+          "summary": "Fidel Castro’s heirs say they won’t betray his legacy, even under pressure from their northern neighbor.",
+          "keys": [
+            "url:ad279e44a4d4307f",
+            "title:ad4f83e9485f57fa"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
           ]
         }
       ]
@@ -4974,10 +5364,46 @@
         "معمول",
         "کار",
         "ادامه",
-        "دهد"
+        "دهد",
+        "آتلانتیک",
+        "واشنگتن",
+        "بدون",
+        "ارائه",
+        "چشم",
+        "انداز",
+        "پیروزی",
+        "موج",
+        "آغاز",
+        "آمریکا",
+        "شامگاه",
+        "بزرگ",
+        "عملیات",
+        "مشترک",
+        "درگیری",
+        "گذشته",
+        "هوایی",
+        "موشکی",
+        "گسترده",
+        "انجام",
+        "دادند",
+        "نشریه",
+        "گزارشی",
+        "تحلیلی",
+        "تأکید",
+        "کاخ",
+        "سفید",
+        "آویو",
+        "هیچ",
+        "توضیح",
+        "روشنی",
+        "چرایی",
+        "متفاوت",
+        "بودن",
+        "نتیجه",
+        "نسبت"
       ],
       "firstSeenAt": "2027-01-02T10:55:02.719Z",
-      "lastSeenAt": "2027-01-02T10:55:02.719Z",
+      "lastSeenAt": "2027-01-02T11:25:42.168Z",
       "candidates": [
         {
           "sourceId": "irna",
@@ -4997,6 +5423,25 @@
           "sourceCategories": [
             "iran",
             "economy"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "آتلانتیک: واشنگتن بدون ارائه چشم‌انداز پیروزی، موج جدید حملات علیه ایران را آغاز کرد",
+          "link": "https://www.khabaronline.ir/tiny/news-2321842",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321842",
+          "published": "Sat, 02 Jan 2027 11:10:59 +0000",
+          "summary": "آمریکا و اسرائیل شامگاه جمعه در بزرگ‌ترین عملیات مشترک از زمان آغاز درگیری‌ها در سال گذشته، حملات هوایی و موشکی گسترده‌ای را علیه ایران انجام دادند. نشریه آتلانتیک در گزارشی تحلیلی تأکید کرد که کاخ سفید و تل‌آویو هیچ توضیح روشنی درباره چرایی متفاوت بودن نتیجه این حملات نسبت به گذشته ارائه نکرده‌اند.",
+          "keys": [
+            "url:e96f6ac84c579e41",
+            "title:187b628beeae9c4f"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
           ]
         }
       ]
@@ -5361,89 +5806,6 @@
       ]
     },
     {
-      "id": "urgent-98c96b0d7bd500fa",
-      "seed": [
-        "fire",
-        "breaks",
-        "embassy",
-        "riyadh",
-        "following",
-        "iranian",
-        "strike",
-        "img",
-        "align",
-        "right",
-        "src",
-        "https"
-      ],
-      "tokens": [
-        "fire",
-        "breaks",
-        "embassy",
-        "riyadh",
-        "following",
-        "iranian",
-        "strike",
-        "img",
-        "align",
-        "right",
-        "src",
-        "https",
-        "images",
-        "jpost",
-        "com",
-        "image",
-        "upload",
-        "auto",
-        "lossy",
-        "fill",
-        "faces",
-        "center",
-        "alt",
-        "headquarters",
-        "pictured",
-        "march",
-        "hit",
-        "drone",
-        "strikes",
-        "earlier",
-        "photo",
-        "credit",
-        "afp",
-        "via",
-        "getty",
-        "title",
-        "according",
-        "person",
-        "area",
-        "heard"
-      ],
-      "firstSeenAt": "2027-01-02T10:55:02.719Z",
-      "lastSeenAt": "2027-01-02T10:55:02.719Z",
-      "candidates": [
-        {
-          "sourceId": "jpost",
-          "sourceName": "Jerusalem Post",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Fire breaks out in US Embassy in Riyadh following Iranian strike - report",
-          "link": "https://www.jpost.com/middle-east/article-920103",
-          "canonical": "https://www.jpost.com/middle-east/article-920103",
-          "published": "Sat, 02 Jan 2027 09:07:48 GMT",
-          "summary": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2400,w_3600/753350' alt='The US embassy headquarters in Riyadh is pictured on March 3, 2026, after it was hit by drone strikes earlier (photo credit: AFP VIA GETTY IMAGES)' title='The US embassy headquarters in Riyadh is pictured on March 3, 2026, after it was hit by drone strikes earlier (photo credit: AFP VIA GETTY IMAGES)' /><br />According to the report, a person in the area said he heard three explosions and then saw smoke coming from the area of the embassy.<br />",
-          "keys": [
-            "url:9dca49a13206188c",
-            "title:13e222c77ba49a5e"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world",
-            "iran"
-          ]
-        }
-      ]
-    },
-    {
       "id": "urgent-c32d024f08932134",
       "seed": [
         "اعلام",
@@ -5544,7 +5906,7 @@
         "years"
       ],
       "firstSeenAt": "2027-01-02T07:29:48.361Z",
-      "lastSeenAt": "2027-01-02T10:55:02.719Z",
+      "lastSeenAt": "2027-01-02T11:25:42.168Z",
       "candidates": [
         {
           "sourceId": "bbc-world",
@@ -7079,10 +7441,42 @@
       "title": "🚨 حملات جدید آمریکا و اسرائیل به ایران آغاز شد",
       "text": "🚨 حملات جدید آمریکا و اسرائیل به ایران آغاز شد As US, Israel resume strikes on Iran, what happens next?",
       "slot": "2027-01-02T14:20"
+    },
+    {
+      "tokens": [
+        "کثافتیه",
+        "ساختیم",
+        "همش",
+        "داره",
+        "تکراری",
+        "میده"
+      ],
+      "at": "2027-01-02T10:59:53.000Z",
+      "title": "این چه کثافتیه ساختیم همش داره تکراری میده",
+      "text": "این چه کثافتیه ساختیم همش داره تکراری میده",
+      "slot": "manual"
+    },
+    {
+      "tokens": [
+        "مقامات",
+        "رسمی",
+        "حمله",
+        "پالایشگاه",
+        "آبادان",
+        "تکذیب",
+        "موشکی",
+        "دشمن",
+        "صهیونیستی",
+        "آمریکایی"
+      ],
+      "at": "2027-01-02T11:27:12.085Z",
+      "title": "🚨 مقامات رسمی حمله به پالایشگاه آبادان را تکذیب کردند",
+      "text": "🚨 مقامات رسمی حمله به پالایشگاه آبادان را تکذیب کردند تکذیب خبر حمله موشکی دشمن صهیونیستی-آمریکایی به پالایشگاه آبادان",
+      "slot": "2027-01-02T14:50"
     }
   ],
   "lastCardDate": "2027-01-02",
-  "telegramOffset": 540169696,
+  "telegramOffset": 540169698,
   "manualPosts": [
     {
       "messageId": 163,
@@ -7258,7 +7652,20 @@
         "تیترش"
       ],
       "text": "خبر پوک و بی معنی خب تیتر داره میگه چه کارهایی انجام ندید بعد تو کل متن هیچ آورده ای نداره در مورد تیترش"
+    },
+    {
+      "messageId": 191,
+      "at": "2027-01-02T10:59:53.000Z",
+      "tokens": [
+        "کثافتیه",
+        "ساختیم",
+        "همش",
+        "داره",
+        "تکراری",
+        "میده"
+      ],
+      "text": "این چه کثافتیه ساختیم همش داره تکراری میده"
     }
   ],
-  "lastTickAt": "2027-01-02T10:55:02.719Z"
+  "lastTickAt": "2027-01-02T11:25:42.168Z"
 }
