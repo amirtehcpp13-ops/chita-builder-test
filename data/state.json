@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T23:52:35.902Z",
+  "updatedAt": "2027-01-02T00:00:58.331Z",
   "seen": {
     "url:8b597615cac09df4": {
       "at": "2027-01-01T23:26:51.703Z",
@@ -168,12 +168,12 @@
       "title": "Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off'"
     },
     "url:d99f57679f673f96": {
-      "at": "2027-01-01T23:26:51.703Z",
+      "at": "2027-01-02T00:00:12.081Z",
       "sourceId": "nytimes-world",
       "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve"
     },
     "title:be63f962591f9112": {
-      "at": "2027-01-01T23:26:51.703Z",
+      "at": "2027-01-02T00:00:12.081Z",
       "sourceId": "nytimes-world",
       "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve"
     },
@@ -243,22 +243,22 @@
       "title": "Mojtaba Khamenei targeted in Mashhad as US, Israeli joint strikes rock Iran"
     },
     "url:0929f1c417952dd2": {
-      "at": "2027-01-01T23:34:01.294Z",
+      "at": "2027-01-02T00:00:12.081Z",
       "sourceId": "fox-news",
       "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran"
     },
     "title:e9bfb2e09713c236": {
-      "at": "2027-01-01T23:34:01.294Z",
+      "at": "2027-01-02T00:00:12.081Z",
       "sourceId": "fox-news",
       "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran"
     },
     "url:fb352b0e8733a38c": {
-      "at": "2027-01-01T23:34:01.294Z",
+      "at": "2027-01-02T00:00:12.081Z",
       "sourceId": "nytimes-world",
       "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes"
     },
     "title:f5bc6eb83270d1fc": {
-      "at": "2027-01-01T23:34:01.294Z",
+      "at": "2027-01-02T00:00:12.081Z",
       "sourceId": "nytimes-world",
       "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes"
     },
@@ -431,6 +431,36 @@
       "at": "2027-01-01T23:51:52.779Z",
       "sourceId": "france24",
       "title": "France hit with travel disruptions as Storm Eric leaves half a million without power"
+    },
+    "url:e93500732302cb4a": {
+      "at": "2027-01-02T00:00:12.081Z",
+      "sourceId": "axios",
+      "title": "Trump threatens Iran obliteration as war reignites"
+    },
+    "title:59d73162b3fee616": {
+      "at": "2027-01-02T00:00:12.081Z",
+      "sourceId": "axios",
+      "title": "Trump threatens Iran obliteration as war reignites"
+    },
+    "url:8b6409cd28f6b573": {
+      "at": "2027-01-02T00:00:12.081Z",
+      "sourceId": "jpost",
+      "title": "Iran's Rezaei threatens 'unprecedented global economic crisis' if attacked"
+    },
+    "title:c9d0338be330a445": {
+      "at": "2027-01-02T00:00:12.081Z",
+      "sourceId": "jpost",
+      "title": "Iran's Rezaei threatens 'unprecedented global economic crisis' if attacked"
+    },
+    "url:d92558d1e28058db": {
+      "at": "2027-01-02T00:00:12.081Z",
+      "sourceId": "khabaronline",
+      "title": "تصاویری از حضور شبانه مردم در میدان شهدا پس از حمله آمریکا و اسرائیل"
+    },
+    "title:5d5ddc846aaed363": {
+      "at": "2027-01-02T00:00:12.081Z",
+      "sourceId": "khabaronline",
+      "title": "تصاویری از حضور شبانه مردم در میدان شهدا پس از حمله آمریکا و اسرائیل"
     }
   },
   "slots": {
@@ -449,6 +479,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2027-01-01T23:52:35.902Z"
+    },
+    "2027-01-02T03:30": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2027-01-02T00:00:58.331Z"
     }
   },
   "published": [
@@ -1995,261 +2030,34 @@
       "method": "sendPhoto",
       "slot": "2027-01-02T03:20",
       "at": "2027-01-01T23:52:35.890Z"
+    },
+    {
+      "title": "🚨 آمریکا حملات نظامی جدیدی را علیه ایران آغاز کرد",
+      "category": "world",
+      "post_type": "breaking",
+      "importance": 5,
+      "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/04/us-strait-of-hormuz.jpg",
+      "source_url": "https://www.foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran",
+      "sourceId": "fox-news",
+      "sourceName": "Fox News World",
+      "origin": "foreign",
+      "lang": "en",
+      "dedupe_key": "us-iran-military-strikes-2027",
+      "sourceTitle": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran",
+      "sourcePublished": "Fri, 01 Jan 2027 17:59:50 -0500",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "urgent": true,
+      "messageId": 150,
+      "method": "sendPhoto",
+      "slot": "2027-01-02T03:30",
+      "at": "2027-01-02T00:00:58.315Z"
     }
   ],
   "urgentPending": [
-    {
-      "id": "urgent-45c8567b13ca0f1a",
-      "seed": [
-        "attacks",
-        "bring",
-        "war",
-        "home",
-        "saudi",
-        "arabia",
-        "capital",
-        "stirring",
-        "fear",
-        "resolve",
-        "missile",
-        "drone"
-      ],
-      "tokens": [
-        "attacks",
-        "bring",
-        "war",
-        "home",
-        "saudi",
-        "arabia",
-        "capital",
-        "stirring",
-        "fear",
-        "resolve",
-        "missile",
-        "drone",
-        "houthi",
-        "militia",
-        "yemen",
-        "killed",
-        "wounded",
-        "dozens",
-        "people",
-        "riyadh",
-        "left",
-        "scars",
-        "towers",
-        "life",
-        "necessity",
-        "goes",
-        "launches",
-        "strikes",
-        "iran",
-        "trump",
-        "eisenkot",
-        "talks",
-        "escalating",
-        "pressure",
-        "tehran",
-        "donald",
-        "ordered",
-        "days",
-        "hosting",
-        "israeli",
-        "prime",
-        "minister",
-        "gadi",
-        "warned",
-        "chemical",
-        "weapons",
-        "use",
-        "exact",
-        "price",
-        "host",
-        "regional",
-        "powers",
-        "weighs",
-        "iranian",
-        "foreign",
-        "ministry",
-        "meet",
-        "officials",
-        "egypt",
-        "pakistan",
-        "qatar",
-        "turkey",
-        "president",
-        "considers",
-        "renewing",
-        "months",
-        "stalemate",
-        "threatens",
-        "obliteration",
-        "reignites",
-        "href",
-        "https",
-        "www",
-        "axios",
-        "com",
-        "politics",
-        "policy",
-        "target",
-        "blank",
-        "confirmed",
-        "truth",
-        "social",
-        "post",
-        "major",
-        "combat",
-        "struck",
-        "aerial",
-        "attack",
-        "obliterate",
-        "energy",
-        "infrastructure",
-        "retaliates",
-        "strong",
-        "big",
-        "picture",
-        "telling",
-        "thursday",
-        "decision",
-        "rezaei",
-        "unprecedented",
-        "global",
-        "economic",
-        "crisis",
-        "attacked",
-        "img",
-        "align",
-        "right",
-        "src",
-        "images",
-        "jpost",
-        "image",
-        "upload",
-        "auto",
-        "lossy",
-        "fill",
-        "faces",
-        "center",
-        "alt",
-        "supreme",
-        "national",
-        "security",
-        "council",
-        "secretary",
-        "mohsen",
-        "interview",
-        "cnn",
-        "broadcast",
-        "november",
-        "photo",
-        "credit",
-        "screenshot",
-        "title",
-        "friday"
-      ],
-      "firstSeenAt": "2027-01-01T23:26:51.703Z",
-      "lastSeenAt": "2027-01-01T23:51:52.779Z",
-      "candidates": [
-        {
-          "sourceId": "nytimes-world",
-          "sourceName": "New York Times World",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
-          "link": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
-          "canonical": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
-          "published": "Fri, 01 Jan 2027 10:08:46 +0000",
-          "summary": "Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.",
-          "keys": [
-            "url:d99f57679f673f96",
-            "title:be63f962591f9112"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        },
-        {
-          "sourceId": "fox-news",
-          "sourceName": "Fox News World",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran",
-          "link": "https://www.foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran",
-          "canonical": "https://www.foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran",
-          "published": "Fri, 01 Jan 2027 17:59:50 -0500",
-          "summary": "Donald Trump ordered new strikes on Iran days after hosting Israeli Prime Minister Gadi Eisenkot, who warned chemical weapons use would exact a price.",
-          "keys": [
-            "url:0929f1c417952dd2",
-            "title:e9bfb2e09713c236"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        },
-        {
-          "sourceId": "nytimes-world",
-          "sourceName": "New York Times World",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-          "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-          "canonical": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-          "published": "Fri, 01 Jan 2027 20:11:27 +0000",
-          "summary": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
-          "keys": [
-            "url:fb352b0e8733a38c",
-            "title:f5bc6eb83270d1fc"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        },
-        {
-          "sourceId": "axios",
-          "sourceName": "Axios",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Trump threatens Iran obliteration as war reignites",
-          "link": "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
-          "canonical": "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
-          "published": "Fri, 01 Jan 2027 23:47:16 +0000",
-          "summary": "<p>President <a href=\"https://www.axios.com/politics-policy/donald-trump\" target=\"_blank\">Trump</a> confirmed in a Truth Social post that the <a href=\"https://www.axios.com/2027/01/01/us-strikes-iran-major-combat\" target=\"_blank\">U.S. struck Iran</a> in a New Year's Day \"missile, aerial, and drone attack,\" warning that the U.S. will obliterate energy and infrastructure if Tehran retaliates.</p><p><strong>The big picture: </strong>After telling Axios Thursday that he <a href=\"https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision\" target=\"_blank\">wasn't sure</a> if he'd relaunch major strikes against Iran, Trump now seems set on ramping up U.S. firepower to eradicate what he called the \"cancer\" of the Islamic Revolutionary Guard Corps.</p><hr><p><strong>Driving the news: </strong>\"Diplomacy was given a chance, MANY TIMES over,\" he <a href=\"https://truthsocial.com/%40realDonaldTrump/posts/117889134011222781\" target=\"_blank\">wrote</a>. \"The 'Supreme Leader' and IRGC squandered the many attempts at negotiating a fair and equitable agreement, in addition to breaking numerous commitments along the way.\"</p><p><em>Editor's note: This is a breaking news story and will be updated.</em></p>",
-          "keys": [
-            "url:e93500732302cb4a",
-            "title:59d73162b3fee616"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        },
-        {
-          "sourceId": "jpost",
-          "sourceName": "Jerusalem Post",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Iran's Rezaei threatens 'unprecedented global economic crisis' if attacked",
-          "link": "https://www.jpost.com/middle-east/iran-news/article-920065",
-          "canonical": "https://www.jpost.com/middle-east/iran-news/article-920065",
-          "published": "Fri, 01 Jan 2027 21:47:00 GMT",
-          "summary": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_484,w_860/748519' alt='Iranian Supreme National Security Council Secretary Mohsen Rezaei in an interview with CNN, broadcast November 30, 2026. (photo credit: Screenshot/CNN)' title='Iranian Supreme National Security Council Secretary Mohsen Rezaei in an interview with CNN, broadcast November 30, 2026. (photo credit: Screenshot/CNN)' /><br />Also on Friday, reports from Iraq said that US military jets were seen in Iraqi airspace, according to KAN News, while Syrian media reported Israeli warplanes in the the country's skies.<br />",
-          "keys": [
-            "url:8b6409cd28f6b573",
-            "title:c9d0338be330a445"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world",
-            "iran"
-          ]
-        }
-      ]
-    },
     {
       "id": "urgent-9bee15a680c20612",
       "seed": [
@@ -2300,10 +2108,55 @@
         "شهرستان",
         "های",
         "ملایر",
-        "کبودرآهنگ"
+        "کبودرآهنگ",
+        "آغاز",
+        "موج",
+        "اول",
+        "منافع",
+        "پایگاه",
+        "صهیونی",
+        "ایران",
+        "صداوسیما",
+        "شلیک",
+        "سوی",
+        "نیروهای",
+        "مسلح",
+        "سمت",
+        "اهداف",
+        "طبق",
+        "صدا",
+        "سیما",
+        "دقایقی",
+        "کشورمان",
+        "کرده",
+        "اند",
+        "درخواست",
+        "منبع",
+        "ارشد",
+        "شهروندان",
+        "انتشار",
+        "تصاویر",
+        "محل",
+        "حملات",
+        "اعلام",
+        "محترم",
+        "شود",
+        "هرگونه",
+        "برداری",
+        "اصابت",
+        "گروه",
+        "دوستانه",
+        "شبکه",
+        "اجتماعی",
+        "جمله",
+        "اینستاگرام",
+        "تلگرام",
+        "جدا",
+        "خودداری",
+        "کنند"
       ],
       "firstSeenAt": "2027-01-01T23:26:51.703Z",
-      "lastSeenAt": "2027-01-01T23:51:52.779Z",
+      "lastSeenAt": "2027-01-02T00:00:12.081Z",
       "candidates": [
         {
           "sourceId": "mehrnews",
@@ -2364,6 +2217,146 @@
             "iran",
             "economy"
           ]
+        },
+        {
+          "sourceId": "mehrnews",
+          "sourceName": "خبرگزاری مهر",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "آغاز موج اول حمله موشکی به منافع و پایگاه‌های دشمن آمریکایی-صهیونی",
+          "link": "https://www.mehrnews.com/news/7060927/%D8%A2%D8%BA%D8%A7%D8%B2-%D9%85%D9%88%D8%AC-%D8%A7%D9%88%D9%84-%D8%AD%D9%85%D9%84%D9%87-%D9%85%D9%88%D8%B4%DA%A9%DB%8C-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D9%81%D8%B9-%D9%88-%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%AF%D8%B4%D9%85%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C",
+          "canonical": "https://www.mehrnews.com/news/7060927/%D8%A2%D8%BA%D8%A7%D8%B2-%D9%85%D9%88%D8%AC-%D8%A7%D9%88%D9%84-%D8%AD%D9%85%D9%84%D9%87-%D9%85%D9%88%D8%B4%DA%A9%DB%8C-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D9%81%D8%B9-%D9%88-%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%AF%D8%B4%D9%85%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C",
+          "published": "Fri, 01 Jan 2027 23:57:56 GMT",
+          "summary": "موج اول حمله موشکی ایران به منافع و پایگاه‌های دشمن آمریکایی-صهیونی آغاز شد.",
+          "keys": [
+            "url:d298ef898b395914",
+            "title:dcb635e93596b191"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "گزارش صداوسیما از آغاز شلیک از سوی نیروهای مسلح ایران به سمت اهداف دشمن",
+          "link": "https://www.khabaronline.ir/tiny/news-2321592",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321592",
+          "published": "Fri, 01 Jan 2027 23:47:31 +0000",
+          "summary": "طبق گزارش صدا و سیما، از دقایقی پیش، نیروهای مسلح کشورمان، شلیک به سوی اهداف دشمن را آغاز کرده‌اند.",
+          "keys": [
+            "url:0f5e3a06834b7bcc",
+            "title:ea14f4e10517aa2a"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "درخواست منبع ارشد امنیتی از شهروندان درباره انتشار تصاویر محل حملات",
+          "link": "https://www.khabaronline.ir/tiny/news-2321598",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321598",
+          "published": "Fri, 01 Jan 2027 23:51:14 +0000",
+          "summary": "یک منبع ارشد امنیتی اعلام کرد: از شهروندان محترم درخواست می‌شود از هرگونه فیلم‌برداری و انتشار تصاویر از محل اصابت حملات دشمن آمریکایی-صهیونیستی در گروه‌های دوستانه و شبکه‌های اجتماعی، از جمله اینستاگرام و تلگرام جداً خودداری کنند.",
+          "keys": [
+            "url:52fb4f560f524ead",
+            "title:d2bb7ba7aaef742d"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-e8aa7f48148ee2e6",
+      "seed": [
+        "democrats",
+        "poised",
+        "power",
+        "slam",
+        "fresh",
+        "iran",
+        "strikes",
+        "heels",
+        "href",
+        "https",
+        "www",
+        "axios"
+      ],
+      "tokens": [
+        "democrats",
+        "poised",
+        "power",
+        "slam",
+        "fresh",
+        "iran",
+        "strikes",
+        "heels",
+        "href",
+        "https",
+        "www",
+        "axios",
+        "com",
+        "major",
+        "combat",
+        "target",
+        "blank",
+        "planning",
+        "begin",
+        "reign",
+        "legislation",
+        "halt",
+        "conflict",
+        "incoming",
+        "house",
+        "speaker",
+        "hakeem",
+        "jeffries",
+        "pledged",
+        "friday",
+        "strong",
+        "big",
+        "picture",
+        "escalation",
+        "war",
+        "vance",
+        "trump",
+        "election",
+        "defined",
+        "midterms"
+      ],
+      "firstSeenAt": "2027-01-02T00:00:12.081Z",
+      "lastSeenAt": "2027-01-02T00:00:12.081Z",
+      "candidates": [
+        {
+          "sourceId": "axios",
+          "sourceName": "Axios",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Democrats, poised for new power, slam fresh Iran strikes",
+          "link": "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers",
+          "canonical": "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers",
+          "published": "Fri, 01 Jan 2027 23:59:01 +0000",
+          "summary": "<p>On the heels of <a href=\"https://www.axios.com/2027/01/01/us-strikes-iran-major-combat\" target=\"_blank\">fresh U.S. strikes in Iran</a>, Democrats are planning to begin their reign with legislation to halt the conflict, incoming House Speaker Hakeem Jeffries (D-N.Y.) pledged Friday.</p><p><strong>The big picture: </strong>The escalation in a war that <a href=\"https://www.axios.com/2026/11/04/jd-vance-iran-war-trump-election\" target=\"_blank\">defined the midterms</a> comes two days before <a href=\"https://www.axios.com/2026/05/20/trump-iran-war-powers-vote-house-golden-bacon\" target=\"_blank\">Democrats</a> take control of Congress and less than a week after <a href=\"https://www.axios.com/politics-policy/donald-trump\" target=\"_blank\">President Trump</a>'s strikes on Cuba drew bipartisan <a href=\"https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions\" target=\"_blank\">scrutiny</a>. </p><hr><p><strong>State of play:</strong> Jeffries, a member of the Gang of Eight, and other Democratic members of related committees swiftly condemned the action.</p><ul><li>\"We will deploy every tool available to stop this endless war that has skyrocketed costs on everyday Americans,\" Jeffries wrote in a Friday <a href=\"https://x.com/RepJeffries/status/2139143345561559321\" target=\"_blank\">statement</a>, setting a clock for early next week.</li></ul><p><strong>Zoom out: </strong>\"We need to stop these warmongers,\" Sen. Chris Van Hollen (D-Md.), a member of the Senate Foreign Relations Committee, wrote in a <a href=\"https://x.com/ChrisVanHollen/status/2139137994053521777\" target=\"_blank\">post</a>. \"Congress must act.\"</p><ul><li>He urged an immediate vote to end hostilities with Iran and Cuba.</li><li>Sen. Andy Kim (D-N.J.) <a href=\"https://x.com/SenatorAndyKim/status/2139141111662674423\" target=\"_blank\">wrote</a>, \"Trump is out of control. These new strikes are outrageous and directly against the will of the American people.\"</li></ul><p><strong>Catch up quick: </strong>The New Year's Day strikes came after Trump told Axios' Barak Ravid Thursday that he hadn't decided yet on any action in Iran.</p><ul><li>The U.S. and Israel launched the war in February and shocked global oil markets.</li><li>Since then, resolutions to constrain Trump's war powers have drawn <a href=\"https://www.axios.com/2026/06/03/iran-war-powers-house-republicans\" target=\"_blank\">bipartisan support</a>, passing a Republican-controlled House <a href=\"https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution\" target=\"_blank\">four</a> times.</li><li>The fresh strikes give incoming Democratic committee chairs, armed with subpoena powers, fresh impetus to demand answers from Pentagon leadership on the war, its outcomes and its costs.</li><li>Sen. Jack Reed (D-R.I.), the incoming Armed Services chair, and other Democratic leaders have outlined <a href=\"https://www.reed.senate.gov/news/releases/reed-announces-sasc-hearings-to-focus-on-iran-war-accountability\" target=\"_blank\">plans</a> to grill Defense Secretary Pete Hegseth and tighten oversight over his department.</li></ul><p><em>Editor's note: This is a breaking news story and will be updated.</em></p>",
+          "keys": [
+            "url:60a03ab3990e5a9a",
+            "title:b66da6189d6931d5"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
         }
       ]
     },
@@ -2400,10 +2393,20 @@
         "دقایقی",
         "کشورمان",
         "کرده",
-        "اند"
+        "اند",
+        "رویت",
+        "یکی",
+        "موشک",
+        "های",
+        "آسمان",
+        "اسرائیل",
+        "ویدیوی",
+        "منتشر",
+        "توسط",
+        "خبرگزاری"
       ],
       "firstSeenAt": "2027-01-01T23:51:52.779Z",
-      "lastSeenAt": "2027-01-01T23:51:52.779Z",
+      "lastSeenAt": "2027-01-02T00:00:12.081Z",
       "candidates": [
         {
           "sourceId": "khabaronline",
@@ -2418,6 +2421,25 @@
           "keys": [
             "url:0f5e3a06834b7bcc",
             "title:ea14f4e10517aa2a"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "رویت یکی از موشک‌های ایران در آسمان اسرائیل",
+          "link": "https://www.khabaronline.ir/tiny/news-2321600",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321600",
+          "published": "Fri, 01 Jan 2027 23:52:27 +0000",
+          "summary": "طبق ویدیوی منتشر شده توسط خبرگزاری صدا و سیما، یکی از موشک‌ها در آسمان اسرائیل رویت شد.",
+          "keys": [
+            "url:818340dba4fb34b4",
+            "title:7034ddf76ac81cf1"
           ],
           "categoryHint": "iran",
           "sourceCategories": [
@@ -2581,7 +2603,7 @@
         "کرج"
       ],
       "firstSeenAt": "2027-01-01T23:26:51.703Z",
-      "lastSeenAt": "2027-01-01T23:51:52.779Z",
+      "lastSeenAt": "2027-01-02T00:00:12.081Z",
       "candidates": [
         {
           "sourceId": "mehrnews",
@@ -2821,7 +2843,7 @@
         "one"
       ],
       "firstSeenAt": "2027-01-01T23:26:51.703Z",
-      "lastSeenAt": "2027-01-01T23:51:52.779Z",
+      "lastSeenAt": "2027-01-02T00:00:12.081Z",
       "candidates": [
         {
           "sourceId": "nytimes-world",
@@ -3957,10 +3979,33 @@
       "title": "🚨 ترامپ و آیزنکوت برای حمله به ایران برنامه‌ریزی کردند",
       "text": "🚨 ترامپ و آیزنکوت برای حمله به ایران برنامه‌ریزی کردند US-Israeli strikes on Iran planned during Trump-Eisenkot Mar-a-Lago meeting, sources say",
       "slot": "2027-01-02T03:20"
+    },
+    {
+      "tokens": [
+        "آمریکا",
+        "حملات",
+        "نظامی",
+        "جدیدی",
+        "ایران",
+        "آغاز",
+        "launches",
+        "strikes",
+        "iran",
+        "trump",
+        "eisenkot",
+        "talks",
+        "escalating",
+        "pressure",
+        "tehran"
+      ],
+      "at": "2027-01-02T00:00:58.315Z",
+      "title": "🚨 آمریکا حملات نظامی جدیدی را علیه ایران آغاز کرد",
+      "text": "🚨 آمریکا حملات نظامی جدیدی را علیه ایران آغاز کرد US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran",
+      "slot": "2027-01-02T03:30"
     }
   ],
   "lastCardDate": "2027-01-02",
   "telegramOffset": 540169680,
   "manualPosts": [],
-  "lastTickAt": "2027-01-01T23:51:52.779Z"
+  "lastTickAt": "2027-01-02T00:00:12.081Z"
 }
