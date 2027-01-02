@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T07:31:36.560Z",
+  "updatedAt": "2027-01-02T08:19:24.565Z",
   "seen": {
     "url:8b597615cac09df4": {
       "at": "2027-01-01T23:26:51.703Z",
@@ -1471,6 +1471,156 @@
       "at": "2027-01-02T07:29:48.361Z",
       "sourceId": "aljazeera",
       "title": "Condemn loudly, act never: Why the US gets away with striking Cuba"
+    },
+    "url:34a9ba49bebe55b7": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "ilna",
+      "title": "برقراری گشت‌های ویژه نظارت گردشگری در ایام سالگرد شهادت سردار سلیمانی"
+    },
+    "title:2f0bc0c8f130a156": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "ilna",
+      "title": "برقراری گشت‌های ویژه نظارت گردشگری در ایام سالگرد شهادت سردار سلیمانی"
+    },
+    "url:7c80779de42d89e2": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "khabaronline",
+      "title": "النهار: ایران در مواجهه با حملات آمریکا و اسرائیل ۵ برگ برنده را از دست نداده است"
+    },
+    "title:df7d7a877fb52027": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "khabaronline",
+      "title": "النهار: ایران در مواجهه با حملات آمریکا و اسرائیل ۵ برگ برنده را از دست نداده است"
+    },
+    "url:51e74d2be95a1dfb": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "khabaronline",
+      "title": "شلیک موشک به اسرائیل/ آژیر خطر در ۲۰۰ نقطه به صدا درآمد"
+    },
+    "title:b7b6092f21634888": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "khabaronline",
+      "title": "شلیک موشک به اسرائیل/ آژیر خطر در ۲۰۰ نقطه به صدا درآمد"
+    },
+    "url:d9bc58eb942d53e5": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "ilna",
+      "title": "به شماری از تاسیسات آمریکا در منطقه حمله کردیم"
+    },
+    "title:bffbaaa4405f44f5": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "ilna",
+      "title": "به شماری از تاسیسات آمریکا در منطقه حمله کردیم"
+    },
+    "url:23f0a9f5788249ca": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "ilna",
+      "title": "حمله به ایران یک اشتباه محاسباتی دیگر بود/ حیثیت ترامپ در شکست تاریخی مقابل تهران از بین رفت/ کشورهای منطقه بیش از گذشته به غیرقابل اتکا بودن آمریکا پی می‌برند"
+    },
+    "title:81d8152cd3fb858d": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "ilna",
+      "title": "حمله به ایران یک اشتباه محاسباتی دیگر بود/ حیثیت ترامپ در شکست تاریخی مقابل تهران از بین رفت/ کشورهای منطقه بیش از گذشته به غیرقابل اتکا بودن آمریکا پی می‌برند"
+    },
+    "url:149559c313e53853": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "isna",
+      "title": "معاون وزیر علوم: حمله به مراکز دانشگاهی تعرض به آینده ایران است"
+    },
+    "title:92e6a5c28db01270": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "isna",
+      "title": "معاون وزیر علوم: حمله به مراکز دانشگاهی تعرض به آینده ایران است"
+    },
+    "url:97518aba20311be4": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "khabaronline",
+      "title": "حمله آمریکا و اسرائیل به خرمشهر/ یک نفر شهید و 7 تن مجرو ح شدند"
+    },
+    "title:43288ba7e7771dd2": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "khabaronline",
+      "title": "حمله آمریکا و اسرائیل به خرمشهر/ یک نفر شهید و 7 تن مجرو ح شدند"
+    },
+    "url:9701fdb4b3b53210": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "irna",
+      "title": "هیل: حملات جدید علیه ایران پیام ترامپ برای کنگره است"
+    },
+    "title:28c938e019a9aeef": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "irna",
+      "title": "هیل: حملات جدید علیه ایران پیام ترامپ برای کنگره است"
+    },
+    "url:eae271d2dcb4a7f0": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "khabaronline",
+      "title": "تابناک: کامران دانشجو وزیر دولت احمدی نژادبه شهادت رسید"
+    },
+    "title:a789f18562b611ff": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "khabaronline",
+      "title": "تابناک: کامران دانشجو وزیر دولت احمدی نژادبه شهادت رسید"
+    },
+    "url:874315e58ce307da": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "ilna",
+      "title": "منابع آگاه: جنگ علیه ایران ممکن است چند روز ادامه یابد"
+    },
+    "title:548d67018794eaad": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "ilna",
+      "title": "منابع آگاه: جنگ علیه ایران ممکن است چند روز ادامه یابد"
+    },
+    "url:71ef680d929395ec": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "irna",
+      "title": "فیلم | تجمع مردم بوشهر در محکومیت حملات دشمن به نقاط مختلف کشور"
+    },
+    "title:92d22ef591f7fbd5": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "irna",
+      "title": "فیلم | تجمع مردم بوشهر در محکومیت حملات دشمن به نقاط مختلف کشور"
+    },
+    "url:7c8021750153c2b2": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "ilna",
+      "title": "تأمین امنیت و آرامش جامعه و نظارت مستمر بر بازار را در دستور کار قرار دهید"
+    },
+    "title:23db4d1847da71df": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "ilna",
+      "title": "تأمین امنیت و آرامش جامعه و نظارت مستمر بر بازار را در دستور کار قرار دهید"
+    },
+    "url:7b9c68ccad63ef77": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "khabaronline",
+      "title": "تمجید مجله فرانسوی از مظفرالدین‌شاه، پس از درگذشت او"
+    },
+    "title:8bdc7238093ffea8": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "khabaronline",
+      "title": "تمجید مجله فرانسوی از مظفرالدین‌شاه، پس از درگذشت او"
+    },
+    "url:829a01fd597c6606": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "isna",
+      "title": "حمله دشمن آمریکایی صهیونیستی به مزارع کشاورزی در رودسر"
+    },
+    "title:685a29addc230f05": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "isna",
+      "title": "حمله دشمن آمریکایی صهیونیستی به مزارع کشاورزی در رودسر"
+    },
+    "url:1f15282fe9d3c4ea": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "khabaronline",
+      "title": "واکنش رئیس قوه قضاییه به حمله آمریکا و اسرائیل؛ پاسخ ایران تمام‌کننده خواهد بود"
+    },
+    "title:4d1d0f5fe6852718": {
+      "at": "2027-01-02T08:18:07.230Z",
+      "sourceId": "khabaronline",
+      "title": "واکنش رئیس قوه قضاییه به حمله آمریکا و اسرائیل؛ پاسخ ایران تمام‌کننده خواهد بود"
     }
   },
   "slots": {
@@ -1539,6 +1689,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2027-01-02T07:31:36.559Z"
+    },
+    "2027-01-02T11:40": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2027-01-02T08:19:24.564Z"
     }
   },
   "published": [
@@ -3551,375 +3706,34 @@
       "method": "sendPhoto",
       "slot": "2027-01-02T10:50",
       "at": "2027-01-02T07:31:36.537Z"
+    },
+    {
+      "title": "🚨 ایران به سمت مرکز و شمال اسرائیل موشک شلیک کرد",
+      "category": "world",
+      "post_type": "breaking",
+      "importance": 5,
+      "image_url": "https://cdn.khabaronline.ir/thumbnail/N6n6TW2QgoFn/pNtvfn3OuSSG62pcj1W5zHd9Pvw_OlCx3sAEtD_VZdBoHXZ1su7eRdEU3L5qXNrIDu3rSvbbC8BWNUJ2OImlJN_0_4G4ZpQ_LMgCvLT_WAKVO4soJPpkIiXofwjxEpwh/%D9%85%D9%88%D8%B4%DA%A9.jpg",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321694",
+      "sourceId": "khabaronline",
+      "sourceName": "خبرآنلاین",
+      "origin": "domestic",
+      "lang": "fa",
+      "dedupe_key": "iran-israel-missile-attack",
+      "sourceTitle": "شلیک موشک به اسرائیل/ آژیر خطر در ۲۰۰ نقطه به صدا درآمد",
+      "sourcePublished": "Sat, 02 Jan 2027 06:11:59 +0000",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "urgent": true,
+      "messageId": 182,
+      "method": "sendPhoto",
+      "slot": "2027-01-02T11:40",
+      "at": "2027-01-02T08:19:24.551Z"
     }
   ],
   "urgentPending": [
-    {
-      "id": "urgent-112bfe615c71e227",
-      "seed": [
-        "النهار",
-        "ایران",
-        "مواجهه",
-        "حملات",
-        "آمریکا",
-        "اسرائیل",
-        "برگ",
-        "برنده",
-        "دست",
-        "نداده",
-        "روزنامه",
-        "تحلیلی"
-      ],
-      "tokens": [
-        "النهار",
-        "ایران",
-        "مواجهه",
-        "حملات",
-        "آمریکا",
-        "اسرائیل",
-        "برگ",
-        "برنده",
-        "دست",
-        "نداده",
-        "روزنامه",
-        "تحلیلی",
-        "بررسی",
-        "ابزارهای",
-        "نظامی",
-        "جغرافیایی",
-        "سیاسی",
-        "موج",
-        "پرداخته",
-        "اساس",
-        "تحلیل",
-        "بمباران",
-        "تأسیسات",
-        "نمی",
-        "تواند",
-        "بازدارنده",
-        "تهران",
-        "شامل",
-        "موشک",
-        "تنگه",
-        "هرمز",
-        "دانش",
-        "هسته",
-        "شبکه",
-        "نگرانی",
-        "همسایگان",
-        "طور",
-        "کامل",
-        "ببرد",
-        "شلیک",
-        "آژیر",
-        "خطر",
-        "۲۰۰",
-        "نقطه",
-        "صدا",
-        "درآمد",
-        "منابع",
-        "رسمی",
-        "صهیونیستی",
-        "صبح",
-        "درآمدن",
-        "سرزمین",
-        "های",
-        "اشغالی",
-        "درپی",
-        "دادند",
-        "شماری",
-        "تاسیسات",
-        "حمله",
-        "کردیم",
-        "سپاه",
-        "پاسداران",
-        "انقلاب",
-        "اسلامی",
-        "راداری",
-        "ارتباطات",
-        "ماهواره",
-        "عمان",
-        "جبل",
-        "المرج",
-        "رادار",
-        "دوربرد",
-        "مارتلو",
-        "جزیره",
-        "غنم",
-        "داد",
-        "اشتباه",
-        "محاسباتی",
-        "حیثیت",
-        "ترامپ",
-        "شکست",
-        "تاریخی",
-        "مقابل",
-        "رفت",
-        "کشورهای",
-        "بیش",
-        "گذشته",
-        "غیرقابل",
-        "اتکا",
-        "بودن",
-        "برند",
-        "عضو",
-        "کمیسیون",
-        "امنیت",
-        "ملی",
-        "سیاست",
-        "خارجی",
-        "مجلس",
-        "اشاره",
-        "رژیم",
-        "کشورمان",
-        "اقدام",
-        "نشان",
-        "دنبال",
-        "نمایش",
-        "قدرت",
-        "حفظ",
-        "ابرقدرتی",
-        "تأکید",
-        "پایگاه"
-      ],
-      "firstSeenAt": "2027-01-02T06:22:58.553Z",
-      "lastSeenAt": "2027-01-02T07:29:48.361Z",
-      "candidates": [
-        {
-          "sourceId": "khabaronline",
-          "sourceName": "خبرآنلاین",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "النهار: ایران در مواجهه با حملات آمریکا و اسرائیل ۵ برگ برنده را از دست نداده است",
-          "link": "https://www.khabaronline.ir/tiny/news-2321700",
-          "canonical": "https://www.khabaronline.ir/tiny/news-2321700",
-          "published": "Sat, 02 Jan 2027 06:17:45 +0000",
-          "summary": "روزنامه النهار در تحلیلی به بررسی ابزارهای نظامی، جغرافیایی و سیاسی ایران در مواجهه با موج جدید حملات آمریکا و اسرائیل پرداخته است. بر اساس این تحلیل، بمباران تأسیسات نظامی نمی‌تواند ۵ برگ بازدارنده تهران شامل موشک‌ها، تنگه هرمز، دانش هسته‌ای، شبکه منطقه‌ای و نگرانی همسایگان را به‌طور کامل از بین ببرد.",
-          "keys": [
-            "url:7c80779de42d89e2",
-            "title:df7d7a877fb52027"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran"
-          ]
-        },
-        {
-          "sourceId": "khabaronline",
-          "sourceName": "خبرآنلاین",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "شلیک موشک به اسرائیل/ آژیر خطر در ۲۰۰ نقطه به صدا درآمد",
-          "link": "https://www.khabaronline.ir/tiny/news-2321694",
-          "canonical": "https://www.khabaronline.ir/tiny/news-2321694",
-          "published": "Sat, 02 Jan 2027 06:11:59 +0000",
-          "summary": "منابع رسمی صهیونیستی صبح امروز شنبه از به صدا درآمدن آژیر خطر در ۲۰۰ منطقه در سرزمین های اشغالی درپی شلیک موشک از ایران خبر دادند.",
-          "keys": [
-            "url:51e74d2be95a1dfb",
-            "title:b7b6092f21634888"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran"
-          ]
-        },
-        {
-          "sourceId": "ilna",
-          "sourceName": "ایلنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "به شماری از تاسیسات آمریکا در منطقه حمله کردیم",
-          "link": "https://www.ilna.ir/fa/tiny/news-1887887",
-          "canonical": "https://www.ilna.ir/fa/tiny/news-1887887",
-          "published": "Sat, 02 Jan 2027 07:22:01 +0000",
-          "summary": "سپاه پاسداران انقلاب اسلامی از حمله علیه شماری از تأسیسات نظامی آمریکا در منطقه و تأسیسات راداری و ارتباطات ماهواره‌ای در عمان «جبل المرج» و رادار های دوربرد مارتلو در جزیره غنم خبر داد.",
-          "keys": [
-            "url:d9bc58eb942d53e5",
-            "title:bffbaaa4405f44f5"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "ilna",
-          "sourceName": "ایلنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "حمله به ایران یک اشتباه محاسباتی دیگر بود/ حیثیت ترامپ در شکست تاریخی مقابل تهران از بین رفت/ کشورهای منطقه بیش از گذشته به غیرقابل اتکا بودن آمریکا پی می‌برند",
-          "link": "https://www.ilna.ir/fa/tiny/news-1887870",
-          "canonical": "https://www.ilna.ir/fa/tiny/news-1887870",
-          "published": "Sat, 02 Jan 2027 07:10:12 +0000",
-          "summary": "عضو کمیسیون امنیت ملی و سیاست خارجی مجلس با اشاره به حمله آمریکا و رژیم صهیونیستی به کشورمان گفت: حمله شب گذشته به تهران یک اشتباه محاسباتی دیگر بود و آمریکا با این اقدام نشان داد که به دنبال نمایش قدرت و حفظ تصویر ابرقدرتی خود است. وی تأکید کرد که پایگاه‌های آمریکا در منطقه در چارچوب حق دفاع مشروع ایران مورد حمله قرار خواهند گرفت.",
-          "keys": [
-            "url:23f0a9f5788249ca",
-            "title:81d8152cd3fb858d"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "urgent-a20746d790153b50",
-      "seed": [
-        "key",
-        "khamenei",
-        "adviser",
-        "saeed",
-        "jalili",
-        "killed",
-        "surgical",
-        "targeting",
-        "israeli",
-        "strikes",
-        "iran",
-        "apos"
-      ],
-      "tokens": [
-        "key",
-        "khamenei",
-        "adviser",
-        "saeed",
-        "jalili",
-        "killed",
-        "surgical",
-        "targeting",
-        "israeli",
-        "strikes",
-        "iran",
-        "apos",
-        "former",
-        "chief",
-        "nuclear",
-        "negotiator",
-        "died",
-        "alongside",
-        "wife",
-        "son",
-        "strike",
-        "tehran",
-        "state",
-        "media",
-        "confirmed",
-        "saturday",
-        "did",
-        "target",
-        "ghalibaf",
-        "mohseni",
-        "ejei",
-        "explainer",
-        "img",
-        "align",
-        "right",
-        "src",
-        "https",
-        "images",
-        "jpost",
-        "com",
-        "image",
-        "upload",
-        "auto",
-        "lossy",
-        "fill",
-        "faces",
-        "center",
-        "alt",
-        "photo",
-        "released",
-        "office",
-        "supreme",
-        "leader",
-        "iranian",
-        "parliament",
-        "speaker",
-        "mohammad",
-        "bagher",
-        "judiciary",
-        "gholam",
-        "hossein",
-        "attend",
-        "trump",
-        "attack",
-        "now",
-        "jazeera",
-        "john",
-        "holman",
-        "examines",
-        "possible",
-        "reasons",
-        "behind",
-        "timing",
-        "latest"
-      ],
-      "firstSeenAt": "2027-01-02T06:22:58.553Z",
-      "lastSeenAt": "2027-01-02T07:29:48.361Z",
-      "candidates": [
-        {
-          "sourceId": "fox-news",
-          "sourceName": "Fox News World",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
-          "link": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
-          "canonical": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
-          "published": "Fri, 01 Jan 2027 23:16:13 -0500",
-          "summary": "Saeed Jalili, Iran&apos;s former chief nuclear negotiator, died alongside his wife and son in a U.S.-Israeli strike on Tehran, state media confirmed Saturday.",
-          "keys": [
-            "url:1b030dcfc4f346ac",
-            "title:5f27416bedc1158a"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        },
-        {
-          "sourceId": "jpost",
-          "sourceName": "Jerusalem Post",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Why did US-Israeli strikes target Iran's Ghalibaf and Mohseni-Ejei? - explainer",
-          "link": "https://www.jpost.com/middle-east/iran-news/article-920090",
-          "canonical": "https://www.jpost.com/middle-east/iran-news/article-920090",
-          "published": "Sat, 02 Jan 2027 06:49:11 GMT",
-          "summary": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2000,w_3000/753342' alt=' In this photo released by the Office of the Supreme Leader of Iran, Iranian Parliament Speaker Mohammad Bagher Ghalibaf (R) and Judiciary Chief Gholam-Hossein Mohseni-Ejei attend a memorial ceremony service for the late Supreme Leader Ali Khamenei at the Grand Mosalla of Tehran on July 14, 2026. (photo credit: Office of the Supreme Leader of Iran via Getty Images)' title=' In this photo released by the Office of the Supreme Leader of Iran, Iranian Parliament Speaker Mohammad Bagher Ghalibaf (R) and Judiciary Chief Gholam-Hossein Mohseni-Ejei attend a memorial ceremony service for the late Supreme Leader Ali Khamenei at the Grand Mosalla of Tehran on July 14, 2026. (photo credit: Office of the Supreme Leader of Iran via Getty Images)' /><br />Ghalibaf and Mohseni-Ejei head the three branches of the Islamic Republic's government. Both sit on the Supreme National Security Council.<br />",
-          "keys": [
-            "url:d365ec4c4ed74b0a",
-            "title:a1b1ebce7f0ae858"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world",
-            "iran"
-          ]
-        },
-        {
-          "sourceId": "aljazeera",
-          "sourceName": "Al Jazeera",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Why did Trump attack Iran now?",
-          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
-          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
-          "published": "Sat, 02 Jan 2027 05:47:36 +0000",
-          "summary": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
-          "keys": [
-            "url:cc5eaa935488e861",
-            "title:f6d698c4c2a8a7ff"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world"
-          ]
-        }
-      ]
-    },
     {
       "id": "urgent-646ca06703fe6f7a",
       "seed": [
@@ -4043,10 +3857,44 @@
         "early",
         "credit",
         "atta",
-        "kenare"
+        "kenare",
+        "least",
+        "two",
+        "wounded",
+        "debris",
+        "resumes",
+        "mda",
+        "teams",
+        "work",
+        "near",
+        "those",
+        "injured",
+        "magen",
+        "david",
+        "adom",
+        "irgc",
+        "expands",
+        "assassination",
+        "plots",
+        "officials",
+        "family",
+        "white",
+        "house",
+        "claims",
+        "hosts",
+        "shield",
+        "americas",
+        "leaders",
+        "dinner",
+        "mar",
+        "lago",
+        "palm",
+        "beach",
+        "florida",
+        "december"
       ],
       "firstSeenAt": "2027-01-02T04:17:20.959Z",
-      "lastSeenAt": "2027-01-02T07:29:48.361Z",
+      "lastSeenAt": "2027-01-02T08:18:07.230Z",
       "candidates": [
         {
           "sourceId": "jpost",
@@ -4126,6 +3974,498 @@
           "sourceCategories": [
             "world",
             "iran"
+          ]
+        },
+        {
+          "sourceId": "jpost",
+          "sourceName": "Jerusalem Post",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "At least two people wounded from Iranian missile debris after war resumes with Tehran",
+          "link": "https://www.jpost.com/israel-news/article-920098",
+          "canonical": "https://www.jpost.com/israel-news/article-920098",
+          "published": "Sat, 02 Jan 2027 08:09:04 GMT",
+          "summary": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1200,w_1600/753347' alt='MDA teams work near Jerusalem to help those injured by Iranian missile debris on January 2, 2027. (photo credit: MAGEN DAVID ADOM)' title='MDA teams work near Jerusalem to help those injured by Iranian missile debris on January 2, 2027. (photo credit: MAGEN DAVID ADOM)' /><br />A 64-year-old man was seriously wounded, and a man aged about 30 was lightly wounded on Saturday morning after interception debris fell in the Jerusalem area. <br />",
+          "keys": [
+            "url:093986e397cdedd8",
+            "title:2b4ae6c16509f4c6"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world",
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "jpost",
+          "sourceName": "Jerusalem Post",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "IRGC expands assassination plots against US officials, Trump family, White House claims",
+          "link": "https://www.jpost.com/middle-east/iran-news/article-920093",
+          "canonical": "https://www.jpost.com/middle-east/iran-news/article-920093",
+          "published": "Sat, 02 Jan 2027 07:46:34 GMT",
+          "summary": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1997,w_2831/753075' alt='US President Donald Trump hosts the Shield of the Americas Leaders’ Dinner at Mar-a-Lago in Palm Beach, Florida, US, December 29, 2026. (photo credit: REUTERS/Eric Lee)' title='US President Donald Trump hosts the Shield of the Americas Leaders’ Dinner at Mar-a-Lago in Palm Beach, Florida, US, December 29, 2026. (photo credit: REUTERS/Eric Lee)' /><br />The IRGC has been pursuing a \"range of lethal plots against the US President, his family, and prominent US officials,\" the White House said. <br />",
+          "keys": [
+            "url:79a6e4f4bd5a2a7e",
+            "title:f866bbf76c6a2d74"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world",
+            "iran"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-a20746d790153b50",
+      "seed": [
+        "key",
+        "khamenei",
+        "adviser",
+        "saeed",
+        "jalili",
+        "killed",
+        "surgical",
+        "targeting",
+        "israeli",
+        "strikes",
+        "iran",
+        "apos"
+      ],
+      "tokens": [
+        "key",
+        "khamenei",
+        "adviser",
+        "saeed",
+        "jalili",
+        "killed",
+        "surgical",
+        "targeting",
+        "israeli",
+        "strikes",
+        "iran",
+        "apos",
+        "former",
+        "chief",
+        "nuclear",
+        "negotiator",
+        "died",
+        "alongside",
+        "wife",
+        "son",
+        "strike",
+        "tehran",
+        "state",
+        "media",
+        "confirmed",
+        "saturday",
+        "did",
+        "target",
+        "ghalibaf",
+        "mohseni",
+        "ejei",
+        "explainer",
+        "img",
+        "align",
+        "right",
+        "src",
+        "https",
+        "images",
+        "jpost",
+        "com",
+        "image",
+        "upload",
+        "auto",
+        "lossy",
+        "fill",
+        "faces",
+        "center",
+        "alt",
+        "photo",
+        "released",
+        "office",
+        "supreme",
+        "leader",
+        "iranian",
+        "parliament",
+        "speaker",
+        "mohammad",
+        "bagher",
+        "judiciary",
+        "gholam",
+        "hossein",
+        "attend",
+        "trump",
+        "attack",
+        "now",
+        "jazeera",
+        "john",
+        "holman",
+        "examines",
+        "possible",
+        "reasons",
+        "behind",
+        "timing",
+        "latest",
+        "top",
+        "official",
+        "dead",
+        "considered",
+        "one",
+        "rigid",
+        "representatives",
+        "conservative",
+        "politics",
+        "children",
+        "among",
+        "hit",
+        "homes",
+        "least",
+        "three",
+        "including",
+        "old",
+        "boy",
+        "bandar",
+        "abbas",
+        "mojtaba",
+        "war",
+        "succeeded",
+        "father",
+        "ayatollah",
+        "ali",
+        "assassinated",
+        "joint",
+        "attacks",
+        "warplanes",
+        "mashhad",
+        "bunker",
+        "other",
+        "regime",
+        "officials",
+        "operation",
+        "true",
+        "alliance",
+        "opened",
+        "reported",
+        "explosions",
+        "rang",
+        "fate",
+        "stayed",
+        "unknown"
+      ],
+      "firstSeenAt": "2027-01-02T06:22:58.553Z",
+      "lastSeenAt": "2027-01-02T08:18:07.230Z",
+      "candidates": [
+        {
+          "sourceId": "fox-news",
+          "sourceName": "Fox News World",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+          "link": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+          "canonical": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+          "published": "Fri, 01 Jan 2027 23:16:13 -0500",
+          "summary": "Saeed Jalili, Iran&apos;s former chief nuclear negotiator, died alongside his wife and son in a U.S.-Israeli strike on Tehran, state media confirmed Saturday.",
+          "keys": [
+            "url:1b030dcfc4f346ac",
+            "title:5f27416bedc1158a"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "jpost",
+          "sourceName": "Jerusalem Post",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Why did US-Israeli strikes target Iran's Ghalibaf and Mohseni-Ejei? - explainer",
+          "link": "https://www.jpost.com/middle-east/iran-news/article-920090",
+          "canonical": "https://www.jpost.com/middle-east/iran-news/article-920090",
+          "published": "Sat, 02 Jan 2027 06:49:11 GMT",
+          "summary": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2000,w_3000/753342' alt=' In this photo released by the Office of the Supreme Leader of Iran, Iranian Parliament Speaker Mohammad Bagher Ghalibaf (R) and Judiciary Chief Gholam-Hossein Mohseni-Ejei attend a memorial ceremony service for the late Supreme Leader Ali Khamenei at the Grand Mosalla of Tehran on July 14, 2026. (photo credit: Office of the Supreme Leader of Iran via Getty Images)' title=' In this photo released by the Office of the Supreme Leader of Iran, Iranian Parliament Speaker Mohammad Bagher Ghalibaf (R) and Judiciary Chief Gholam-Hossein Mohseni-Ejei attend a memorial ceremony service for the late Supreme Leader Ali Khamenei at the Grand Mosalla of Tehran on July 14, 2026. (photo credit: Office of the Supreme Leader of Iran via Getty Images)' /><br />Ghalibaf and Mohseni-Ejei head the three branches of the Islamic Republic's government. Both sit on the Supreme National Security Council.<br />",
+          "keys": [
+            "url:d365ec4c4ed74b0a",
+            "title:a1b1ebce7f0ae858"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world",
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Why did Trump attack Iran now?",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 05:47:36 +0000",
+          "summary": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
+          "keys": [
+            "url:cc5eaa935488e861",
+            "title:f6d698c4c2a8a7ff"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+          "link": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 08:01:11 +0000",
+          "summary": "Jalili was considered one of the most rigid representatives of conservative politics in Iran.",
+          "keys": [
+            "url:9d97ac4645466811",
+            "title:3847227c40c14c18"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Children among the dead as US-Israeli strikes hit Iranian homes",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 07:57:35 +0000",
+          "summary": "At least three children have been killed in US-Israeli strikes on Iran, including a 1-year-old boy in Bandar Abbas.",
+          "keys": [
+            "url:21026db8840688b1",
+            "title:414dea9641450027"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+          "link": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 07:00:26 +0000",
+          "summary": "Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks.",
+          "keys": [
+            "url:ce860d28276566b2",
+            "title:762177e11b53ae88"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "fox-news",
+          "sourceName": "Fox News World",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
+          "link": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
+          "canonical": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
+          "published": "Fri, 01 Jan 2027 20:11:40 -0500",
+          "summary": "Operation True Alliance opened with a reported strike targeting Mojtaba Khamenei in Mashhad as explosions rang out and his fate stayed unknown.",
+          "keys": [
+            "url:2cfddbf25945b029",
+            "title:a22b823bf99867a4"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-210bec34f0b89e13",
+      "seed": [
+        "سپاه",
+        "مدرسه",
+        "شجره",
+        "طیبه",
+        "میناب",
+        "بار",
+        "هدف",
+        "حمله",
+        "دشمن",
+        "آمریکایی",
+        "صهیونیستی",
+        "قرار"
+      ],
+      "tokens": [
+        "سپاه",
+        "مدرسه",
+        "شجره",
+        "طیبه",
+        "میناب",
+        "بار",
+        "هدف",
+        "حمله",
+        "دشمن",
+        "آمریکایی",
+        "صهیونیستی",
+        "قرار",
+        "گرفت",
+        "روابط",
+        "عمومی",
+        "نیروی",
+        "دریایی",
+        "پاسداران",
+        "انقلاب",
+        "اسلامی",
+        "اعلام",
+        "شلیک",
+        "پرتابه",
+        "داد",
+        "پاسدار",
+        "زنجانی",
+        "شهادت",
+        "رسید",
+        "زنجان",
+        "ایرنا",
+        "انصارالمهدی",
+        "استان",
+        "انتشار",
+        "اطلاعیه",
+        "یکی",
+        "پایگاه",
+        "امداد",
+        "نجات",
+        "جمعیت",
+        "هلال",
+        "احمر",
+        "سیستان",
+        "بلوچستان",
+        "زرآباد",
+        "مدیر",
+        "عامل",
+        "مجروح",
+        "شدن",
+        "امدادگران",
+        "نهاد",
+        "امدادی",
+        "شهرستان",
+        "ساحلی",
+        "واقع",
+        "جنوب",
+        "اثر",
+        "صهیونی",
+        "تایید",
+        "دشمنان",
+        "آغاز",
+        "سقوط",
+        "پایان",
+        "رقم",
+        "زدند",
+        "سخنگوی",
+        "قرارگاه",
+        "مرکزی",
+        "خاتم",
+        "الانبیا",
+        "پیامی",
+        "تصریح",
+        "تجاوز",
+        "مجدد"
+      ],
+      "firstSeenAt": "2027-01-02T08:18:07.230Z",
+      "lastSeenAt": "2027-01-02T08:18:07.230Z",
+      "candidates": [
+        {
+          "sourceId": "isna",
+          "sourceName": "ایسنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "سپاه: مدرسه شجره طیبه میناب بار دیگر هدف حمله دشمن آمریکایی ـ صهیونیستی قرار گرفت",
+          "link": "https://www.isna.ir/news/1405101207209/%D8%B3%D9%BE%D8%A7%D9%87-%D9%85%D8%AF%D8%B1%D8%B3%D9%87-%D8%B4%D8%AC%D8%B1%D9%87-%D8%B7%DB%8C%D8%A8%D9%87-%D9%85%DB%8C%D9%86%D8%A7%D8%A8-%D8%A8%D8%A7%D8%B1-%D8%AF%DB%8C%DA%AF%D8%B1-%D9%87%D8%AF%D9%81-%D8%AD%D9%85%D9%84%D9%87-%D8%AF%D8%B4%D9%85%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C",
+          "canonical": "https://www.isna.ir/news/1405101207209/%D8%B3%D9%BE%D8%A7%D9%87-%D9%85%D8%AF%D8%B1%D8%B3%D9%87-%D8%B4%D8%AC%D8%B1%D9%87-%D8%B7%DB%8C%D8%A8%D9%87-%D9%85%DB%8C%D9%86%D8%A7%D8%A8-%D8%A8%D8%A7%D8%B1-%D8%AF%DB%8C%DA%AF%D8%B1-%D9%87%D8%AF%D9%81-%D8%AD%D9%85%D9%84%D9%87-%D8%AF%D8%B4%D9%85%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C",
+          "published": "Sat, 02 Jan 2027 08:15:41 GMT",
+          "summary": "روابط‌عمومی نیروی دریایی سپاه پاسداران انقلاب اسلامی اعلام کرد: ساعت ۹:۵۰ امروز، دشمن آمریکایی ـ صهیونیستی با شلیک دو پرتابه، بار دیگر مدرسه شجره طیبه میناب را هدف قرار داد.",
+          "keys": [
+            "url:287f5e378032c381",
+            "title:084211d6e8736f25"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "پاسدار زنجانی در پی حمله آمریکایی - صهیونیستی به شهادت رسید",
+          "link": "https://www.irna.ir/news/86366019/%D9%BE%D8%A7%D8%B3%D8%AF%D8%A7%D8%B1-%D8%B2%D9%86%D8%AC%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%BE%DB%8C-%D8%AD%D9%85%D9%84%D9%87-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%A8%D9%87-%D8%B4%D9%87%D8%A7%D8%AF%D8%AA-%D8%B1%D8%B3%DB%8C%D8%AF",
+          "canonical": "https://www.irna.ir/news/86366019/%D9%BE%D8%A7%D8%B3%D8%AF%D8%A7%D8%B1-%D8%B2%D9%86%D8%AC%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%BE%DB%8C-%D8%AD%D9%85%D9%84%D9%87-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%A8%D9%87-%D8%B4%D9%87%D8%A7%D8%AF%D8%AA-%D8%B1%D8%B3%DB%8C%D8%AF",
+          "published": "Sat, 02 Jan 2027 08:14:32 GMT",
+          "summary": "زنجان - ایرنا - روابط عمومی سپاه انصارالمهدی (عج) استان زنجان با انتشار اطلاعیه‌ای، شهادت یکی از پاسداران این استان را در پی حمله آمریکایی - صهیونیستی اعلام کرد.",
+          "keys": [
+            "url:9813f68c184a2c37",
+            "title:58907f90ef29a465"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "isna",
+          "sourceName": "ایسنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "پایگاه امداد و نجات جمعیت هلال احمر سیستان و بلوچستان در زرآباد هدف حمله دشمن قرار گرفت",
+          "link": "https://www.isna.ir/news/1405101207204/%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%87-%D8%A7%D9%85%D8%AF%D8%A7%D8%AF-%D9%88-%D9%86%D8%AC%D8%A7%D8%AA-%D8%AC%D9%85%D8%B9%DB%8C%D8%AA-%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D8%AD%D9%85%D8%B1-%D8%B3%DB%8C%D8%B3%D8%AA%D8%A7%D9%86-%D9%88-%D8%A8%D9%84%D9%88%DA%86%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B2%D8%B1%D8%A2%D8%A8%D8%A7%D8%AF",
+          "canonical": "https://www.isna.ir/news/1405101207204/%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%87-%D8%A7%D9%85%D8%AF%D8%A7%D8%AF-%D9%88-%D9%86%D8%AC%D8%A7%D8%AA-%D8%AC%D9%85%D8%B9%DB%8C%D8%AA-%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D8%AD%D9%85%D8%B1-%D8%B3%DB%8C%D8%B3%D8%AA%D8%A7%D9%86-%D9%88-%D8%A8%D9%84%D9%88%DA%86%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B2%D8%B1%D8%A2%D8%A8%D8%A7%D8%AF",
+          "published": "Sat, 02 Jan 2027 08:12:50 GMT",
+          "summary": "مدیر عامل جمعیت هلال احمر سیستان و بلوچستان مجروح شدن یکی از امدادگران این نهاد امدادی را در شهرستان ساحلی زرآباد واقع در جنوب استان بر اثر حمله دشمن آمریکایی - صهیونی تایید کرد.",
+          "keys": [
+            "url:f3e92a6b4b7955de",
+            "title:8075911185d32ad7"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "ilna",
+          "sourceName": "ایلنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "دشمنان آمریکایی و صهیونیستی آغاز سقوط و پایان خود را رقم زدند",
+          "link": "https://www.ilna.ir/fa/tiny/news-1887913",
+          "canonical": "https://www.ilna.ir/fa/tiny/news-1887913",
+          "published": "Sat, 02 Jan 2027 07:55:32 +0000",
+          "summary": "سخنگوی قرارگاه مرکزی خاتم الانبیا (ص) در پیامی تصریح کرد: دشمنان آمریکایی و صهیونیستی با تجاوز مجدد، آغاز سقوط و پایان خود را رقم زدند.",
+          "keys": [
+            "url:b1b66c6bdd8a44ec",
+            "title:448da74a5af263be"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
           ]
         }
       ]
@@ -4571,7 +4911,7 @@
         "years"
       ],
       "firstSeenAt": "2027-01-02T07:29:48.361Z",
-      "lastSeenAt": "2027-01-02T07:29:48.361Z",
+      "lastSeenAt": "2027-01-02T08:18:07.230Z",
       "candidates": [
         {
           "sourceId": "bbc-world",
@@ -4590,72 +4930,6 @@
           "categoryHint": "world",
           "sourceCategories": [
             "world"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "urgent-4506ea1b2b5b0f02",
-      "seed": [
-        "بهاباد",
-        "استان",
-        "یزد",
-        "زلزله",
-        "هایی",
-        "بزرگای۴",
-        "لرزید",
-        "ثبت",
-        "قائمیه",
-        "زمینلرزه",
-        "بزرگای",
-        "ضمن"
-      ],
-      "tokens": [
-        "بهاباد",
-        "استان",
-        "یزد",
-        "زلزله",
-        "هایی",
-        "بزرگای۴",
-        "لرزید",
-        "ثبت",
-        "قائمیه",
-        "زمینلرزه",
-        "بزرگای",
-        "ضمن",
-        "آنکه",
-        "فارس",
-        "حصارگرمخان",
-        "خراسان",
-        "شمالی",
-        "نایبند",
-        "جنوبی",
-        "چقابل",
-        "لرستان",
-        "بیش",
-        "تجربه"
-      ],
-      "firstSeenAt": "2027-01-02T01:43:24.712Z",
-      "lastSeenAt": "2027-01-02T01:43:24.712Z",
-      "candidates": [
-        {
-          "sourceId": "isna",
-          "sourceName": "ایسنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "بهاباد استان یزد با زلزله‌هایی به بزرگای۴.۴ و ۳.۲ لرزید/ثبت زلزله ۳.۹ در قائمیه",
-          "link": "https://www.isna.ir/news/1405101106784/%D8%A8%D9%87%D8%A7%D8%A8%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DB%8C%D8%B2%D8%AF-%D8%A8%D8%A7-%D8%B2%D9%84%D8%B2%D9%84%D9%87-%D9%87%D8%A7%DB%8C%DB%8C-%D8%A8%D9%87-%D8%A8%D8%B2%D8%B1%DA%AF%D8%A7%DB%8C%DB%B4-%DB%B4-%D9%88-%DB%B3-%DB%B2-%D9%84%D8%B1%D8%B2%DB%8C%D8%AF-%D8%AB%D8%A8%D8%AA-%D8%B2%D9%84%D8%B2%D9%84%D9%87",
-          "canonical": "https://www.isna.ir/news/1405101106784/%D8%A8%D9%87%D8%A7%D8%A8%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DB%8C%D8%B2%D8%AF-%D8%A8%D8%A7-%D8%B2%D9%84%D8%B2%D9%84%D9%87-%D9%87%D8%A7%DB%8C%DB%8C-%D8%A8%D9%87-%D8%A8%D8%B2%D8%B1%DA%AF%D8%A7%DB%8C%DB%B4-%DB%B4-%D9%88-%DB%B3-%DB%B2-%D9%84%D8%B1%D8%B2%DB%8C%D8%AF-%D8%AB%D8%A8%D8%AA-%D8%B2%D9%84%D8%B2%D9%84%D9%87",
-          "published": "Sat, 02 Jan 2027 01:35:00 GMT",
-          "summary": "بهاباد استان یزد با زمینلرزه‌ای به بزرگای ۴.۴ لرزید، ضمن آنکه قائمیه فارس، حصارگرمخان خراسان شمالی، نایبند خراسان جنوبی و چقابل لرستان نیز زلزله‌هایی با بزرگای ۳ و بیش از ۳ را تجربه کردند.",
-          "keys": [
-            "url:01ec15969064cc1c",
-            "title:74f6614b1907da8c"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
           ]
         }
       ]
@@ -6044,6 +6318,27 @@
       "title": "🚨 آمریکا و اسرائیل حملات نظامی گسترده‌ای را علیه ایران آغاز کردند",
       "text": "🚨 آمریکا و اسرائیل حملات نظامی گسترده‌ای را علیه ایران آغاز کردند What we know about US and Israel's latest strikes on Iran",
       "slot": "2027-01-02T10:50"
+    },
+    {
+      "tokens": [
+        "ایران",
+        "سمت",
+        "مرکز",
+        "شمال",
+        "اسرائیل",
+        "موشک",
+        "شلیک",
+        "آژیر",
+        "خطر",
+        "۲۰۰",
+        "نقطه",
+        "صدا",
+        "درآمد"
+      ],
+      "at": "2027-01-02T08:19:24.551Z",
+      "title": "🚨 ایران به سمت مرکز و شمال اسرائیل موشک شلیک کرد",
+      "text": "🚨 ایران به سمت مرکز و شمال اسرائیل موشک شلیک کرد شلیک موشک به اسرائیل/ آژیر خطر در ۲۰۰ نقطه به صدا درآمد",
+      "slot": "2027-01-02T11:40"
     }
   ],
   "lastCardDate": "2027-01-02",
@@ -6185,5 +6480,5 @@
       "text": "تاریخ ها رو چک کن کی گفتم اینهمه مشکل رو معلوم نیست کی وصل بشم خودم به نت"
     }
   ],
-  "lastTickAt": "2027-01-02T07:29:48.361Z"
+  "lastTickAt": "2027-01-02T08:18:07.230Z"
 }
