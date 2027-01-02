@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T10:20:26.589Z",
+  "updatedAt": "2027-01-02T10:56:35.992Z",
   "seen": {
     "url:8b597615cac09df4": {
       "at": "2027-01-01T23:26:51.703Z",
@@ -2091,6 +2091,156 @@
       "at": "2027-01-02T10:19:03.413Z",
       "sourceId": "ilna",
       "title": "بابک خواجه‌پاشا: تا مرگ آل شیطان کنار این خاک و پرچمیم"
+    },
+    "url:e89ded99768493a1": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "nytimes-world",
+      "title": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes"
+    },
+    "title:a48fcf977eb3334a": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "nytimes-world",
+      "title": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes"
+    },
+    "url:77720750bdc39137": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "france24",
+      "title": "Middle East war reignites with major US, Israeli strikes, Iran retaliation"
+    },
+    "title:25df10ca99187fdc": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "france24",
+      "title": "Middle East war reignites with major US, Israeli strikes, Iran retaliation"
+    },
+    "url:255b904f8ad5d22f": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "france24",
+      "title": "Middle East: US and Israel target Iran's leadership in overnight strikes"
+    },
+    "title:d98fbf4c2990c362": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "france24",
+      "title": "Middle East: US and Israel target Iran's leadership in overnight strikes"
+    },
+    "url:fdf668b030d8f4c2": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "france24",
+      "title": "Iran war reignited with new strikes from US and Israel"
+    },
+    "title:fb58061331d28875": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "france24",
+      "title": "Iran war reignited with new strikes from US and Israel"
+    },
+    "url:87bffd1ba95efa40": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "aljazeera",
+      "title": "As US, Israel resume strikes on Iran, what happens next?"
+    },
+    "title:3f9506c4feea43de": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "aljazeera",
+      "title": "As US, Israel resume strikes on Iran, what happens next?"
+    },
+    "url:851af0b265443c4c": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "jpost",
+      "title": "Trump posts graphic of reported explosions and strikes, spanning 159 locations across Iran"
+    },
+    "title:3d48b5d0e2da6b5b": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "jpost",
+      "title": "Trump posts graphic of reported explosions and strikes, spanning 159 locations across Iran"
+    },
+    "url:774f4b01acf8fcd2": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "france24",
+      "title": "US Democrats vow to stop Donald Trump's 'war of choice' in Iran"
+    },
+    "title:156417c5c234c8a2": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "france24",
+      "title": "US Democrats vow to stop Donald Trump's 'war of choice' in Iran"
+    },
+    "url:8d004b112d0306c9": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "irna",
+      "title": "تجاوز به ایران زیر فشار مخالفت جهانی؛ از اعتراض احزاب و دولت ها تا مخالفت در داخل آمریکا"
+    },
+    "title:57c1c198505a295b": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "irna",
+      "title": "تجاوز به ایران زیر فشار مخالفت جهانی؛ از اعتراض احزاب و دولت ها تا مخالفت در داخل آمریکا"
+    },
+    "url:bfa2275404b9044a": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "isna",
+      "title": "از تصفیه شیرابه زباله تا گلخانه هوشمند؛ فناوری‌های محیط‌زیستی به بازار رسیدند"
+    },
+    "title:3a31384d8e4bd2c6": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "isna",
+      "title": "از تصفیه شیرابه زباله تا گلخانه هوشمند؛ فناوری‌های محیط‌زیستی به بازار رسیدند"
+    },
+    "url:113c47db3752df1b": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "khabaronline",
+      "title": "اردوی تیم فوتبال امید لغو شد/ درخواست فدراسیون برای تخلیه مرکز ملی توسط امیدها"
+    },
+    "title:340bdf512f8aa655": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "khabaronline",
+      "title": "اردوی تیم فوتبال امید لغو شد/ درخواست فدراسیون برای تخلیه مرکز ملی توسط امیدها"
+    },
+    "url:03c66e6adbe531a7": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "ilna",
+      "title": "خاتمی: ایرانیان در دفاع از وحدت ملی هوشیار و اثرگذار باشند"
+    },
+    "title:ffefca9f1cc5d7f4": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "ilna",
+      "title": "خاتمی: ایرانیان در دفاع از وحدت ملی هوشیار و اثرگذار باشند"
+    },
+    "url:58aae85f8b843c41": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "ilna",
+      "title": "پزشکیان شهادت علی باقری کنی را تسلیت گفت"
+    },
+    "title:3b3200e05d5b6c8e": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "ilna",
+      "title": "پزشکیان شهادت علی باقری کنی را تسلیت گفت"
+    },
+    "url:309dd66cd8300cd7": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "ilna",
+      "title": "اینزاگی برگشت و رونالدو را شکست داد؛ ضربه بزرگ الهلال به رؤیای قهرمانی النصر"
+    },
+    "title:2ae1d6a350f90ab7": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "ilna",
+      "title": "اینزاگی برگشت و رونالدو را شکست داد؛ ضربه بزرگ الهلال به رؤیای قهرمانی النصر"
+    },
+    "url:b9098029535283f4": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "khabaronline",
+      "title": "واکنش وحید جلیلی به شهادت برادرش سعید جلیلی"
+    },
+    "title:f7f7ffb8eb195a88": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "khabaronline",
+      "title": "واکنش وحید جلیلی به شهادت برادرش سعید جلیلی"
+    },
+    "url:d07bed8e35bd3879": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "france24",
+      "title": "US and Israel target Iran's leadership in overnight strikes relaunching war"
+    },
+    "title:a36c1751f9db8314": {
+      "at": "2027-01-02T10:55:02.719Z",
+      "sourceId": "france24",
+      "title": "US and Israel target Iran's leadership in overnight strikes relaunching war"
     }
   },
   "slots": {
@@ -2179,6 +2329,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2027-01-02T10:20:26.587Z"
+    },
+    "2027-01-02T14:20": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2027-01-02T10:56:35.991Z"
     }
   },
   "published": [
@@ -4291,6 +4446,31 @@
       "method": "sendPhoto",
       "slot": "2027-01-02T13:40",
       "at": "2027-01-02T10:20:26.564Z"
+    },
+    {
+      "title": "🚨 حملات جدید آمریکا و اسرائیل به ایران آغاز شد",
+      "category": "world",
+      "post_type": "breaking",
+      "importance": 5,
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2027/01/epa_6b385a2a8a77-1798855210.jpg?resize=1920%2C1440",
+      "source_url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+      "sourceId": "aljazeera",
+      "sourceName": "Al Jazeera",
+      "origin": "foreign",
+      "lang": "en",
+      "dedupe_key": "iran-us-israel-strikes",
+      "sourceTitle": "As US, Israel resume strikes on Iran, what happens next?",
+      "sourcePublished": "Sat, 02 Jan 2027 10:00:45 +0000",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "urgent": true,
+      "messageId": 189,
+      "method": "sendPhoto",
+      "slot": "2027-01-02T14:20",
+      "at": "2027-01-02T10:56:35.971Z"
     }
   ],
   "urgentPending": [
@@ -4418,10 +4598,24 @@
         "اطراف",
         "خرمشهر",
         "شهر",
-        "نفر"
+        "نفر",
+        "تجمع",
+        "تبریز",
+        "محکومیت",
+        "مردمی",
+        "رژیم",
+        "کشورمان",
+        "صبح",
+        "۱۴۰۵",
+        "حضور",
+        "اقشار",
+        "مختلف",
+        "برگزار",
+        "اهواز",
+        "بیرجند"
       ],
       "firstSeenAt": "2027-01-02T08:18:07.230Z",
-      "lastSeenAt": "2027-01-02T09:01:52.865Z",
+      "lastSeenAt": "2027-01-02T10:55:02.719Z",
       "candidates": [
         {
           "sourceId": "isna",
@@ -4562,6 +4756,66 @@
             "iran",
             "economy"
           ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "تجمع مردم تبریز در محکومیت حمله آمریکا به ایران",
+          "link": "https://www.irna.ir/photo/86366112/%D8%AA%D8%AC%D9%85%D8%B9-%D9%85%D8%B1%D8%AF%D9%85-%D8%AA%D8%A8%D8%B1%DB%8C%D8%B2-%D8%AF%D8%B1-%D9%85%D8%AD%DA%A9%D9%88%D9%85%DB%8C%D8%AA-%D8%AD%D9%85%D9%84%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+          "canonical": "https://www.irna.ir/photo/86366112/%D8%AA%D8%AC%D9%85%D8%B9-%D9%85%D8%B1%D8%AF%D9%85-%D8%AA%D8%A8%D8%B1%DB%8C%D8%B2-%D8%AF%D8%B1-%D9%85%D8%AD%DA%A9%D9%88%D9%85%DB%8C%D8%AA-%D8%AD%D9%85%D9%84%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+          "published": "Sat, 02 Jan 2027 10:53:41 GMT",
+          "summary": "تجمع مردمی در محکومیت حمله آمریکا و رژیم صهیونیستی به کشورمان، صبح شنبه (۱۲ دی ۱۴۰۵) با حضور اقشار مختلف مردم تبریز برگزار شد.",
+          "keys": [
+            "url:6384de04ee2c64fe",
+            "title:d273234ca8e577d8"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "تجمع مردم اهواز در محکومیت حمله آمریکا به ایران",
+          "link": "https://www.irna.ir/photo/86366066/%D8%AA%D8%AC%D9%85%D8%B9-%D9%85%D8%B1%D8%AF%D9%85-%D8%A7%D9%87%D9%88%D8%A7%D8%B2-%D8%AF%D8%B1-%D9%85%D8%AD%DA%A9%D9%88%D9%85%DB%8C%D8%AA-%D8%AD%D9%85%D9%84%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+          "canonical": "https://www.irna.ir/photo/86366066/%D8%AA%D8%AC%D9%85%D8%B9-%D9%85%D8%B1%D8%AF%D9%85-%D8%A7%D9%87%D9%88%D8%A7%D8%B2-%D8%AF%D8%B1-%D9%85%D8%AD%DA%A9%D9%88%D9%85%DB%8C%D8%AA-%D8%AD%D9%85%D9%84%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+          "published": "Sat, 02 Jan 2027 10:51:11 GMT",
+          "summary": "تجمع مردمی در محکومیت حمله آمریکا و رژیم صهیونیستی به کشورمان، صبح شنبه (۱۲ دی ۱۴۰۵) با حضور اقشار مختلف مردم اهواز برگزار شد.",
+          "keys": [
+            "url:f2843f6a9b47d782",
+            "title:8f0fc621e863ef1d"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "تجمع مردم بیرجند در محکومیت حمله آمریکا به ایران",
+          "link": "https://www.irna.ir/photo/86366063/%D8%AA%D8%AC%D9%85%D8%B9-%D9%85%D8%B1%D8%AF%D9%85-%D8%A8%DB%8C%D8%B1%D8%AC%D9%86%D8%AF-%D8%AF%D8%B1-%D9%85%D8%AD%DA%A9%D9%88%D9%85%DB%8C%D8%AA-%D8%AD%D9%85%D9%84%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+          "canonical": "https://www.irna.ir/photo/86366063/%D8%AA%D8%AC%D9%85%D8%B9-%D9%85%D8%B1%D8%AF%D9%85-%D8%A8%DB%8C%D8%B1%D8%AC%D9%86%D8%AF-%D8%AF%D8%B1-%D9%85%D8%AD%DA%A9%D9%88%D9%85%DB%8C%D8%AA-%D8%AD%D9%85%D9%84%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+          "published": "Sat, 02 Jan 2027 10:49:49 GMT",
+          "summary": "تجمع مردمی در محکومیت حمله آمریکا و رژیم صهیونیستی به کشورمان، صبح شنبه (۱۲ دی ۱۴۰۵) با حضور اقشار مختلف مردم بیرجند برگزار شد.",
+          "keys": [
+            "url:22480ccb62aec5c9",
+            "title:e8ec12cc8609b875"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
         }
       ]
     },
@@ -4598,10 +4852,42 @@
         "گروه",
         "جرف",
         "النصر",
-        "داد"
+        "داد",
+        "النشره",
+        "وارد",
+        "جنگ",
+        "شود",
+        "همزمان",
+        "تداوم",
+        "حملات",
+        "صهیوآمریکایی",
+        "ایران",
+        "احتمال",
+        "ورود",
+        "لبنان",
+        "درگیری",
+        "پرسش",
+        "های",
+        "اصلی",
+        "فضای",
+        "سیاسی",
+        "تبدیل",
+        "موضوعی",
+        "توجه",
+        "پیامدهای",
+        "احتمالی",
+        "گسترش",
+        "نگرانی",
+        "تشدید",
+        "بحران",
+        "موج",
+        "تخریب",
+        "آوارگی",
+        "افزایش",
+        "داده"
       ],
       "firstSeenAt": "2027-01-02T09:01:52.865Z",
-      "lastSeenAt": "2027-01-02T09:01:52.865Z",
+      "lastSeenAt": "2027-01-02T10:55:02.719Z",
       "candidates": [
         {
           "sourceId": "ilna",
@@ -4621,6 +4907,253 @@
           "sourceCategories": [
             "iran",
             "economy"
+          ]
+        },
+        {
+          "sourceId": "ilna",
+          "sourceName": "ایلنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "النشره: آیا حزب‌الله وارد جنگ می‌شود؟",
+          "link": "https://www.ilna.ir/fa/tiny/news-1888052",
+          "canonical": "https://www.ilna.ir/fa/tiny/news-1888052",
+          "published": "Sat, 02 Jan 2027 10:47:32 +0000",
+          "summary": "همزمان با تداوم حملات صهیوآمریکایی علیه ایران، احتمال ورود حزب‌الله لبنان به این درگیری به یکی از پرسش‌های اصلی در فضای سیاسی و امنیتی لبنان تبدیل شده است؛ موضوعی که با توجه به پیامدهای احتمالی گسترش جنگ، نگرانی‌ها درباره تشدید بحران و موج تازه‌ای از تخریب و آوارگی در این کشور را افزایش داده است.",
+          "keys": [
+            "url:2feb4ed19eaee4b2",
+            "title:7cb52ad2eff9d067"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-bccab5df81c85a38",
+      "seed": [
+        "تداوم",
+        "فعالیت",
+        "سفارت",
+        "روسیه",
+        "تهران",
+        "حملات",
+        "ایران",
+        "تجاوزکارانه",
+        "مسکو",
+        "ایرنا",
+        "فدراسیون",
+        "بیانیه"
+      ],
+      "tokens": [
+        "تداوم",
+        "فعالیت",
+        "سفارت",
+        "روسیه",
+        "تهران",
+        "حملات",
+        "ایران",
+        "تجاوزکارانه",
+        "مسکو",
+        "ایرنا",
+        "فدراسیون",
+        "بیانیه",
+        "اعلام",
+        "شرایط",
+        "ترین",
+        "اقدام",
+        "غیرقانونی",
+        "دلیل",
+        "ایالات",
+        "متحده",
+        "اسرائیل",
+        "طبق",
+        "روال",
+        "معمول",
+        "کار",
+        "ادامه",
+        "دهد"
+      ],
+      "firstSeenAt": "2027-01-02T10:55:02.719Z",
+      "lastSeenAt": "2027-01-02T10:55:02.719Z",
+      "candidates": [
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "تداوم فعالیت سفارت روسیه در تهران؛ حملات به ایران، تجاوزکارانه است",
+          "link": "https://www.irna.ir/news/86366305/%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%B3%D9%81%D8%A7%D8%B1%D8%AA-%D8%B1%D9%88%D8%B3%DB%8C%D9%87-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%DA%A9%D8%A7%D8%B1%D8%A7%D9%86%D9%87",
+          "canonical": "https://www.irna.ir/news/86366305/%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%B3%D9%81%D8%A7%D8%B1%D8%AA-%D8%B1%D9%88%D8%B3%DB%8C%D9%87-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%DA%A9%D8%A7%D8%B1%D8%A7%D9%86%D9%87",
+          "published": "Sat, 02 Jan 2027 10:54:44 GMT",
+          "summary": "مسکو- ایرنا- سفارت فدراسیون روسیه در تهران در بیانیه‌ای اعلام کرد که در شرایط «تازه‌ترین اقدام تجاوزکارانه، غیرقانونی و بی‌دلیل ایالات متحده و اسرائیل علیه ایران» طبق روال معمول به کار خود ادامه می‌دهد.",
+          "keys": [
+            "url:ad010e0aa1ed8ca9",
+            "title:be41bdb5356885ab"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-a87537424dbc1cab",
+      "seed": [
+        "فرمانده",
+        "سپاه",
+        "تنها",
+        "ملت",
+        "ایران",
+        "تعیین",
+        "کننده",
+        "پایان",
+        "جنگ",
+        "خواهد",
+        "پاسداران",
+        "انقلاب"
+      ],
+      "tokens": [
+        "فرمانده",
+        "سپاه",
+        "تنها",
+        "ملت",
+        "ایران",
+        "تعیین",
+        "کننده",
+        "پایان",
+        "جنگ",
+        "خواهد",
+        "پاسداران",
+        "انقلاب",
+        "اسلامی",
+        "تصریح",
+        "توکل",
+        "خداوند",
+        "متعال",
+        "جوزف",
+        "عون",
+        "خواستار",
+        "عدم",
+        "دخالت",
+        "لبنان",
+        "آمریکا",
+        "اسرائیل",
+        "رییس",
+        "جمهور",
+        "مداخله",
+        "پیامدهای",
+        "درگیری",
+        "نظامی",
+        "میان",
+        "لزوم",
+        "پایبندی",
+        "تصمیمات",
+        "مستقل",
+        "ملی",
+        "جلوگیری",
+        "بحران",
+        "های",
+        "تأکید",
+        "تحلیلگر",
+        "گروه",
+        "اوراسیا",
+        "حمله",
+        "همان",
+        "سناریوی",
+        "شکست",
+        "خورده",
+        "قبلی",
+        "تکرار",
+        "کنند",
+        "ارشد",
+        "امور",
+        "نفت",
+        "پیامی",
+        "شبکه",
+        "اجتماعی",
+        "ایکس",
+        "نوشت",
+        "اهداف",
+        "ظاهری",
+        "موج",
+        "حملات",
+        "شامل",
+        "تضعیف",
+        "برنامه",
+        "هسته",
+        "بردن",
+        "توان",
+        "موشکی",
+        "تغییر",
+        "محاسبات",
+        "رهبری",
+        "دقیقا",
+        "اهدافی"
+      ],
+      "firstSeenAt": "2027-01-02T09:01:52.865Z",
+      "lastSeenAt": "2027-01-02T10:55:02.719Z",
+      "candidates": [
+        {
+          "sourceId": "isna",
+          "sourceName": "ایسنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "فرمانده کل سپاه: تنها ملت ایران تعیین‌کنندهٔ پایان جنگ خواهد بود",
+          "link": "https://www.isna.ir/news/1405101207282/%D9%81%D8%B1%D9%85%D8%A7%D9%86%D8%AF%D9%87-%DA%A9%D9%84-%D8%B3%D9%BE%D8%A7%D9%87-%D8%AA%D9%86%D9%87%D8%A7-%D9%85%D9%84%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%AC%D9%86%DA%AF-%D8%AE%D9%88%D8%A7%D9%87%D8%AF",
+          "canonical": "https://www.isna.ir/news/1405101207282/%D9%81%D8%B1%D9%85%D8%A7%D9%86%D8%AF%D9%87-%DA%A9%D9%84-%D8%B3%D9%BE%D8%A7%D9%87-%D8%AA%D9%86%D9%87%D8%A7-%D9%85%D9%84%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%AC%D9%86%DA%AF-%D8%AE%D9%88%D8%A7%D9%87%D8%AF",
+          "published": "Sat, 02 Jan 2027 09:02:20 GMT",
+          "summary": "فرمانده کل سپاه پاسداران انقلاب اسلامی تصریح کرد: با توکل به خداوند متعال، تنها ملت ایران تعیین‌کنندهٔ پایان جنگ خواهد بود.",
+          "keys": [
+            "url:c98b3c24f66caf55",
+            "title:f82acdc028472a7a"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "جوزف عون خواستار عدم دخالت لبنان در جنگ آمریکا، اسرائیل و ایران شد",
+          "link": "https://www.khabaronline.ir/tiny/news-2321782",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321782",
+          "published": "Sat, 02 Jan 2027 08:45:18 +0000",
+          "summary": "جوزف عون، رییس جمهور لبنان خواستار عدم مداخله این کشور در پیامدهای درگیری نظامی میان آمریکا، اسرائیل و ایران شد و بر لزوم پایبندی به تصمیمات مستقل ملی برای جلوگیری از بحران‌های جدید تأکید کرد.",
+          "keys": [
+            "url:e01130233f5b6ccd",
+            "title:78b5798ad39de0ec"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "تحلیلگر گروه اوراسیا: آمریکا و اسرائیل در حمله به ایران همان سناریوی شکست‌خورده قبلی را تکرار می‌کنند",
+          "link": "https://www.khabaronline.ir/tiny/news-2321778",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321778",
+          "published": "Sat, 02 Jan 2027 10:28:59 +0000",
+          "summary": "تحلیلگر ارشد امور ایران و نفت در گروه اوراسیا در پیامی در شبکه اجتماعی ایکس نوشت که اهداف ظاهری موج جدید حملات آمریکا و اسرائیل، شامل تضعیف برنامه هسته‌ای، از بین بردن توان موشکی و تغییر محاسبات رهبری ایران است. او تأکید کرد که این دقیقاً همان اهدافی است که در جنگ‌های ژوئن ۲۰۲۵ و فوریه تا آوریل ۲۰۲۶ دنبال شد و عمدتاً ناکام ماند.",
+          "keys": [
+            "url:0d9520eb7a8f72ae",
+            "title:fd7bfc55a52495fb"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
           ]
         }
       ]
@@ -4828,103 +5361,83 @@
       ]
     },
     {
-      "id": "urgent-a87537424dbc1cab",
+      "id": "urgent-98c96b0d7bd500fa",
       "seed": [
-        "فرمانده",
-        "سپاه",
-        "تنها",
-        "ملت",
-        "ایران",
-        "تعیین",
-        "کننده",
-        "پایان",
-        "جنگ",
-        "خواهد",
-        "پاسداران",
-        "انقلاب"
+        "fire",
+        "breaks",
+        "embassy",
+        "riyadh",
+        "following",
+        "iranian",
+        "strike",
+        "img",
+        "align",
+        "right",
+        "src",
+        "https"
       ],
       "tokens": [
-        "فرمانده",
-        "سپاه",
-        "تنها",
-        "ملت",
-        "ایران",
-        "تعیین",
-        "کننده",
-        "پایان",
-        "جنگ",
-        "خواهد",
-        "پاسداران",
-        "انقلاب",
-        "اسلامی",
-        "تصریح",
-        "توکل",
-        "خداوند",
-        "متعال",
-        "جوزف",
-        "عون",
-        "خواستار",
-        "عدم",
-        "دخالت",
-        "لبنان",
-        "آمریکا",
-        "اسرائیل",
-        "رییس",
-        "جمهور",
-        "مداخله",
-        "پیامدهای",
-        "درگیری",
-        "نظامی",
-        "میان",
-        "لزوم",
-        "پایبندی",
-        "تصمیمات",
-        "مستقل",
-        "ملی",
-        "جلوگیری",
-        "بحران",
-        "های",
-        "تأکید"
+        "fire",
+        "breaks",
+        "embassy",
+        "riyadh",
+        "following",
+        "iranian",
+        "strike",
+        "img",
+        "align",
+        "right",
+        "src",
+        "https",
+        "images",
+        "jpost",
+        "com",
+        "image",
+        "upload",
+        "auto",
+        "lossy",
+        "fill",
+        "faces",
+        "center",
+        "alt",
+        "headquarters",
+        "pictured",
+        "march",
+        "hit",
+        "drone",
+        "strikes",
+        "earlier",
+        "photo",
+        "credit",
+        "afp",
+        "via",
+        "getty",
+        "title",
+        "according",
+        "person",
+        "area",
+        "heard"
       ],
-      "firstSeenAt": "2027-01-02T09:01:52.865Z",
-      "lastSeenAt": "2027-01-02T09:01:52.865Z",
+      "firstSeenAt": "2027-01-02T10:55:02.719Z",
+      "lastSeenAt": "2027-01-02T10:55:02.719Z",
       "candidates": [
         {
-          "sourceId": "isna",
-          "sourceName": "ایسنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "فرمانده کل سپاه: تنها ملت ایران تعیین‌کنندهٔ پایان جنگ خواهد بود",
-          "link": "https://www.isna.ir/news/1405101207282/%D9%81%D8%B1%D9%85%D8%A7%D9%86%D8%AF%D9%87-%DA%A9%D9%84-%D8%B3%D9%BE%D8%A7%D9%87-%D8%AA%D9%86%D9%87%D8%A7-%D9%85%D9%84%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%AC%D9%86%DA%AF-%D8%AE%D9%88%D8%A7%D9%87%D8%AF",
-          "canonical": "https://www.isna.ir/news/1405101207282/%D9%81%D8%B1%D9%85%D8%A7%D9%86%D8%AF%D9%87-%DA%A9%D9%84-%D8%B3%D9%BE%D8%A7%D9%87-%D8%AA%D9%86%D9%87%D8%A7-%D9%85%D9%84%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%AC%D9%86%DA%AF-%D8%AE%D9%88%D8%A7%D9%87%D8%AF",
-          "published": "Sat, 02 Jan 2027 09:02:20 GMT",
-          "summary": "فرمانده کل سپاه پاسداران انقلاب اسلامی تصریح کرد: با توکل به خداوند متعال، تنها ملت ایران تعیین‌کنندهٔ پایان جنگ خواهد بود.",
+          "sourceId": "jpost",
+          "sourceName": "Jerusalem Post",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Fire breaks out in US Embassy in Riyadh following Iranian strike - report",
+          "link": "https://www.jpost.com/middle-east/article-920103",
+          "canonical": "https://www.jpost.com/middle-east/article-920103",
+          "published": "Sat, 02 Jan 2027 09:07:48 GMT",
+          "summary": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2400,w_3600/753350' alt='The US embassy headquarters in Riyadh is pictured on March 3, 2026, after it was hit by drone strikes earlier (photo credit: AFP VIA GETTY IMAGES)' title='The US embassy headquarters in Riyadh is pictured on March 3, 2026, after it was hit by drone strikes earlier (photo credit: AFP VIA GETTY IMAGES)' /><br />According to the report, a person in the area said he heard three explosions and then saw smoke coming from the area of the embassy.<br />",
           "keys": [
-            "url:c98b3c24f66caf55",
-            "title:f82acdc028472a7a"
+            "url:9dca49a13206188c",
+            "title:13e222c77ba49a5e"
           ],
-          "categoryHint": "iran",
+          "categoryHint": "world",
           "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "khabaronline",
-          "sourceName": "خبرآنلاین",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "جوزف عون خواستار عدم دخالت لبنان در جنگ آمریکا، اسرائیل و ایران شد",
-          "link": "https://www.khabaronline.ir/tiny/news-2321782",
-          "canonical": "https://www.khabaronline.ir/tiny/news-2321782",
-          "published": "Sat, 02 Jan 2027 08:45:18 +0000",
-          "summary": "جوزف عون، رییس جمهور لبنان خواستار عدم مداخله این کشور در پیامدهای درگیری نظامی میان آمریکا، اسرائیل و ایران شد و بر لزوم پایبندی به تصمیمات مستقل ملی برای جلوگیری از بحران‌های جدید تأکید کرد.",
-          "keys": [
-            "url:e01130233f5b6ccd",
-            "title:78b5798ad39de0ec"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
+            "world",
             "iran"
           ]
         }
@@ -5031,7 +5544,7 @@
         "years"
       ],
       "firstSeenAt": "2027-01-02T07:29:48.361Z",
-      "lastSeenAt": "2027-01-02T10:19:03.413Z",
+      "lastSeenAt": "2027-01-02T10:55:02.719Z",
       "candidates": [
         {
           "sourceId": "bbc-world",
@@ -6505,10 +7018,71 @@
       "title": "🚨 کامران دانشجو وزیر اسبق علوم در حمله آمریکا و اسرائیل به شهادت رسید",
       "text": "🚨 کامران دانشجو وزیر اسبق علوم در حمله آمریکا و اسرائیل به شهادت رسید کامران دانشجو به همراه همسر و فرزندش به شهادت رسید",
       "slot": "2027-01-02T13:40"
+    },
+    {
+      "tokens": [
+        "تکراری",
+        "جنگ",
+        "شروع",
+        "کلی",
+        "اتفاق",
+        "افتاده",
+        "قبلا",
+        "خبری",
+        "رفته",
+        "بازم",
+        "زده"
+      ],
+      "at": "2027-01-02T10:34:52.000Z",
+      "title": "تکراری جنگ شروع شده کلی اتفاق افتاده قبلا هم خبری رفته بازم زده جنگ شروع شد",
+      "text": "تکراری جنگ شروع شده کلی اتفاق افتاده قبلا هم خبری رفته بازم زده جنگ شروع شد",
+      "slot": "manual"
+    },
+    {
+      "tokens": [
+        "پوک",
+        "معنی",
+        "تیتر",
+        "داره",
+        "میگه",
+        "کارهایی",
+        "انجام",
+        "ندید",
+        "بعد",
+        "متن",
+        "هیچ",
+        "آورده",
+        "نداره",
+        "مورد",
+        "تیترش"
+      ],
+      "at": "2027-01-02T10:36:04.000Z",
+      "title": "خبر پوک و بی معنی خب تیتر داره میگه چه کارهایی انجام ندید بعد تو کل متن هیچ آورد",
+      "text": "خبر پوک و بی معنی خب تیتر داره میگه چه کارهایی انجام ندید بعد تو کل متن هیچ آورده ای نداره در مورد تیترش",
+      "slot": "manual"
+    },
+    {
+      "tokens": [
+        "حملات",
+        "آمریکا",
+        "اسرائیل",
+        "ایران",
+        "آغاز",
+        "israel",
+        "resume",
+        "strikes",
+        "iran",
+        "happens",
+        "next"
+      ],
+      "at": "2027-01-02T10:56:35.971Z",
+      "title": "🚨 حملات جدید آمریکا و اسرائیل به ایران آغاز شد",
+      "text": "🚨 حملات جدید آمریکا و اسرائیل به ایران آغاز شد As US, Israel resume strikes on Iran, what happens next?",
+      "slot": "2027-01-02T14:20"
     }
   ],
   "lastCardDate": "2027-01-02",
-  "telegramOffset": 540169693,
+  "telegramOffset": 540169696,
   "manualPosts": [
     {
       "messageId": 163,
@@ -6644,7 +7218,47 @@
         "خودم"
       ],
       "text": "تاریخ ها رو چک کن کی گفتم اینهمه مشکل رو معلوم نیست کی وصل بشم خودم به نت"
+    },
+    {
+      "messageId": 187,
+      "at": "2027-01-02T10:34:52.000Z",
+      "tokens": [
+        "تکراری",
+        "جنگ",
+        "شروع",
+        "کلی",
+        "اتفاق",
+        "افتاده",
+        "قبلا",
+        "خبری",
+        "رفته",
+        "بازم",
+        "زده"
+      ],
+      "text": "تکراری جنگ شروع شده کلی اتفاق افتاده قبلا هم خبری رفته بازم زده جنگ شروع شد"
+    },
+    {
+      "messageId": 188,
+      "at": "2027-01-02T10:36:04.000Z",
+      "tokens": [
+        "پوک",
+        "معنی",
+        "تیتر",
+        "داره",
+        "میگه",
+        "کارهایی",
+        "انجام",
+        "ندید",
+        "بعد",
+        "متن",
+        "هیچ",
+        "آورده",
+        "نداره",
+        "مورد",
+        "تیترش"
+      ],
+      "text": "خبر پوک و بی معنی خب تیتر داره میگه چه کارهایی انجام ندید بعد تو کل متن هیچ آورده ای نداره در مورد تیترش"
     }
   ],
-  "lastTickAt": "2027-01-02T10:19:03.413Z"
+  "lastTickAt": "2027-01-02T10:55:02.719Z"
 }
