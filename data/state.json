@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T04:19:08.769Z",
+  "updatedAt": "2027-01-02T05:07:36.128Z",
   "seen": {
     "url:8b597615cac09df4": {
       "at": "2027-01-01T23:26:51.703Z",
@@ -843,12 +843,12 @@
       "title": "برنی سندرز: ترامپ از کنترل خارج شده است"
     },
     "url:847618b39289f9f8": {
-      "at": "2027-01-02T03:21:08.150Z",
+      "at": "2027-01-02T05:06:34.648Z",
       "sourceId": "bbc-persian",
       "title": "سعید جلیلی که در حملات آمریکا و اسرائیل به ایران کشته شد، که بود؟"
     },
     "title:ee97095f78680ac3": {
-      "at": "2027-01-02T03:21:08.150Z",
+      "at": "2027-01-02T05:06:34.648Z",
       "sourceId": "bbc-persian",
       "title": "سعید جلیلی که در حملات آمریکا و اسرائیل به ایران کشته شد، که بود؟"
     },
@@ -931,6 +931,186 @@
       "at": "2027-01-02T04:17:20.959Z",
       "sourceId": "isna",
       "title": "قالیباف: ملت ایران متحد و استوار ایستاده و دشمنان را به زیر خاک خواهد کشید"
+    },
+    "url:b4ec49a5860d4fa8": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "bbc-persian",
+      "title": "«مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟"
+    },
+    "title:f3c8ad887c9cc2d7": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "bbc-persian",
+      "title": "«مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟"
+    },
+    "url:b5fad398e9e094af": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "ilna",
+      "title": "دموکرات‌ها برای توقف جنگ علیه ایران و استیضاح ترامپ خیز برداشتند"
+    },
+    "title:8234b9cd55d32735": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "ilna",
+      "title": "دموکرات‌ها برای توقف جنگ علیه ایران و استیضاح ترامپ خیز برداشتند"
+    },
+    "url:fb1b9894a82bfe4e": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "ilna",
+      "title": "چرا ترامپ در این مقطع جنگ علیه ایران را از سر گرفت؟"
+    },
+    "title:f6c378149183f86c": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "ilna",
+      "title": "چرا ترامپ در این مقطع جنگ علیه ایران را از سر گرفت؟"
+    },
+    "url:9d54da314147c90e": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "khabaronline",
+      "title": "حمله آمریکا به جزیره فارسی در بوشهر با «مادر همه بمب‌ها»"
+    },
+    "title:c87e9af6037deed1": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "khabaronline",
+      "title": "حمله آمریکا به جزیره فارسی در بوشهر با «مادر همه بمب‌ها»"
+    },
+    "url:9da34521a52f5ee4": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "khabaronline",
+      "title": "اصحاب جنون و جنگ، هستی ایران را نشانه رفته اند"
+    },
+    "title:2bdda43077c0c07c": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "khabaronline",
+      "title": "اصحاب جنون و جنگ، هستی ایران را نشانه رفته اند"
+    },
+    "url:44a26cb0518f2f3d": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "khabaronline",
+      "title": "جروزالم پست: آمریکا به «کوه کلنگ» حمله کرده است ‌"
+    },
+    "title:a82b3beaeaceb066": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "khabaronline",
+      "title": "جروزالم پست: آمریکا به «کوه کلنگ» حمله کرده است ‌"
+    },
+    "url:7e98c2943f210c1b": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "khabaronline",
+      "title": "انفجار در عربستان و امارات/قطر از مقابله با حملات هوایی خبر داد/ فعال شدن آژیرهای خطر در بحرین"
+    },
+    "title:aa357a247ff2d512": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "khabaronline",
+      "title": "انفجار در عربستان و امارات/قطر از مقابله با حملات هوایی خبر داد/ فعال شدن آژیرهای خطر در بحرین"
+    },
+    "url:02d9603a0a1e695d": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "irna",
+      "title": "حمله موشکی به اطراف خرمشهر یک شهید و پنج مجروح بر جای گذاشت"
+    },
+    "title:a37b494cd156a7b1": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "irna",
+      "title": "حمله موشکی به اطراف خرمشهر یک شهید و پنج مجروح بر جای گذاشت"
+    },
+    "url:769932bddd1545a8": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "isna",
+      "title": "بازگشت پروژه های مسکن طلاب ایرانشهر به مسیر اجرا پس از رفع موانع"
+    },
+    "title:a723135f9d5978af": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "isna",
+      "title": "بازگشت پروژه های مسکن طلاب ایرانشهر به مسیر اجرا پس از رفع موانع"
+    },
+    "url:d64817f378aeabae": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "isna",
+      "title": "مصدومیت ۲۵ نفر از کارکنان شرکت آلومینای جاجرم در پی حملات رژیم آمریکایی-صهیونیستی"
+    },
+    "title:2e447fe2450622c6": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "isna",
+      "title": "مصدومیت ۲۵ نفر از کارکنان شرکت آلومینای جاجرم در پی حملات رژیم آمریکایی-صهیونیستی"
+    },
+    "url:29c2f304fe318b2f": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "khabaronline",
+      "title": "روایت یک خلبان اسرائیلی در جریان پرواز بر فراز ایران: کاملا در معرض دید بودیم"
+    },
+    "title:7b440e4329b8e30a": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "khabaronline",
+      "title": "روایت یک خلبان اسرائیلی در جریان پرواز بر فراز ایران: کاملا در معرض دید بودیم"
+    },
+    "url:49fc964963f5e58d": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "isna",
+      "title": "خدمات‌رسانی به مردم بدون وقفه ادامه دارد/نیروهای امدادی و خدماتی در آماده‌باش کامل هستند"
+    },
+    "title:d08348bd37ef4926": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "isna",
+      "title": "خدمات‌رسانی به مردم بدون وقفه ادامه دارد/نیروهای امدادی و خدماتی در آماده‌باش کامل هستند"
+    },
+    "url:1ad099eaffe3839a": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "irna",
+      "title": "فیلم/اجتماع مردم در میادین و خیابان‌ها در پی تجاوز آمریکا به خاک مقدس ایران اسلامی"
+    },
+    "title:58ca2bd319d7f567": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "irna",
+      "title": "فیلم/اجتماع مردم در میادین و خیابان‌ها در پی تجاوز آمریکا به خاک مقدس ایران اسلامی"
+    },
+    "url:07f698eedf0fea5e": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "khabaronline",
+      "title": "واکنش علی الزیدی به حملات آمریکا و اسرائیل علیه ایران: بغداد میدان تسویه حساب نیست"
+    },
+    "title:695786e1d0b080fa": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "khabaronline",
+      "title": "واکنش علی الزیدی به حملات آمریکا و اسرائیل علیه ایران: بغداد میدان تسویه حساب نیست"
+    },
+    "url:2a3fa508cbf7e2fe": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "ilna",
+      "title": "تصاویر منتشر شده از لحظه عبور موشک‌های ایرانی از حریم هوایی عراق + فیلم"
+    },
+    "title:74322ae8a8e99d8c": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "ilna",
+      "title": "تصاویر منتشر شده از لحظه عبور موشک‌های ایرانی از حریم هوایی عراق + فیلم"
+    },
+    "url:058e8962a09f65f0": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "khabaronline",
+      "title": "واکنش ونس به حملات آمریکا و اسرائیل علیه ایران؛ او فقط برای نظامیان دعا کرد"
+    },
+    "title:083fc51028de3934": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "khabaronline",
+      "title": "واکنش ونس به حملات آمریکا و اسرائیل علیه ایران؛ او فقط برای نظامیان دعا کرد"
+    },
+    "url:f83410e162414db4": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "khabaronline",
+      "title": "تخلیه اضطراری فرودگاه بن‌گوریون"
+    },
+    "title:d742b4f542f6e24b": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "khabaronline",
+      "title": "تخلیه اضطراری فرودگاه بن‌گوریون"
+    },
+    "url:dfdbe5335b58b11f": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "aljazeera",
+      "title": "US-Israel strikes target Iran’s supreme leader and other officials"
+    },
+    "title:9a30e295d673f0c3": {
+      "at": "2027-01-02T05:06:34.648Z",
+      "sourceId": "aljazeera",
+      "title": "US-Israel strikes target Iran’s supreme leader and other officials"
     }
   },
   "slots": {
@@ -979,6 +1159,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2027-01-02T04:19:08.768Z"
+    },
+    "2027-01-02T08:30": {
+      "status": "sent",
+      "posts": 2,
+      "at": "2027-01-02T05:07:36.128Z"
     }
   },
   "published": [
@@ -2867,9 +3052,402 @@
       "method": "sendPhoto",
       "slot": "2027-01-02T07:40",
       "at": "2027-01-02T04:19:08.754Z"
+    },
+    {
+      "title": "🚨 عربستان، امارات، قطر و بحرین با حملات هوایی و انفجار روبرو شدند",
+      "category": "world",
+      "post_type": "breaking",
+      "importance": 5,
+      "image_url": "https://cdn.khabaronline.ir/thumbnail/SfSEner8EUM9/kTzf6XxoeFwcwVkWHfo834kgAqeixOCybmlbadm90kRNtzScRZhmDsL9YY7_lmW0gPqEQzSQgJ2lAe_MF07pNprHkWzSm3K3zieWjiZ6zSwcEWk3Z775rLsYL2kIi6uS/%D8%A7%D9%85%D8%A7%D8%B1%D8%A7%D8%AA.jpg",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321649",
+      "sourceId": "khabaronline",
+      "sourceName": "خبرآنلاین",
+      "origin": "domestic",
+      "lang": "fa",
+      "dedupe_key": "saudi-uae-qatar-bahrain-attacks",
+      "sourceTitle": "انفجار در عربستان و امارات/قطر از مقابله با حملات هوایی خبر داد/ فعال شدن آژیرهای خطر در بحرین",
+      "sourcePublished": "Sat, 02 Jan 2027 04:15:15 +0000",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "urgent": true,
+      "messageId": 177,
+      "method": "sendPhoto",
+      "slot": "2027-01-02T08:30",
+      "at": "2027-01-02T05:07:34.709Z"
+    },
+    {
+      "title": "🚨 سعید جلیلی در حملات مشترک آمریکا و اسرائیل کشته شد",
+      "category": "iran",
+      "post_type": "breaking",
+      "importance": 5,
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2027/01/epa_6b385a2a8a77-1798855210.jpg?resize=1920%2C1440",
+      "source_url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+      "sourceId": "aljazeera",
+      "sourceName": "Al Jazeera",
+      "origin": "foreign",
+      "lang": "en",
+      "dedupe_key": "iran-saeed-jalili-attack",
+      "sourceTitle": "US-Israel strikes target Iran’s supreme leader and other officials",
+      "sourcePublished": "Sat, 02 Jan 2027 03:52:07 +0000",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "messageId": 178,
+      "method": "sendPhoto",
+      "slot": "2027-01-02T08:30",
+      "at": "2027-01-02T05:07:36.128Z"
     }
   ],
   "urgentPending": [
+    {
+      "id": "urgent-c0b40a0dfb19814b",
+      "seed": [
+        "انفجار",
+        "محله",
+        "مسکونی",
+        "جوادیه",
+        "مشهد",
+        "ساختمان",
+        "دچار",
+        "حریق",
+        "وقوع",
+        "موجب",
+        "آتش",
+        "سوزی"
+      ],
+      "tokens": [
+        "انفجار",
+        "محله",
+        "مسکونی",
+        "جوادیه",
+        "مشهد",
+        "ساختمان",
+        "دچار",
+        "حریق",
+        "وقوع",
+        "موجب",
+        "آتش",
+        "سوزی",
+        "حضور",
+        "نیروهای",
+        "امدادی",
+        "محل",
+        "حادثه",
+        "لحظاتی",
+        "مشاهده",
+        "نمایید",
+        "ویدیوی",
+        "واضح",
+        "صداوسیما",
+        "شهر",
+        "توسط",
+        "خبرگزاری",
+        "صدا",
+        "سیما",
+        "منتشر",
+        "توان",
+        "وضوح",
+        "بیشتری",
+        "تصاویر",
+        "منتشره",
+        "مربوط",
+        "بازتاب",
+        "داده",
+        "تسنیم",
+        "دقایقی",
+        "صدای",
+        "بندرعباس",
+        "شیراز",
+        "خبری",
+        "نوشت",
+        "هایی",
+        "بندعباس",
+        "شنیده",
+        "شدن",
+        "قزوین",
+        "همزمان",
+        "حمله",
+        "آمریکا",
+        "رژیم",
+        "صهیونیستی",
+        "ایران",
+        "اولین",
+        "پتروشیمی",
+        "سنندج",
+        "نقاط",
+        "مختلف",
+        "استان",
+        "تهران",
+        "های",
+        "مردمی",
+        "حوالی",
+        "بامداد",
+        "حکایت",
+        "حال",
+        "تاکنون",
+        "منشأ",
+        "صداها",
+        "مشخص",
+        "نشده",
+        "پایتخت",
+        "گوش",
+        "رسید",
+        "نقاطی",
+        "صداهایی",
+        "کرج",
+        "توصیه",
+        "ایمنی",
+        "پنجره",
+        "فاصله",
+        "بگیرید",
+        "دیوارهای",
+        "داخلی",
+        "پناه",
+        "ببرید",
+        "ایرنا",
+        "توجه",
+        "احتمال",
+        "شرایط",
+        "جنگی",
+        "رعایت",
+        "نکات",
+        "حفظ",
+        "خونسردی",
+        "شنیدن",
+        "تواند",
+        "خطر",
+        "آسیب",
+        "دیدگی",
+        "شهروندان",
+        "کاهش",
+        "دهد"
+      ],
+      "firstSeenAt": "2027-01-01T23:26:51.703Z",
+      "lastSeenAt": "2027-01-02T05:06:34.648Z",
+      "candidates": [
+        {
+          "sourceId": "mehrnews",
+          "sourceName": "خبرگزاری مهر",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "انفجار در محله مسکونی جوادیه مشهد؛ چند ساختمان دچار حریق شد",
+          "link": "https://www.mehrnews.com/news/7060913/%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%85%D8%AD%D9%84%D9%87-%D9%85%D8%B3%DA%A9%D9%88%D9%86%DB%8C-%D8%AC%D9%88%D8%A7%D8%AF%DB%8C%D9%87-%D9%85%D8%B4%D9%87%D8%AF-%DA%86%D9%86%D8%AF-%D8%B3%D8%A7%D8%AE%D8%AA%D9%85%D8%A7%D9%86-%D8%AF%DA%86%D8%A7%D8%B1-%D8%AD%D8%B1%DB%8C%D9%82-%D8%B4%D8%AF",
+          "canonical": "https://www.mehrnews.com/news/7060913/%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%85%D8%AD%D9%84%D9%87-%D9%85%D8%B3%DA%A9%D9%88%D9%86%DB%8C-%D8%AC%D9%88%D8%A7%D8%AF%DB%8C%D9%87-%D9%85%D8%B4%D9%87%D8%AF-%DA%86%D9%86%D8%AF-%D8%B3%D8%A7%D8%AE%D8%AA%D9%85%D8%A7%D9%86-%D8%AF%DA%86%D8%A7%D8%B1-%D8%AD%D8%B1%DB%8C%D9%82-%D8%B4%D8%AF",
+          "published": "Fri, 01 Jan 2027 23:24:21 GMT",
+          "summary": "مشهد-وقوع چند انفجار در محله مسکونی جوادیه مشهد، موجب آتش‌سوزی در چند ساختمان و حضور نیروهای امدادی در محل حادثه شد.",
+          "keys": [
+            "url:d18d81fc825e71fc",
+            "title:f80f17eaf0324c40"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "mehrnews",
+          "sourceName": "خبرگزاری مهر",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "لحظاتی پس از انفجار در مشهد",
+          "link": "https://www.mehrnews.com/news/7060904/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA%DB%8C-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%85%D8%B4%D9%87%D8%AF",
+          "canonical": "https://www.mehrnews.com/news/7060904/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA%DB%8C-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%85%D8%B4%D9%87%D8%AF",
+          "published": "Fri, 01 Jan 2027 23:15:09 GMT",
+          "summary": "لحظاتی پس از انفجار در مشهد را در این فیلم مشاهده نمایید.",
+          "keys": [
+            "url:1d7c8674cc1bc924",
+            "title:2a487c3a8cda2743"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "ویدیوی واضح‌تر صداوسیما از محل انفجار در شهر مشهد",
+          "link": "https://www.khabaronline.ir/tiny/news-2321583",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321583",
+          "published": "Fri, 01 Jan 2027 23:16:30 +0000",
+          "summary": "در این ویدیو که توسط خبرگزاری صدا و سیما منتشر شده، می‌توان با وضوح بیشتری محل انفجار در مشهد را مشاهده کرد.",
+          "keys": [
+            "url:286c56b27b7b1ad1",
+            "title:58b2e4ed3b815603"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "تصاویر صداوسیما از محل انفجار در مشهد",
+          "link": "https://www.khabaronline.ir/tiny/news-2321580",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321580",
+          "published": "Fri, 01 Jan 2027 23:06:45 +0000",
+          "summary": "ویدیوی منتشره، مربوط به لحظاتی پس از انفجار مشهد است که خبرگزاری صدا و سیما آن را بازتاب داده است.",
+          "keys": [
+            "url:9613b163135accb2",
+            "title:1be1c2fdeb90f5fd"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "تسنیم: دقایقی پیش صدای انفجار در بندرعباس و شیراز",
+          "link": "https://www.khabaronline.ir/tiny/news-2321589",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321589",
+          "published": "Fri, 01 Jan 2027 23:26:06 +0000",
+          "summary": "تسنیم در خبری نوشت که انفجار هایی در شیراز و بندعباس رخ داده است.",
+          "keys": [
+            "url:912419cb05dced28",
+            "title:87f7802446bb8ee1"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "mehrnews",
+          "sourceName": "خبرگزاری مهر",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "شنیده شدن صدای انفجار در قزوین",
+          "link": "https://www.mehrnews.com/news/7060909/%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%B5%D8%AF%D8%A7%DB%8C-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%82%D8%B2%D9%88%DB%8C%D9%86",
+          "canonical": "https://www.mehrnews.com/news/7060909/%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%B5%D8%AF%D8%A7%DB%8C-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%82%D8%B2%D9%88%DB%8C%D9%86",
+          "published": "Fri, 01 Jan 2027 23:23:32 GMT",
+          "summary": "قزوین- همزمان با حمله آمریکا و رژیم صهیونیستی به ایران، صدای انفجار در شهر قزوین شنیده شد.",
+          "keys": [
+            "url:746cea7da766ecc6",
+            "title:108978c46c1e06ef"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "دقایقی پیش؛ اولین تصویر از انفجار در پتروشیمی سنندج",
+          "link": "https://www.khabaronline.ir/tiny/news-2321582",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321582",
+          "published": "Fri, 01 Jan 2027 23:16:12 +0000",
+          "summary": "این تصویر مربوط به دقایقی پیش و انفجار در پتروشیمی سنندج است.",
+          "keys": [
+            "url:5ef1de48a8980ed9",
+            "title:8a818ad1e141a526"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "mehrnews",
+          "sourceName": "خبرگزاری مهر",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "شنیده شدن صدای چند انفجار در نقاط مختلف استان تهران",
+          "link": "https://www.mehrnews.com/news/7060906/%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%B5%D8%AF%D8%A7%DB%8C-%DA%86%D9%86%D8%AF-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%86%D9%82%D8%A7%D8%B7-%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
+          "canonical": "https://www.mehrnews.com/news/7060906/%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%B5%D8%AF%D8%A7%DB%8C-%DA%86%D9%86%D8%AF-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%86%D9%82%D8%A7%D8%B7-%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
+          "published": "Fri, 01 Jan 2027 23:09:42 GMT",
+          "summary": "تهران- گزارش‌های مردمی از شنیده شدن چند صدای انفجار حوالی بامداد در نقاط مختلف استان تهران حکایت دارد؛ با این حال، تاکنون منشأ این صداها مشخص نشده است.",
+          "keys": [
+            "url:67ab666faa29a634",
+            "title:0685311cbb830e1c"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "isna",
+          "sourceName": "ایسنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "صدای انفجار در تهران و چند شهر دیگر کشور",
+          "link": "https://www.isna.ir/news/1405101206858/%D8%B5%D8%AF%D8%A7%DB%8C-%DA%86%D9%86%D8%AF-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%88-%DA%86%D9%86%D8%AF-%D8%B4%D9%87%D8%B1",
+          "canonical": "https://www.isna.ir/news/1405101206858/%D8%B5%D8%AF%D8%A7%DB%8C-%DA%86%D9%86%D8%AF-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%88-%DA%86%D9%86%D8%AF-%D8%B4%D9%87%D8%B1",
+          "published": "Fri, 01 Jan 2027 22:41:37 GMT",
+          "summary": "بامداد امروز شنبه 12 دی ماه صدای انفجار در پایتخت و چند شهر دیگر ایران به گوش رسید.",
+          "keys": [
+            "url:cc499578e57e80eb",
+            "title:026c86c7772042ed"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "ilna",
+          "sourceName": "ایلنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "شنیده شدن صدای چند انفجار در نقاطی از ایران",
+          "link": "https://www.ilna.ir/fa/tiny/news-1887689",
+          "canonical": "https://www.ilna.ir/fa/tiny/news-1887689",
+          "published": "Fri, 01 Jan 2027 22:33:40 +0000",
+          "summary": "دقایقی پیش صدای چند انفجار در مشهد شنیده شد و پس از آن صداهایی در تهران و کرج هم شنیده شده است.",
+          "keys": [
+            "url:120e5004de82bbf4",
+            "title:f6bad581e19d9e95"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        },
+        {
+          "sourceId": "irna",
+          "sourceName": "ایرنا",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "توصیه‌های ایمنی هنگام وقوع انفجار؛ از پنجره‌ها فاصله بگیرید و به دیوارهای داخلی پناه ببرید",
+          "link": "https://www.irna.ir/news/86365655/%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D8%AD%D9%85%D8%B1-%DA%A9%D9%88%D8%AF%DA%A9-%DB%B2-%D8%B3%D8%A7%D9%84%D9%87-%D9%86%D8%AE%D8%B3%D8%AA%DB%8C%D9%86-%D8%B4%D9%87%DB%8C%D8%AF-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%AF%D8%B4%D9%85%D9%86-%D8%AD%D8%A7%D9%84-%DA%86%D9%87%D8%A7%D8%B1-%DA%A9%D9%88%D8%AF%DA%A9",
+          "canonical": "https://www.irna.ir/news/86365655/%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D8%AD%D9%85%D8%B1-%DA%A9%D9%88%D8%AF%DA%A9-%DB%B2-%D8%B3%D8%A7%D9%84%D9%87-%D9%86%D8%AE%D8%B3%D8%AA%DB%8C%D9%86-%D8%B4%D9%87%DB%8C%D8%AF-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%AF%D8%B4%D9%85%D9%86-%D8%AD%D8%A7%D9%84-%DA%86%D9%87%D8%A7%D8%B1-%DA%A9%D9%88%D8%AF%DA%A9",
+          "published": "Sat, 02 Jan 2027 05:00:16 GMT",
+          "summary": "تهران- ایرنا- با توجه به احتمال وقوع انفجار در شرایط جنگی، رعایت نکات ایمنی و حفظ خونسردی هنگام شنیدن صدای انفجار می‌تواند خطر آسیب‌دیدگی شهروندان را کاهش دهد.",
+          "keys": [
+            "url:4a8eb6d9c887c0eb",
+            "title:5bdbbda3e3eef923"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran",
+            "economy"
+          ]
+        }
+      ]
+    },
     {
       "id": "urgent-b88fa0dced28bee5",
       "seed": [
@@ -2984,7 +3562,7 @@
         "unknown"
       ],
       "firstSeenAt": "2027-01-02T03:21:08.150Z",
-      "lastSeenAt": "2027-01-02T04:17:20.959Z",
+      "lastSeenAt": "2027-01-02T05:06:34.648Z",
       "candidates": [
         {
           "sourceId": "aljazeera",
@@ -3085,84 +3663,103 @@
       ]
     },
     {
-      "id": "urgent-4959eec6045c18e9",
+      "id": "urgent-646ca06703fe6f7a",
       "seed": [
-        "سعید",
-        "جلیلی",
-        "حملات",
-        "آمریکا",
-        "اسرائیل",
-        "ایران",
-        "کشته",
-        "نماینده",
-        "رهبر",
-        "جمهوری",
-        "اسلامی",
-        "شورای"
+        "days",
+        "old",
+        "israeli",
+        "twins",
+        "spend",
+        "first",
+        "night",
+        "missile",
+        "fire",
+        "img",
+        "align",
+        "right"
       ],
       "tokens": [
-        "سعید",
-        "جلیلی",
-        "حملات",
-        "آمریکا",
-        "اسرائیل",
-        "ایران",
-        "کشته",
-        "نماینده",
-        "رهبر",
-        "جمهوری",
-        "اسلامی",
-        "شورای",
-        "عالی",
-        "امنیت",
-        "ملی",
-        "همراه",
-        "فرزندش",
-        "گفته",
-        "همسر",
-        "آقای",
-        "بشدت",
-        "زخمی",
-        "درمان",
-        "یکی",
-        "بیمارستان",
-        "منتقل",
-        "اند",
-        "مادر",
-        "بمب",
-        "چیست",
-        "حمله",
-        "استفاده",
-        "کرده",
-        "فرماندهی",
-        "مرکزی",
-        "ارتش",
-        "سنتکام",
-        "تایید",
-        "موسوم",
-        "سلاحی",
-        "غیرهسته",
-        "تنها",
-        "مورد",
-        "جنگ",
-        "ثبت"
+        "days",
+        "old",
+        "israeli",
+        "twins",
+        "spend",
+        "first",
+        "night",
+        "missile",
+        "fire",
+        "img",
+        "align",
+        "right",
+        "src",
+        "https",
+        "images",
+        "jpost",
+        "com",
+        "image",
+        "upload",
+        "auto",
+        "lossy",
+        "fill",
+        "faces",
+        "center",
+        "alt",
+        "adam",
+        "eden",
+        "maman",
+        "fortified",
+        "underground",
+        "ward",
+        "hadassah",
+        "ein",
+        "kerem",
+        "hospital",
+        "jerusalem",
+        "iranian",
+        "attacks",
+        "january",
+        "photo",
+        "trump",
+        "returned",
+        "war",
+        "iran",
+        "six",
+        "months",
+        "diplomacy",
+        "analysis",
+        "35c",
+        "lightning",
+        "assigned",
+        "strike",
+        "fighter",
+        "squadron",
+        "launches",
+        "flight",
+        "deck",
+        "nimitz",
+        "class",
+        "aircraft",
+        "carrier",
+        "uss",
+        "theodore",
+        "roosevelt"
       ],
-      "firstSeenAt": "2027-01-02T03:21:08.150Z",
-      "lastSeenAt": "2027-01-02T04:17:20.959Z",
+      "firstSeenAt": "2027-01-02T04:17:20.959Z",
+      "lastSeenAt": "2027-01-02T05:06:34.648Z",
       "candidates": [
         {
-          "sourceId": "bbc-persian",
-          "sourceName": "بی‌بی‌سی فارسی",
+          "sourceId": "jpost",
+          "sourceName": "Jerusalem Post",
           "origin": "foreign",
-          "lang": "fa",
-          "title": "سعید جلیلی که در حملات آمریکا و اسرائیل به ایران کشته شد، که بود؟",
-          "link": "https://www.bbc.com/persian/articles/ck98896n6pn1o?at_medium=RSS&at_campaign=rss",
-          "canonical": "https://www.bbc.com/persian/articles/ck98896n6pn1o?at_campaign=rss&at_medium=RSS",
-          "published": "Sat, 02 Jan 2027 03:02:42 GMT",
-          "summary": "سعید جلیلی، نماینده رهبر جمهوری اسلامی ایران در شورای عالی امنیت ملی، به همراه فرزندش در حملات آمریکا و اسرائیل به ایران کشته شد. گفته شده است که همسر آقای جلیلی نیز بشدت زخمی شده است و برای درمان به یکی از بیمارستان‌ها‌ منتقل شده‌‌اند.",
+          "lang": "en",
+          "title": "Just 10 days old, Israeli twins spend their first night under missile fire",
+          "link": "https://www.jpost.com/israel-news/article-920081",
+          "canonical": "https://www.jpost.com/israel-news/article-920081",
+          "published": "Sat, 02 Jan 2027 02:38:14 GMT",
+          "summary": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_914,w_1200/753327' alt='Adam and Eden Maman with their 10-day-old twins in a fortified underground ward at Hadassah Ein Kerem Hospital in Jerusalem amid Iranian missile attacks, January 2, 2027. (photo credit: Hadassah Medical Center)' title='Adam and Eden Maman with their 10-day-old twins in a fortified underground ward at Hadassah Ein Kerem Hospital in Jerusalem amid Iranian missile attacks, January 2, 2027. (photo credit: Hadassah Medical Center)' /><br />At Jerusalem’s Hadassah hospital, the parents of 10-day-old twins accompanied their babies underground. Their father wore his military unit’s T-shirt in case he was called up again.<br />",
           "keys": [
-            "url:847618b39289f9f8",
-            "title:ee97095f78680ac3"
+            "url:4d45478471ecb8c7",
+            "title:e6b597997100489b"
           ],
           "categoryHint": "world",
           "sourceCategories": [
@@ -3171,18 +3768,18 @@
           ]
         },
         {
-          "sourceId": "bbc-persian",
-          "sourceName": "بی‌بی‌سی فارسی",
+          "sourceId": "jpost",
+          "sourceName": "Jerusalem Post",
           "origin": "foreign",
-          "lang": "fa",
-          "title": "«مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟",
-          "link": "https://www.bbc.com/persian/articles/cwm223lrngk5o?at_medium=RSS&at_campaign=rss",
-          "canonical": "https://www.bbc.com/persian/articles/cwm223lrngk5o?at_campaign=rss&at_medium=RSS",
-          "published": "Sat, 02 Jan 2027 03:37:42 GMT",
-          "summary": "فرماندهی مرکزی ارتش آمریکا (سنتکام) تایید کرده است که در حملات تازه به ایران از بمب موسوم به «مادر همه بمب‌ها» استفاده کرده است؛ سلاحی غیرهسته‌ای که پیش از این تنها یک مورد استفاده از آن در جنگ ثبت شده بود.",
+          "lang": "en",
+          "title": "Why Trump returned to war with Iran after six months of diplomacy - analysis",
+          "link": "https://www.jpost.com/middle-east/iran-news/article-920085",
+          "canonical": "https://www.jpost.com/middle-east/iran-news/article-920085",
+          "published": "Sat, 02 Jan 2027 03:46:26 GMT",
+          "summary": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4998,w_7497/753334' alt='An F-35C Lightning II assigned to Strike Fighter Squadron 86 launches from the flight deck of Nimitz-class aircraft carrier USS Theodore Roosevelt at an undisclosed location on January 1, 2027. (photo credit: VIA REUTERS)' title='An F-35C Lightning II assigned to Strike Fighter Squadron 86 launches from the flight deck of Nimitz-class aircraft carrier USS Theodore Roosevelt at an undisclosed location on January 1, 2027. (photo credit: VIA REUTERS)' /><br />The question of the new round of conflict is whether there is a narrower goal that is achievable or whether the goal is still regime change.<br />",
           "keys": [
-            "url:b4ec49a5860d4fa8",
-            "title:f3c8ad887c9cc2d7"
+            "url:d86d62401b6a3830",
+            "title:bccb874c20396981"
           ],
           "categoryHint": "world",
           "sourceCategories": [
@@ -3254,89 +3851,6 @@
           "sourceCategories": [
             "iran",
             "economy"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "urgent-646ca06703fe6f7a",
-      "seed": [
-        "days",
-        "old",
-        "israeli",
-        "twins",
-        "spend",
-        "first",
-        "night",
-        "missile",
-        "fire",
-        "img",
-        "align",
-        "right"
-      ],
-      "tokens": [
-        "days",
-        "old",
-        "israeli",
-        "twins",
-        "spend",
-        "first",
-        "night",
-        "missile",
-        "fire",
-        "img",
-        "align",
-        "right",
-        "src",
-        "https",
-        "images",
-        "jpost",
-        "com",
-        "image",
-        "upload",
-        "auto",
-        "lossy",
-        "fill",
-        "faces",
-        "center",
-        "alt",
-        "adam",
-        "eden",
-        "maman",
-        "fortified",
-        "underground",
-        "ward",
-        "hadassah",
-        "ein",
-        "kerem",
-        "hospital",
-        "jerusalem",
-        "iranian",
-        "attacks",
-        "january",
-        "photo"
-      ],
-      "firstSeenAt": "2027-01-02T04:17:20.959Z",
-      "lastSeenAt": "2027-01-02T04:17:20.959Z",
-      "candidates": [
-        {
-          "sourceId": "jpost",
-          "sourceName": "Jerusalem Post",
-          "origin": "foreign",
-          "lang": "en",
-          "title": "Just 10 days old, Israeli twins spend their first night under missile fire",
-          "link": "https://www.jpost.com/israel-news/article-920081",
-          "canonical": "https://www.jpost.com/israel-news/article-920081",
-          "published": "Sat, 02 Jan 2027 02:38:14 GMT",
-          "summary": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_914,w_1200/753327' alt='Adam and Eden Maman with their 10-day-old twins in a fortified underground ward at Hadassah Ein Kerem Hospital in Jerusalem amid Iranian missile attacks, January 2, 2027. (photo credit: Hadassah Medical Center)' title='Adam and Eden Maman with their 10-day-old twins in a fortified underground ward at Hadassah Ein Kerem Hospital in Jerusalem amid Iranian missile attacks, January 2, 2027. (photo credit: Hadassah Medical Center)' /><br />At Jerusalem’s Hadassah hospital, the parents of 10-day-old twins accompanied their babies underground. Their father wore his military unit’s T-shirt in case he was called up again.<br />",
-          "keys": [
-            "url:4d45478471ecb8c7",
-            "title:e6b597997100489b"
-          ],
-          "categoryHint": "world",
-          "sourceCategories": [
-            "world",
-            "iran"
           ]
         }
       ]
@@ -3857,304 +4371,6 @@
           "keys": [
             "url:413f1e62c49ceec4",
             "title:4d16adf16f082256"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "urgent-c0b40a0dfb19814b",
-      "seed": [
-        "انفجار",
-        "محله",
-        "مسکونی",
-        "جوادیه",
-        "مشهد",
-        "ساختمان",
-        "دچار",
-        "حریق",
-        "وقوع",
-        "موجب",
-        "آتش",
-        "سوزی"
-      ],
-      "tokens": [
-        "انفجار",
-        "محله",
-        "مسکونی",
-        "جوادیه",
-        "مشهد",
-        "ساختمان",
-        "دچار",
-        "حریق",
-        "وقوع",
-        "موجب",
-        "آتش",
-        "سوزی",
-        "حضور",
-        "نیروهای",
-        "امدادی",
-        "محل",
-        "حادثه",
-        "لحظاتی",
-        "مشاهده",
-        "نمایید",
-        "ویدیوی",
-        "واضح",
-        "صداوسیما",
-        "شهر",
-        "توسط",
-        "خبرگزاری",
-        "صدا",
-        "سیما",
-        "منتشر",
-        "توان",
-        "وضوح",
-        "بیشتری",
-        "تصاویر",
-        "منتشره",
-        "مربوط",
-        "بازتاب",
-        "داده",
-        "تسنیم",
-        "دقایقی",
-        "صدای",
-        "بندرعباس",
-        "شیراز",
-        "خبری",
-        "نوشت",
-        "هایی",
-        "بندعباس",
-        "شنیده",
-        "شدن",
-        "قزوین",
-        "همزمان",
-        "حمله",
-        "آمریکا",
-        "رژیم",
-        "صهیونیستی",
-        "ایران",
-        "اولین",
-        "پتروشیمی",
-        "سنندج",
-        "نقاط",
-        "مختلف",
-        "استان",
-        "تهران",
-        "های",
-        "مردمی",
-        "حوالی",
-        "بامداد",
-        "حکایت",
-        "حال",
-        "تاکنون",
-        "منشأ",
-        "صداها",
-        "مشخص",
-        "نشده",
-        "پایتخت",
-        "گوش",
-        "رسید",
-        "نقاطی",
-        "صداهایی",
-        "کرج"
-      ],
-      "firstSeenAt": "2027-01-01T23:26:51.703Z",
-      "lastSeenAt": "2027-01-02T00:00:12.081Z",
-      "candidates": [
-        {
-          "sourceId": "mehrnews",
-          "sourceName": "خبرگزاری مهر",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "انفجار در محله مسکونی جوادیه مشهد؛ چند ساختمان دچار حریق شد",
-          "link": "https://www.mehrnews.com/news/7060913/%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%85%D8%AD%D9%84%D9%87-%D9%85%D8%B3%DA%A9%D9%88%D9%86%DB%8C-%D8%AC%D9%88%D8%A7%D8%AF%DB%8C%D9%87-%D9%85%D8%B4%D9%87%D8%AF-%DA%86%D9%86%D8%AF-%D8%B3%D8%A7%D8%AE%D8%AA%D9%85%D8%A7%D9%86-%D8%AF%DA%86%D8%A7%D8%B1-%D8%AD%D8%B1%DB%8C%D9%82-%D8%B4%D8%AF",
-          "canonical": "https://www.mehrnews.com/news/7060913/%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%85%D8%AD%D9%84%D9%87-%D9%85%D8%B3%DA%A9%D9%88%D9%86%DB%8C-%D8%AC%D9%88%D8%A7%D8%AF%DB%8C%D9%87-%D9%85%D8%B4%D9%87%D8%AF-%DA%86%D9%86%D8%AF-%D8%B3%D8%A7%D8%AE%D8%AA%D9%85%D8%A7%D9%86-%D8%AF%DA%86%D8%A7%D8%B1-%D8%AD%D8%B1%DB%8C%D9%82-%D8%B4%D8%AF",
-          "published": "Fri, 01 Jan 2027 23:24:21 GMT",
-          "summary": "مشهد-وقوع چند انفجار در محله مسکونی جوادیه مشهد، موجب آتش‌سوزی در چند ساختمان و حضور نیروهای امدادی در محل حادثه شد.",
-          "keys": [
-            "url:d18d81fc825e71fc",
-            "title:f80f17eaf0324c40"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "mehrnews",
-          "sourceName": "خبرگزاری مهر",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "لحظاتی پس از انفجار در مشهد",
-          "link": "https://www.mehrnews.com/news/7060904/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA%DB%8C-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%85%D8%B4%D9%87%D8%AF",
-          "canonical": "https://www.mehrnews.com/news/7060904/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA%DB%8C-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%85%D8%B4%D9%87%D8%AF",
-          "published": "Fri, 01 Jan 2027 23:15:09 GMT",
-          "summary": "لحظاتی پس از انفجار در مشهد را در این فیلم مشاهده نمایید.",
-          "keys": [
-            "url:1d7c8674cc1bc924",
-            "title:2a487c3a8cda2743"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "khabaronline",
-          "sourceName": "خبرآنلاین",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "ویدیوی واضح‌تر صداوسیما از محل انفجار در شهر مشهد",
-          "link": "https://www.khabaronline.ir/tiny/news-2321583",
-          "canonical": "https://www.khabaronline.ir/tiny/news-2321583",
-          "published": "Fri, 01 Jan 2027 23:16:30 +0000",
-          "summary": "در این ویدیو که توسط خبرگزاری صدا و سیما منتشر شده، می‌توان با وضوح بیشتری محل انفجار در مشهد را مشاهده کرد.",
-          "keys": [
-            "url:286c56b27b7b1ad1",
-            "title:58b2e4ed3b815603"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran"
-          ]
-        },
-        {
-          "sourceId": "khabaronline",
-          "sourceName": "خبرآنلاین",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "تصاویر صداوسیما از محل انفجار در مشهد",
-          "link": "https://www.khabaronline.ir/tiny/news-2321580",
-          "canonical": "https://www.khabaronline.ir/tiny/news-2321580",
-          "published": "Fri, 01 Jan 2027 23:06:45 +0000",
-          "summary": "ویدیوی منتشره، مربوط به لحظاتی پس از انفجار مشهد است که خبرگزاری صدا و سیما آن را بازتاب داده است.",
-          "keys": [
-            "url:9613b163135accb2",
-            "title:1be1c2fdeb90f5fd"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran"
-          ]
-        },
-        {
-          "sourceId": "khabaronline",
-          "sourceName": "خبرآنلاین",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "تسنیم: دقایقی پیش صدای انفجار در بندرعباس و شیراز",
-          "link": "https://www.khabaronline.ir/tiny/news-2321589",
-          "canonical": "https://www.khabaronline.ir/tiny/news-2321589",
-          "published": "Fri, 01 Jan 2027 23:26:06 +0000",
-          "summary": "تسنیم در خبری نوشت که انفجار هایی در شیراز و بندعباس رخ داده است.",
-          "keys": [
-            "url:912419cb05dced28",
-            "title:87f7802446bb8ee1"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran"
-          ]
-        },
-        {
-          "sourceId": "mehrnews",
-          "sourceName": "خبرگزاری مهر",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "شنیده شدن صدای انفجار در قزوین",
-          "link": "https://www.mehrnews.com/news/7060909/%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%B5%D8%AF%D8%A7%DB%8C-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%82%D8%B2%D9%88%DB%8C%D9%86",
-          "canonical": "https://www.mehrnews.com/news/7060909/%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%B5%D8%AF%D8%A7%DB%8C-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%82%D8%B2%D9%88%DB%8C%D9%86",
-          "published": "Fri, 01 Jan 2027 23:23:32 GMT",
-          "summary": "قزوین- همزمان با حمله آمریکا و رژیم صهیونیستی به ایران، صدای انفجار در شهر قزوین شنیده شد.",
-          "keys": [
-            "url:746cea7da766ecc6",
-            "title:108978c46c1e06ef"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "khabaronline",
-          "sourceName": "خبرآنلاین",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "دقایقی پیش؛ اولین تصویر از انفجار در پتروشیمی سنندج",
-          "link": "https://www.khabaronline.ir/tiny/news-2321582",
-          "canonical": "https://www.khabaronline.ir/tiny/news-2321582",
-          "published": "Fri, 01 Jan 2027 23:16:12 +0000",
-          "summary": "این تصویر مربوط به دقایقی پیش و انفجار در پتروشیمی سنندج است.",
-          "keys": [
-            "url:5ef1de48a8980ed9",
-            "title:8a818ad1e141a526"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran"
-          ]
-        },
-        {
-          "sourceId": "mehrnews",
-          "sourceName": "خبرگزاری مهر",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "شنیده شدن صدای چند انفجار در نقاط مختلف استان تهران",
-          "link": "https://www.mehrnews.com/news/7060906/%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%B5%D8%AF%D8%A7%DB%8C-%DA%86%D9%86%D8%AF-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%86%D9%82%D8%A7%D8%B7-%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
-          "canonical": "https://www.mehrnews.com/news/7060906/%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%B5%D8%AF%D8%A7%DB%8C-%DA%86%D9%86%D8%AF-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%86%D9%82%D8%A7%D8%B7-%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
-          "published": "Fri, 01 Jan 2027 23:09:42 GMT",
-          "summary": "تهران- گزارش‌های مردمی از شنیده شدن چند صدای انفجار حوالی بامداد در نقاط مختلف استان تهران حکایت دارد؛ با این حال، تاکنون منشأ این صداها مشخص نشده است.",
-          "keys": [
-            "url:67ab666faa29a634",
-            "title:0685311cbb830e1c"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "isna",
-          "sourceName": "ایسنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "صدای انفجار در تهران و چند شهر دیگر کشور",
-          "link": "https://www.isna.ir/news/1405101206858/%D8%B5%D8%AF%D8%A7%DB%8C-%DA%86%D9%86%D8%AF-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%88-%DA%86%D9%86%D8%AF-%D8%B4%D9%87%D8%B1",
-          "canonical": "https://www.isna.ir/news/1405101206858/%D8%B5%D8%AF%D8%A7%DB%8C-%DA%86%D9%86%D8%AF-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%88-%DA%86%D9%86%D8%AF-%D8%B4%D9%87%D8%B1",
-          "published": "Fri, 01 Jan 2027 22:41:37 GMT",
-          "summary": "بامداد امروز شنبه 12 دی ماه صدای انفجار در پایتخت و چند شهر دیگر ایران به گوش رسید.",
-          "keys": [
-            "url:cc499578e57e80eb",
-            "title:026c86c7772042ed"
-          ],
-          "categoryHint": "iran",
-          "sourceCategories": [
-            "iran",
-            "economy"
-          ]
-        },
-        {
-          "sourceId": "ilna",
-          "sourceName": "ایلنا",
-          "origin": "domestic",
-          "lang": "fa",
-          "title": "شنیده شدن صدای چند انفجار در نقاطی از ایران",
-          "link": "https://www.ilna.ir/fa/tiny/news-1887689",
-          "canonical": "https://www.ilna.ir/fa/tiny/news-1887689",
-          "published": "Fri, 01 Jan 2027 22:33:40 +0000",
-          "summary": "دقایقی پیش صدای چند انفجار در مشهد شنیده شد و پس از آن صداهایی در تهران و کرج هم شنیده شده است.",
-          "keys": [
-            "url:120e5004de82bbf4",
-            "title:f6bad581e19d9e95"
           ],
           "categoryHint": "iran",
           "sourceCategories": [
@@ -5552,6 +5768,51 @@
       "title": "🚨 گروه‌های معترض آمریکایی ۹ دقیقه پس از حملات به ایران تغییر موضع دادند",
       "text": "🚨 گروه‌های معترض آمریکایی ۹ دقیقه پس از حملات به ایران تغییر موضع دادند ASRA NOMANI: Pro-Cuba protest groups pivot to Iran nine minutes after word of new air strikes",
       "slot": "2027-01-02T07:40"
+    },
+    {
+      "tokens": [
+        "عربستان",
+        "امارات",
+        "قطر",
+        "بحرین",
+        "حملات",
+        "هوایی",
+        "انفجار",
+        "روبرو",
+        "مقابله",
+        "داد",
+        "فعال",
+        "شدن",
+        "آژیرهای",
+        "خطر"
+      ],
+      "at": "2027-01-02T05:07:34.709Z",
+      "title": "🚨 عربستان، امارات، قطر و بحرین با حملات هوایی و انفجار روبرو شدند",
+      "text": "🚨 عربستان، امارات، قطر و بحرین با حملات هوایی و انفجار روبرو شدند انفجار در عربستان و امارات/قطر از مقابله با حملات هوایی خبر داد/ فعال شدن آژیرهای خطر در بحرین",
+      "slot": "2027-01-02T08:30"
+    },
+    {
+      "tokens": [
+        "سعید",
+        "جلیلی",
+        "حملات",
+        "مشترک",
+        "آمریکا",
+        "اسرائیل",
+        "کشته",
+        "israel",
+        "strikes",
+        "target",
+        "iran",
+        "supreme",
+        "leader",
+        "other",
+        "officials"
+      ],
+      "at": "2027-01-02T05:07:36.128Z",
+      "title": "🚨 سعید جلیلی در حملات مشترک آمریکا و اسرائیل کشته شد",
+      "text": "🚨 سعید جلیلی در حملات مشترک آمریکا و اسرائیل کشته شد US-Israel strikes target Iran’s supreme leader and other officials",
+      "slot": "2027-01-02T08:30"
     }
   ],
   "lastCardDate": "2027-01-02",
@@ -5693,5 +5954,5 @@
       "text": "تاریخ ها رو چک کن کی گفتم اینهمه مشکل رو معلوم نیست کی وصل بشم خودم به نت"
     }
   ],
-  "lastTickAt": "2027-01-02T04:17:20.959Z"
+  "lastTickAt": "2027-01-02T05:06:34.648Z"
 }
