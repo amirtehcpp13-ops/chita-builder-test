@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T05:47:43.756Z",
+  "updatedAt": "2027-01-02T06:24:55.114Z",
   "seen": {
     "url:8b597615cac09df4": {
       "at": "2027-01-01T23:26:51.703Z",
@@ -1241,6 +1241,76 @@
       "at": "2027-01-02T05:46:32.033Z",
       "sourceId": "ilna",
       "title": "آن‌چنان به دهان آمریکا و متحدانش می‌کوبیم که در تاریخ این کشور بی‌سابقه باشد/ نقاطی که دشمن باورش نمی‌شود، جزو اهداف ماست"
+    },
+    "url:e007f4e5cc823f9c": {
+      "at": "2027-01-02T06:22:58.553Z",
+      "sourceId": "khabaronline",
+      "title": "هلال‌احمر در آماده‌باش سراسری؛ امدادرسانی در بیش از ۲۷ استان هدف حملات"
+    },
+    "title:29dc001e0b97b4e2": {
+      "at": "2027-01-02T06:22:58.553Z",
+      "sourceId": "khabaronline",
+      "title": "هلال‌احمر در آماده‌باش سراسری؛ امدادرسانی در بیش از ۲۷ استان هدف حملات"
+    },
+    "url:d0b13969bdc7d82f": {
+      "at": "2027-01-02T06:22:58.553Z",
+      "sourceId": "ilna",
+      "title": "جزئیات حمله هوایی دشمن آمریکایی - صهیونیستی به ۹ شهرستان اصفهان"
+    },
+    "title:42bedd5d6fd913fd": {
+      "at": "2027-01-02T06:22:58.553Z",
+      "sourceId": "ilna",
+      "title": "جزئیات حمله هوایی دشمن آمریکایی - صهیونیستی به ۹ شهرستان اصفهان"
+    },
+    "url:50a72ecefdd3af49": {
+      "at": "2027-01-02T06:22:58.553Z",
+      "sourceId": "khabaronline",
+      "title": "حمله هوایی آمریکا و اسرائیل به 9 شهرستان اصفهان/ یک نفر به شهادت رسید"
+    },
+    "title:8fb0ad815901f864": {
+      "at": "2027-01-02T06:22:58.553Z",
+      "sourceId": "khabaronline",
+      "title": "حمله هوایی آمریکا و اسرائیل به 9 شهرستان اصفهان/ یک نفر به شهادت رسید"
+    },
+    "url:8c7e47cee707ccd8": {
+      "at": "2027-01-02T06:22:58.553Z",
+      "sourceId": "khabaronline",
+      "title": "اطلاعیه ارتش: پهپادهای ارتش رادارها و تاسیسات دشمن آمریکایی-صهیونی در پایگاه المنهاد امارات را منهدم کردند"
+    },
+    "title:1459e6a7c0cc2919": {
+      "at": "2027-01-02T06:22:58.553Z",
+      "sourceId": "khabaronline",
+      "title": "اطلاعیه ارتش: پهپادهای ارتش رادارها و تاسیسات دشمن آمریکایی-صهیونی در پایگاه المنهاد امارات را منهدم کردند"
+    },
+    "url:11d9abcafa7185e8": {
+      "at": "2027-01-02T06:22:58.553Z",
+      "sourceId": "ilna",
+      "title": "عجله برای ورزش بعد از مصدومیت چه عواقبی دارد؟"
+    },
+    "title:694db90c3cabedb2": {
+      "at": "2027-01-02T06:22:58.553Z",
+      "sourceId": "ilna",
+      "title": "عجله برای ورزش بعد از مصدومیت چه عواقبی دارد؟"
+    },
+    "url:d76054d387ca2d15": {
+      "at": "2027-01-02T06:22:58.553Z",
+      "sourceId": "khabaronline",
+      "title": "پیام تسلیت عراقچی به مناسبت شهادت سعید جلیلی: نماد پایبندی به آرمان‌های انقلاب بود"
+    },
+    "title:263df3257a8b8c4c": {
+      "at": "2027-01-02T06:22:58.553Z",
+      "sourceId": "khabaronline",
+      "title": "پیام تسلیت عراقچی به مناسبت شهادت سعید جلیلی: نماد پایبندی به آرمان‌های انقلاب بود"
+    },
+    "url:eed0e7bf5b1b49bc": {
+      "at": "2027-01-02T06:22:58.553Z",
+      "sourceId": "ilna",
+      "title": "پورخاقان شهادت سعید جلیلی را تسلیت گفت"
+    },
+    "title:bdd08496da2e6491": {
+      "at": "2027-01-02T06:22:58.553Z",
+      "sourceId": "ilna",
+      "title": "پورخاقان شهادت سعید جلیلی را تسلیت گفت"
     }
   },
   "slots": {
@@ -1299,6 +1369,11 @@
       "status": "sent",
       "posts": 1,
       "at": "2027-01-02T05:47:43.755Z"
+    },
+    "2027-01-02T09:50": {
+      "status": "sent",
+      "posts": 1,
+      "at": "2027-01-02T06:24:55.113Z"
     }
   },
   "published": [
@@ -3261,9 +3336,604 @@
       "method": "sendMessage",
       "slot": "2027-01-02T09:10",
       "at": "2027-01-02T05:47:43.738Z"
+    },
+    {
+      "title": "🚨 حمله هوایی به ۹ شهرستان اصفهان یک شهید بر جای گذاشت",
+      "category": "iran",
+      "post_type": "breaking",
+      "importance": 5,
+      "image_url": "https://cdn.khabaronline.ir/thumbnail/hgyh1tDmn0mp/65yBO2QLs6Hrx9VZ9E8LdSgE4RXBXvYnj_1K0ggGxSltGLYR-gtTXZdKLkR9PyiVHu0yXz92MzdI2MVfssVsGT-1sEBoKydlqgq-d7R0Yzq4F8nGLzt7PSCcBgYf6Tcr/%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1%DB%8C+%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86.jpg",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321693",
+      "sourceId": "khabaronline",
+      "sourceName": "خبرآنلاین",
+      "origin": "domestic",
+      "lang": "fa",
+      "dedupe_key": "post-670267f1f969689a",
+      "sourceTitle": "حمله هوایی آمریکا و اسرائیل به 9 شهرستان اصفهان/ یک نفر به شهادت رسید",
+      "sourcePublished": "Sat, 02 Jan 2027 06:12:01 +0000",
+      "writer": "primary",
+      "qa": {
+        "score": 39,
+        "possible": 39
+      },
+      "urgent": true,
+      "messageId": 180,
+      "method": "sendPhoto",
+      "slot": "2027-01-02T09:50",
+      "at": "2027-01-02T06:24:55.095Z"
     }
   ],
   "urgentPending": [
+    {
+      "id": "urgent-83f26b856cf106a9",
+      "seed": [
+        "israel",
+        "braces",
+        "prolonged",
+        "iran",
+        "war",
+        "rules",
+        "regime",
+        "change",
+        "military",
+        "objective",
+        "islamic",
+        "republic"
+      ],
+      "tokens": [
+        "israel",
+        "braces",
+        "prolonged",
+        "iran",
+        "war",
+        "rules",
+        "regime",
+        "change",
+        "military",
+        "objective",
+        "islamic",
+        "republic",
+        "israeli",
+        "campaign",
+        "targets",
+        "apos",
+        "nuclear",
+        "sites",
+        "strike",
+        "mother",
+        "all",
+        "bombs",
+        "tehran",
+        "responds",
+        "united",
+        "states",
+        "launched",
+        "series",
+        "bombings",
+        "early",
+        "saturday",
+        "attack",
+        "likes",
+        "which",
+        "rarely",
+        "seen",
+        "modern",
+        "era",
+        "according",
+        "president",
+        "donald",
+        "trump",
+        "targeted",
+        "iranian",
+        "supreme",
+        "leader",
+        "mojtaba",
+        "khamenei",
+        "revolutionary",
+        "guard",
+        "follow",
+        "liveblog",
+        "latest",
+        "again",
+        "know",
+        "far",
+        "reportedly",
+        "tried",
+        "kill",
+        "fires",
+        "missiles",
+        "gulf",
+        "brace",
+        "attacks",
+        "eyewitness",
+        "captures",
+        "moment",
+        "hits",
+        "footage",
+        "northeastern",
+        "city",
+        "mashhad",
+        "launch",
+        "strikes",
+        "major",
+        "responded"
+      ],
+      "firstSeenAt": "2027-01-02T06:22:58.553Z",
+      "lastSeenAt": "2027-01-02T06:22:58.553Z",
+      "candidates": [
+        {
+          "sourceId": "fox-news",
+          "sourceName": "Fox News World",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Israel braces for prolonged Iran war but rules out regime change as military objective",
+          "link": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
+          "canonical": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
+          "published": "Sat, 02 Jan 2027 12:01:14 -0500",
+          "summary": "Israel says regime change in the Islamic Republic is not a military objective as the U.S.-Israeli campaign targets Iran&apos;s military and new nuclear sites.",
+          "keys": [
+            "url:1d1c5d1c7ed52d70",
+            "title:88d70ea5f273cbd8"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "france24",
+          "sourceName": "France 24",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
+          "link": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+          "canonical": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+          "published": "Sat, 02 Jan 2027 04:41:36 GMT",
+          "summary": "The United States and Israel launched a series of bombings against Iran early Saturday, an attack \"the likes of which has rarely been seen in the Modern Day Military Era\", according to President Donald Trump. He also said that the United States had targeted Iranian Supreme Leader Mojtaba Khamenei and the leader of Iran's Revolutionary Guard. Follow our liveblog for the latest updates.",
+          "keys": [
+            "url:9e7ba5de76086c00",
+            "title:82af6132bed9a6c8"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "US and Israel attack Iran again: What we know so far",
+          "link": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 04:35:53 +0000",
+          "summary": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
+          "keys": [
+            "url:da8364a0c6beb6ca",
+            "title:a794d7396cd65c2b"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Eyewitness captures moment US-Israel strike hits Iran",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 04:03:12 +0000",
+          "summary": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.",
+          "keys": [
+            "url:fea7eaf831e1bd94",
+            "title:32a4fdcb8ad87f0d"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        },
+        {
+          "sourceId": "france24",
+          "sourceName": "France 24",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "US and Israel launch strikes on Iran",
+          "link": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
+          "canonical": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
+          "published": "Sat, 02 Jan 2027 02:29:23 GMT",
+          "summary": "The United States and Israel have launched major new strikes against Iran, and Tehran says it has responded.",
+          "keys": [
+            "url:03a6a85f3fd94f36",
+            "title:4437647c37eab41c"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-112bfe615c71e227",
+      "seed": [
+        "النهار",
+        "ایران",
+        "مواجهه",
+        "حملات",
+        "آمریکا",
+        "اسرائیل",
+        "برگ",
+        "برنده",
+        "دست",
+        "نداده",
+        "روزنامه",
+        "تحلیلی"
+      ],
+      "tokens": [
+        "النهار",
+        "ایران",
+        "مواجهه",
+        "حملات",
+        "آمریکا",
+        "اسرائیل",
+        "برگ",
+        "برنده",
+        "دست",
+        "نداده",
+        "روزنامه",
+        "تحلیلی",
+        "بررسی",
+        "ابزارهای",
+        "نظامی",
+        "جغرافیایی",
+        "سیاسی",
+        "موج",
+        "پرداخته",
+        "اساس",
+        "تحلیل",
+        "بمباران",
+        "تأسیسات",
+        "نمی",
+        "تواند",
+        "بازدارنده",
+        "تهران",
+        "شامل",
+        "موشک",
+        "تنگه",
+        "هرمز",
+        "دانش",
+        "هسته",
+        "شبکه",
+        "نگرانی",
+        "همسایگان",
+        "طور",
+        "کامل",
+        "ببرد",
+        "شلیک",
+        "آژیر",
+        "خطر",
+        "۲۰۰",
+        "نقطه",
+        "صدا",
+        "درآمد",
+        "منابع",
+        "رسمی",
+        "صهیونیستی",
+        "صبح",
+        "درآمدن",
+        "سرزمین",
+        "های",
+        "اشغالی",
+        "درپی",
+        "دادند"
+      ],
+      "firstSeenAt": "2027-01-02T06:22:58.553Z",
+      "lastSeenAt": "2027-01-02T06:22:58.553Z",
+      "candidates": [
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "النهار: ایران در مواجهه با حملات آمریکا و اسرائیل ۵ برگ برنده را از دست نداده است",
+          "link": "https://www.khabaronline.ir/tiny/news-2321700",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321700",
+          "published": "Sat, 02 Jan 2027 06:17:45 +0000",
+          "summary": "روزنامه النهار در تحلیلی به بررسی ابزارهای نظامی، جغرافیایی و سیاسی ایران در مواجهه با موج جدید حملات آمریکا و اسرائیل پرداخته است. بر اساس این تحلیل، بمباران تأسیسات نظامی نمی‌تواند ۵ برگ بازدارنده تهران شامل موشک‌ها، تنگه هرمز، دانش هسته‌ای، شبکه منطقه‌ای و نگرانی همسایگان را به‌طور کامل از بین ببرد.",
+          "keys": [
+            "url:7c80779de42d89e2",
+            "title:df7d7a877fb52027"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "شلیک موشک به اسرائیل/ آژیر خطر در ۲۰۰ نقطه به صدا درآمد",
+          "link": "https://www.khabaronline.ir/tiny/news-2321694",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321694",
+          "published": "Sat, 02 Jan 2027 06:11:59 +0000",
+          "summary": "منابع رسمی صهیونیستی صبح امروز شنبه از به صدا درآمدن آژیر خطر در ۲۰۰ منطقه در سرزمین های اشغالی درپی شلیک موشک از ایران خبر دادند.",
+          "keys": [
+            "url:51e74d2be95a1dfb",
+            "title:b7b6092f21634888"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-a20746d790153b50",
+      "seed": [
+        "key",
+        "khamenei",
+        "adviser",
+        "saeed",
+        "jalili",
+        "killed",
+        "surgical",
+        "targeting",
+        "israeli",
+        "strikes",
+        "iran",
+        "apos"
+      ],
+      "tokens": [
+        "key",
+        "khamenei",
+        "adviser",
+        "saeed",
+        "jalili",
+        "killed",
+        "surgical",
+        "targeting",
+        "israeli",
+        "strikes",
+        "iran",
+        "apos",
+        "former",
+        "chief",
+        "nuclear",
+        "negotiator",
+        "died",
+        "alongside",
+        "wife",
+        "son",
+        "strike",
+        "tehran",
+        "state",
+        "media",
+        "confirmed",
+        "saturday"
+      ],
+      "firstSeenAt": "2027-01-02T06:22:58.553Z",
+      "lastSeenAt": "2027-01-02T06:22:58.553Z",
+      "candidates": [
+        {
+          "sourceId": "fox-news",
+          "sourceName": "Fox News World",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+          "link": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+          "canonical": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+          "published": "Fri, 01 Jan 2027 23:16:13 -0500",
+          "summary": "Saeed Jalili, Iran&apos;s former chief nuclear negotiator, died alongside his wife and son in a U.S.-Israeli strike on Tehran, state media confirmed Saturday.",
+          "keys": [
+            "url:1b030dcfc4f346ac",
+            "title:5f27416bedc1158a"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-c32d024f08932134",
+      "seed": [
+        "اعلام",
+        "وضعیت",
+        "اضطراری",
+        "چهار",
+        "هواپیمای",
+        "مسافربری",
+        "فراز",
+        "دوحه",
+        "منبع",
+        "مطلع",
+        "بخش",
+        "مراقبت"
+      ],
+      "tokens": [
+        "اعلام",
+        "وضعیت",
+        "اضطراری",
+        "چهار",
+        "هواپیمای",
+        "مسافربری",
+        "فراز",
+        "دوحه",
+        "منبع",
+        "مطلع",
+        "بخش",
+        "مراقبت",
+        "پرواز",
+        "خبرگزاری",
+        "روسی",
+        "تاس",
+        "فروند",
+        "صبح",
+        "قبل",
+        "فرود",
+        "فرودگاه",
+        "پایتخت",
+        "قطر"
+      ],
+      "firstSeenAt": "2027-01-02T06:22:58.553Z",
+      "lastSeenAt": "2027-01-02T06:22:58.553Z",
+      "candidates": [
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "اعلام وضعیت اضطراری چهار هواپیمای مسافربری بر فراز دوحه",
+          "link": "https://www.khabaronline.ir/tiny/news-2321702",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321702",
+          "published": "Sat, 02 Jan 2027 06:21:42 +0000",
+          "summary": "یک منبع مطلع در بخش مراقبت‌ پرواز به خبرگزاری روسی تاس اعلام کرد که چهار فروند هواپیمای مسافربری صبح شنبه قبل از فرود در فرودگاه دوحه پایتخت قطر، وضعیت اضطراری اعلام کردند.",
+          "keys": [
+            "url:932ab064152587de",
+            "title:49f0fecce7a422e1"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-7213628cf854ce1a",
+      "seed": [
+        "انفجار",
+        "مهیبی",
+        "آویو",
+        "زنده",
+        "خبرنگار",
+        "فاکس",
+        "نیوز",
+        "جریان",
+        "تری",
+        "یینگست",
+        "شبکه",
+        "میانه"
+      ],
+      "tokens": [
+        "انفجار",
+        "مهیبی",
+        "آویو",
+        "زنده",
+        "خبرنگار",
+        "فاکس",
+        "نیوز",
+        "جریان",
+        "تری",
+        "یینگست",
+        "شبکه",
+        "میانه",
+        "وگوی",
+        "مجری",
+        "صدای",
+        "انفجاری",
+        "مهیب",
+        "شنیده",
+        "همچنین",
+        "اعلام",
+        "ساختمانی",
+        "دهد",
+        "اثر",
+        "برخورد",
+        "احتمالی",
+        "لرزه",
+        "درآمده"
+      ],
+      "firstSeenAt": "2027-01-02T06:22:58.553Z",
+      "lastSeenAt": "2027-01-02T06:22:58.553Z",
+      "candidates": [
+        {
+          "sourceId": "khabaronline",
+          "sourceName": "خبرآنلاین",
+          "origin": "domestic",
+          "lang": "fa",
+          "title": "انفجار مهیبی در تل‌آویو هم‌زمان با گزارش زنده خبرنگار فاکس‌نیوز",
+          "link": "https://www.khabaronline.ir/tiny/news-2321690",
+          "canonical": "https://www.khabaronline.ir/tiny/news-2321690",
+          "published": "Sat, 02 Jan 2027 06:14:55 +0000",
+          "summary": "در جریان گزارش زنده تری یینگست برای شبکه فاکس‌نیوز، در میانه گفت‌وگوی او با مجری، صدای انفجاری مهیب در تل‌آویو شنیده شد. او همچنین اعلام کرد ساختمانی که از آن گزارش می‌دهد، بر اثر این برخورد احتمالی به لرزه درآمده است.",
+          "keys": [
+            "url:eb59d4c06d363fbe",
+            "title:293d2feb061da8b2"
+          ],
+          "categoryHint": "iran",
+          "sourceCategories": [
+            "iran"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgent-70084fd90540c87e",
+      "seed": [
+        "did",
+        "trump",
+        "attack",
+        "iran",
+        "now",
+        "jazeera",
+        "john",
+        "holman",
+        "examines",
+        "possible",
+        "reasons",
+        "behind"
+      ],
+      "tokens": [
+        "did",
+        "trump",
+        "attack",
+        "iran",
+        "now",
+        "jazeera",
+        "john",
+        "holman",
+        "examines",
+        "possible",
+        "reasons",
+        "behind",
+        "timing",
+        "latest",
+        "strikes"
+      ],
+      "firstSeenAt": "2027-01-02T06:22:58.553Z",
+      "lastSeenAt": "2027-01-02T06:22:58.553Z",
+      "candidates": [
+        {
+          "sourceId": "aljazeera",
+          "sourceName": "Al Jazeera",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Why did Trump attack Iran now?",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+          "canonical": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 05:47:36 +0000",
+          "summary": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
+          "keys": [
+            "url:cc5eaa935488e861",
+            "title:f6d698c4c2a8a7ff"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world"
+          ]
+        }
+      ]
+    },
     {
       "id": "urgent-646ca06703fe6f7a",
       "seed": [
@@ -3344,10 +4014,32 @@
         "carrier",
         "uss",
         "theodore",
-        "roosevelt"
+        "roosevelt",
+        "islamic",
+        "republic",
+        "threatens",
+        "iranians",
+        "supporting",
+        "israel",
+        "hours",
+        "begin",
+        "front",
+        "page",
+        "persian",
+        "language",
+        "javan",
+        "newspaper",
+        "shows",
+        "cartoon",
+        "president",
+        "donald",
+        "headline",
+        "reading",
+        "american",
+        "dream"
       ],
       "firstSeenAt": "2027-01-02T04:17:20.959Z",
-      "lastSeenAt": "2027-01-02T05:46:32.033Z",
+      "lastSeenAt": "2027-01-02T06:22:58.553Z",
       "candidates": [
         {
           "sourceId": "jpost",
@@ -3382,6 +4074,26 @@
           "keys": [
             "url:d86d62401b6a3830",
             "title:bccb874c20396981"
+          ],
+          "categoryHint": "world",
+          "sourceCategories": [
+            "world",
+            "iran"
+          ]
+        },
+        {
+          "sourceId": "jpost",
+          "sourceName": "Jerusalem Post",
+          "origin": "foreign",
+          "lang": "en",
+          "title": "Islamic Republic threatens Iranians supporting US-Israel hours after attacks begin",
+          "link": "https://www.jpost.com/middle-east/iran-news/article-920086",
+          "canonical": "https://www.jpost.com/middle-east/iran-news/article-920086",
+          "published": "Sat, 02 Jan 2027 04:39:40 GMT",
+          "summary": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4514,w_6770/753335' alt='The front page of the Persian-language Javan newspaper shows a cartoon image of US President Donald Trump with a headline reading \"American Dream, A No-Deal Exit!\" in Tehran on November 15, 2026. (photo credit: ATTA KENARE / AFP via Getty Images)' title='The front page of the Persian-language Javan newspaper shows a cartoon image of US President Donald Trump with a headline reading \"American Dream, A No-Deal Exit!\" in Tehran on November 15, 2026. (photo credit: ATTA KENARE / AFP via Getty Images)' /><br />Despite Tehran's threats, exiled Crown Prince Reza Pahlavi urged the US and Israel to target the IRGC and Basij while sparing civilians, insisting Iranians will topple the regime.<br />",
+          "keys": [
+            "url:785ca1c343485cdb",
+            "title:1ac0a05f02307be9"
           ],
           "categoryHint": "world",
           "sourceCategories": [
@@ -3505,7 +4217,7 @@
         "unknown"
       ],
       "firstSeenAt": "2027-01-02T03:21:08.150Z",
-      "lastSeenAt": "2027-01-02T05:46:32.033Z",
+      "lastSeenAt": "2027-01-02T06:22:58.553Z",
       "candidates": [
         {
           "sourceId": "aljazeera",
@@ -5015,6 +5727,26 @@
       "title": "🚨 شینهوا آمریکا را به گسترش جنگ و ناامنی در جهان متهم کرد",
       "text": "🚨 شینهوا آمریکا را به گسترش جنگ و ناامنی در جهان متهم کرد شینهوا: آمریکا پشت نقاب امنیت ملی، جنگ و خشونت را در جهان گسترش می‌دهد",
       "slot": "2027-01-02T09:10"
+    },
+    {
+      "tokens": [
+        "حمله",
+        "هوایی",
+        "شهرستان",
+        "اصفهان",
+        "شهید",
+        "جای",
+        "گذاشت",
+        "آمریکا",
+        "اسرائیل",
+        "نفر",
+        "شهادت",
+        "رسید"
+      ],
+      "at": "2027-01-02T06:24:55.095Z",
+      "title": "🚨 حمله هوایی به ۹ شهرستان اصفهان یک شهید بر جای گذاشت",
+      "text": "🚨 حمله هوایی به ۹ شهرستان اصفهان یک شهید بر جای گذاشت حمله هوایی آمریکا و اسرائیل به 9 شهرستان اصفهان/ یک نفر به شهادت رسید",
+      "slot": "2027-01-02T09:50"
     }
   ],
   "lastCardDate": "2027-01-02",
@@ -5156,5 +5888,5 @@
       "text": "تاریخ ها رو چک کن کی گفتم اینهمه مشکل رو معلوم نیست کی وصل بشم خودم به نت"
     }
   ],
-  "lastTickAt": "2027-01-02T05:46:32.033Z"
+  "lastTickAt": "2027-01-02T06:22:58.553Z"
 }
